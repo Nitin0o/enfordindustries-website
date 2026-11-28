@@ -1374,5 +1374,103 @@
     "category": "Soap & Oleochemicals",
     "description": "Anionic surfactant derived from fatty acid methyl esters for suitable detergent and cleaning formulations.",
     "detailPath": "products/methyl-ester-sulphonate-mes.html"
+  },
+  {
+    "name": "Alphonso Mango Pulp",
+    "slug": "alphonso-mango-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Smooth mango pulp made from Alphonso mangoes for beverages, dairy products, desserts, ice cream and fruit preparations.",
+    "detailPath": "products/alphonso-mango-pulp.html"
+  },
+  {
+    "name": "Totapuri Mango Pulp",
+    "slug": "totapuri-mango-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Mango pulp made from Totapuri mangoes for beverages, nectars, dairy products, sauces and fruit preparations.",
+    "detailPath": "products/totapuri-mango-pulp.html"
+  },
+  {
+    "name": "Kesar Mango Pulp",
+    "slug": "kesar-mango-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Mango pulp for beverage, dairy, dessert and confectionery applications; variety and process format are confirmed per enquiry.",
+    "detailPath": "products/kesar-mango-pulp.html"
+  },
+  {
+    "name": "Pink Guava Pulp",
+    "slug": "pink-guava-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Pink guava pulp for juices, nectars, dairy products, desserts and fruit-based preparations.",
+    "detailPath": "products/pink-guava-pulp.html"
+  },
+  {
+    "name": "White Guava Pulp",
+    "slug": "white-guava-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "White guava pulp for beverages, nectars, dairy products and food manufacturing applications.",
+    "detailPath": "products/white-guava-pulp.html"
+  },
+  {
+    "name": "Papaya Pulp",
+    "slug": "papaya-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Papaya pulp for beverage, bakery, dairy, confectionery and fruit preparation applications.",
+    "detailPath": "products/papaya-pulp.html"
+  },
+  {
+    "name": "Pineapple Pulp",
+    "slug": "pineapple-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Pineapple pulp for juices, beverages, dairy products, desserts and foodservice preparations.",
+    "detailPath": "products/pineapple-pulp.html"
+  },
+  {
+    "name": "Banana Puree",
+    "slug": "banana-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Banana puree for smoothies, beverages, bakery, dairy, baby-food and dessert formulations.",
+    "detailPath": "products/banana-puree.html"
+  },
+  {
+    "name": "Mango Powder",
+    "slug": "mango-powder",
+    "category": "Fruit Powders",
+    "description": "Dried mango powder for beverage mixes, bakery, confectionery, seasonings and instant food formulations.",
+    "detailPath": "products/mango-powder.html"
+  },
+  {
+    "name": "Banana Powder",
+    "slug": "banana-powder",
+    "category": "Fruit Powders",
+    "description": "Banana powder for bakery, beverage mixes, nutrition blends, desserts and dry food formulations.",
+    "detailPath": "products/banana-powder.html"
+  },
+  {
+    "name": "Guava Powder",
+    "slug": "guava-powder",
+    "category": "Fruit Powders",
+    "description": "Guava powder for beverage mixes, confectionery, bakery and fruit-flavoured dry formulations.",
+    "detailPath": "products/guava-powder.html"
+  },
+  {
+    "name": "Papaya Powder",
+    "slug": "papaya-powder",
+    "category": "Fruit Powders",
+    "description": "Papaya powder for beverage blends, bakery, nutrition mixes and food processing applications.",
+    "detailPath": "products/papaya-powder.html"
+  },
+  {
+    "name": "Pineapple Powder",
+    "slug": "pineapple-powder",
+    "category": "Fruit Powders",
+    "description": "Pineapple powder for instant beverages, confectionery, bakery, dessert mixes and dry food formulations.",
+    "detailPath": "products/pineapple-powder.html"
+  },
+  {
+    "name": "Amla Powder",
+    "slug": "amla-powder",
+    "category": "Fruit Powders",
+    "description": "Amla fruit powder for food, beverage and nutrition formulations; grade and microbiological specifications are confirmed per enquiry.",
+    "detailPath": "products/amla-powder.html"
   }
 ]
