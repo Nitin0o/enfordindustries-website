@@ -429,7 +429,7 @@ function card(p,usedImages){
    '<div class="catalogue-product-category">'+esc(p.category)+'</div>'+
    '<h3><a href="'+detailUrl+'">'+esc(p.name)+'</a></h3>'+
    '<p>'+esc(p.description)+'</p>'+
-   '<div class="catalogue-product-meta"><span>Grade &amp; specification confirmed per enquiry</span></div>'+
+   
    '<div class="catalogue-product-actions"><a class="catalogue-details-link" href="'+detailUrl+'">Product details <span aria-hidden="true">→</span></a><a class="catalogue-enquire-link" href="'+enquiryUrl(p)+'" target="_blank" rel="noopener">Enquire <span aria-hidden="true">↗</span></a></div>'+
   '</div></article>';
 }
@@ -438,7 +438,7 @@ function render(){
  const shown=rows.slice(0,visibleCount);
  const usedImages=new Set();
  out.innerHTML=shown.map(p=>card(p,usedImages)).join('')||'<div class="catalogue-empty"><strong>No matching product found.</strong><p>Try another keyword or category, or send ENFORD the product name and specification for a sourcing review.</p><a class="btn btn-primary" href="contact.html">Send a product enquiry</a></div>';
- meta.innerHTML='<strong>'+rows.length+'</strong> matching products <span>from '+allProducts.length+' catalogue entries</span>';
+ meta.innerHTML='<strong>'+rows.length+'</strong> matching products <span>in the catalogue</span>';
  more.hidden=shown.length>=rows.length;
  more.textContent='Show more products ('+(rows.length-shown.length)+' remaining)';
 }
@@ -448,7 +448,7 @@ fetch('products.json').then(r=>{if(!r.ok)throw Error('Could not load product dat
  if(!Array.isArray(data))throw Error('Invalid product data');
  allProducts=data;populateFilters();if(initialCategory)category.value=initialCategory;render();
 }).catch(()=>{
- meta.textContent='The product directory could not be loaded. Please contact ENFORD for assistance.';
+ meta.textContent='The product catalogue could not be loaded. Please contact ENFORD for assistance.';
  out.innerHTML='<div class="catalogue-empty"><strong>Catalogue temporarily unavailable.</strong><p>Please contact ENFORD for assistance.</p></div>';
 });
 })();

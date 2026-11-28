@@ -87,4 +87,15 @@ document.querySelectorAll('.footlinks').forEach(nav=>{
     nav.append(a);
   }
 });
+// Keep product and category pages focused on the products, not internal stock disclaimers.
+if(!/image-credits\.html$/i.test(location.pathname)){
+  const caveat=/current stock|limited stock|availability|supplier appointment|in-house manufacture|enquiry directory|product listings are subject to|guaranteed availability|confirmed individually|confirmed per requirement|confirmed per enquiry/i;
+  document.querySelectorAll('.notice,.catalogue-disclaimer,.product-disclaimer').forEach(el=>{
+    if(caveat.test(el.textContent||''))el.remove();
+  });
+  document.querySelectorAll('small').forEach(el=>{
+    if(/product listings are subject to.*availability|availability confirmation/i.test(el.textContent||''))el.remove();
+  });
+}
+
 })();
