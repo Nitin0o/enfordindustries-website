@@ -98,4 +98,20 @@ if(!/image-credits\.html$/i.test(location.pathname)){
   });
 }
 
+// Make product enquiry links direct and uncomplicated.
+document.querySelectorAll('a[href*="wa.me"]').forEach(link=>{
+  try{
+    const url=new URL(link.href);
+    const message=url.searchParams.get('text')||'';
+    const product=message.match(/I would like to enquire about ([^\\n.]+)/i);
+    if(product){
+      url.searchParams.set('text','Hello ENFORD Team, I would like to enquire about '+product[1]+'.');
+      link.href=url.toString();
+    }else if(/subject to specification and availability|grade \/ specification|required documentation/i.test(message)){
+      url.searchParams.set('text','Hello ENFORD Team, I would like to discuss a product requirement.');
+      link.href=url.toString();
+    }
+  }catch(e){}
+});
+
 })();

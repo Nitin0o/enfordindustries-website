@@ -396,7 +396,7 @@ const imageFor=(p,usedImages)=>{
  const final=preferred||imageMap['Industrial Chemicals'];
  return final;
 };
-const enquiryUrl=p=>'https://wa.me/917585870505?text='+encodeURIComponent('Hello ENFORD Team, I would like to enquire about '+p.name+'.\n\nApplication / end use:\nGrade / specification required:\nRequired quantity:\nDelivery location:\nRequired documentation:\n\nPlease advise suitable sourcing options, subject to specification and availability.');
+const enquiryUrl=p=>'https://wa.me/917585870505?text='+encodeURIComponent('Hello ENFORD Team, I would like to enquire about '+p.name+'.');
 const params=new URLSearchParams(location.search);
 if(params.get('q'))q.value=params.get('q');
 const initialCategory=params.get('category')||'';
