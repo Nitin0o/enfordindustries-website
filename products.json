@@ -1472,5 +1472,467 @@
     "category": "Fruit Powders",
     "description": "Amla fruit powder for food, beverage and nutrition formulations; grade and microbiological specifications are confirmed per enquiry.",
     "detailPath": "products/amla-powder.html"
+  },
+  {
+    "name": "Apple Puree",
+    "slug": "apple-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Apple puree for bakery, dairy, desserts, baby-food and fruit preparations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Pear Puree",
+    "slug": "pear-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Pear puree for beverages, dairy, desserts and fruit-based food formulations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Lychee Puree",
+    "slug": "lychee-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Lychee puree for beverages, dairy, desserts and tropical fruit preparations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Passion Fruit Puree",
+    "slug": "passion-fruit-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Passion fruit puree for smoothies, beverages, desserts, dairy and confectionery.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Strawberry Puree",
+    "slug": "strawberry-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Strawberry puree for milkshakes, smoothies, desserts, dairy and beverage applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Raspberry Puree",
+    "slug": "raspberry-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Raspberry puree for beverages, dairy, bakery fillings, desserts and fruit preparations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Blueberry Puree",
+    "slug": "blueberry-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Blueberry puree for smoothies, beverages, dairy, desserts and bakery applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Blackberry Puree",
+    "slug": "blackberry-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Blackberry puree for beverages, desserts, dairy and fruit-based formulations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Cherry Puree",
+    "slug": "cherry-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Cherry puree for beverages, bakery, dairy, confectionery and dessert applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Peach Puree",
+    "slug": "peach-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Peach puree for smoothies, beverages, dairy, desserts and fruit preparations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Plum Puree",
+    "slug": "plum-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Plum puree for beverages, fruit preparations, bakery, sauces and desserts.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Apricot Puree",
+    "slug": "apricot-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Apricot puree for dairy, bakery, beverages, fillings and dessert applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Watermelon Puree",
+    "slug": "watermelon-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Watermelon puree for beverages, smoothies, slushes and frozen dessert applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Muskmelon Puree",
+    "slug": "muskmelon-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Muskmelon puree for beverages, smoothies, dairy and dessert formulations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Kiwi Puree",
+    "slug": "kiwi-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Kiwi puree for smoothies, beverages, fruit preparations and dessert applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Avocado Puree",
+    "slug": "avocado-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Avocado puree for smoothies, dips, sauces and foodservice applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Pomegranate Preparation",
+    "slug": "pomegranate-preparation",
+    "category": "Fruit Pulp & Purees",
+    "description": "Pomegranate aril and juice preparations for beverages, desserts and food manufacturing.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Jamun Pulp",
+    "slug": "jamun-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Jamun pulp for regional beverages, sherbets, concentrates and fruit preparations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Chikoo (Sapota) Pulp",
+    "slug": "chikoo-sapota-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Chikoo pulp for milkshakes, smoothies, dairy desserts and beverage applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Custard Apple (Sitaphal) Pulp",
+    "slug": "custard-apple-sitaphal-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Custard apple pulp for milkshakes, frozen desserts, dairy and fruit preparations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Jackfruit Pulp",
+    "slug": "jackfruit-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Jackfruit pulp for beverages, desserts, bakery and food processing applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Tamarind Paste",
+    "slug": "tamarind-paste",
+    "category": "Fruit Pulp & Purees",
+    "description": "Tamarind paste for beverages, sauces, chutneys, culinary and foodservice applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Amla Pulp",
+    "slug": "amla-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Amla pulp for juice, beverage, nutrition and fruit preparation applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Tomato Paste",
+    "slug": "tomato-paste",
+    "category": "Fruit Pulp & Purees",
+    "description": "Tomato paste for sauces, soups, ready meals and food manufacturing applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Mango Juice Concentrate",
+    "slug": "mango-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Mango juice concentrate for beverages, nectars, dairy drinks and industrial beverage formulations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Apple Juice Concentrate",
+    "slug": "apple-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Apple juice concentrate for beverages, blends, nectars and food manufacturing.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Pineapple Juice Concentrate",
+    "slug": "pineapple-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Pineapple juice concentrate for beverages, dairy drinks, confectionery and fruit blends.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Guava Juice Concentrate",
+    "slug": "guava-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Guava juice concentrate for nectars, beverages and fruit-based formulations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Orange Juice Concentrate",
+    "slug": "orange-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Orange juice concentrate for juice drinks, beverage blends and food processing.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Lemon Juice Concentrate",
+    "slug": "lemon-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Lemon juice concentrate for beverages, cordials, culinary products and foodservice.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Pomegranate Juice Concentrate",
+    "slug": "pomegranate-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Pomegranate juice concentrate for beverages, blends and fruit-based formulations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Grape Juice Concentrate",
+    "slug": "grape-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Grape juice concentrate for beverages, fruit blends and food manufacturing.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Passion Fruit Juice Concentrate",
+    "slug": "passion-fruit-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Passion fruit concentrate for tropical beverages, nectars, mocktails and fruit blends.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Lime Juice Concentrate",
+    "slug": "lime-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Lime juice concentrate for lemonades, mocktails, cordials and beverage manufacturing.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Strawberry Powder",
+    "slug": "strawberry-powder",
+    "category": "Fruit Powders",
+    "description": "Strawberry powder for beverage mixes, milkshakes, bakery, confectionery and dessert blends.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Blueberry Powder",
+    "slug": "blueberry-powder",
+    "category": "Fruit Powders",
+    "description": "Blueberry powder for smoothie blends, beverage mixes, bakery and nutrition formulations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Raspberry Powder",
+    "slug": "raspberry-powder",
+    "category": "Fruit Powders",
+    "description": "Raspberry powder for beverages, bakery, confectionery, dessert and nutrition blends.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Pomegranate Powder",
+    "slug": "pomegranate-powder",
+    "category": "Fruit Powders",
+    "description": "Pomegranate powder for beverage mixes, nutrition blends, confectionery and food applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Apple Juice Powder",
+    "slug": "apple-juice-powder",
+    "category": "Fruit Powders",
+    "description": "Apple juice powder for instant beverages, bakery, confectionery and dry food blends.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Pineapple Juice Powder",
+    "slug": "pineapple-juice-powder",
+    "category": "Fruit Powders",
+    "description": "Pineapple powder for instant drinks, confectionery, bakery and dessert mixes.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Passion Fruit Powder",
+    "slug": "passion-fruit-powder",
+    "category": "Fruit Powders",
+    "description": "Passion fruit powder for instant beverages, smoothie blends and confectionery applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Dragon Fruit Powder",
+    "slug": "dragon-fruit-powder",
+    "category": "Fruit Powders",
+    "description": "Dragon fruit powder for smoothie blends, beverage mixes, bakery and dessert applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Blackcurrant Powder",
+    "slug": "blackcurrant-powder",
+    "category": "Fruit Powders",
+    "description": "Blackcurrant powder for beverage blends, confectionery and nutrition applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Cranberry Powder",
+    "slug": "cranberry-powder",
+    "category": "Fruit Powders",
+    "description": "Cranberry powder for beverage mixes, bakery, nutrition blends and food applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Jackfruit Powder",
+    "slug": "jackfruit-powder",
+    "category": "Fruit Powders",
+    "description": "Jackfruit powder for bakery, snack, beverage and dry food formulations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Coconut Water Powder",
+    "slug": "coconut-water-powder",
+    "category": "Fruit Powders",
+    "description": "Coconut water powder for instant hydration drinks, beverage mixes and food formulations.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Cafe Fruit Purees",
+    "slug": "cafe-fruit-purees",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Ready-to-use fruit puree formats for cafe smoothies, frappes, lemonades, mocktails, milkshakes and dessert drinks.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Fruit Crushes & Cocktail Mixers",
+    "slug": "fruit-crushes-and-cocktail-mixers",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Fruit crushes and cocktail-style mixers for mocktails, lemonades, sodas, iced teas and cafe beverage menus.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Flavoured Beverage Syrups",
+    "slug": "flavoured-beverage-syrups",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Liquid flavour syrups for coffee, tea, frappes, milkshakes, sodas, mocktails and dessert beverages.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Coffee & Cafe Sauces",
+    "slug": "coffee-and-cafe-sauces",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Chocolate, caramel, butterscotch and other dessert sauces for coffee, frappe, milkshake and topping applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Frappe & Beverage Base Powders",
+    "slug": "frappe-and-beverage-base-powders",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Base powders for frappes, blended iced drinks, smoothies and cafe beverage consistency.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Milkshake Premixes",
+    "slug": "milkshake-premixes",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Flavoured milkshake premixes for cafe, QSR, foodservice and beverage applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Bubble Tea & Milk Tea Premixes",
+    "slug": "bubble-tea-and-milk-tea-premixes",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Flavoured premixes for bubble tea, milk tea, fruit tea and specialty cafe drinks.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Popping Boba",
+    "slug": "popping-boba",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Fruit-flavoured popping boba toppings for bubble tea, fruit tea, frozen desserts and beverage applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Tapioca Pearls",
+    "slug": "tapioca-pearls",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Tapioca pearls for bubble tea, milk tea and specialty beverage menus.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Nata de Coco",
+    "slug": "nata-de-coco",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Coconut gel cubes for fruit drinks, bubble tea, desserts and beverage inclusions.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Konjac Jelly Pearls",
+    "slug": "konjac-jelly-pearls",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Konjac-based jelly pearls for bubble tea, fruit tea, desserts and beverage toppings.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Fruit Jellies & Beverage Inclusions",
+    "slug": "fruit-jellies-and-beverage-inclusions",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Fruit jellies and inclusions for bubble tea, smoothies, desserts, ice cream and specialty drinks.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Smoothie & Slush Bases",
+    "slug": "smoothie-and-slush-bases",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Fruit and flavour bases for smoothies, slush beverages, frozen drinks and cafe menus.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Iced Tea & Lemonade Premixes",
+    "slug": "iced-tea-and-lemonade-premixes",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Instant premixes and concentrates for iced tea, lemonades, refreshers and foodservice beverages.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Tea & Coffee Concentrates",
+    "slug": "tea-and-coffee-concentrates",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Liquid tea and coffee concentrates for iced beverages, cafe service and foodservice applications.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Hot Chocolate & Mocha Premixes",
+    "slug": "hot-chocolate-and-mocha-premixes",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Powdered bases for hot chocolate, mocha, chocolate beverages and cafe menus.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Matcha & Flavoured Latte Premixes",
+    "slug": "matcha-and-flavoured-latte-premixes",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Matcha, chai and flavoured latte premixes for hot and iced cafe beverages.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Dessert Toppings & Fruit Fillings",
+    "slug": "dessert-toppings-and-fruit-fillings",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Fruit toppings, dessert fillings and variegates for waffles, pancakes, bakery, ice cream and plated desserts.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Caramel & Chocolate Toppings",
+    "slug": "caramel-and-chocolate-toppings",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Caramel, chocolate and butterscotch toppings for beverages, desserts, ice cream and bakery.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
+  },
+  {
+    "name": "Flavoured Squashes & Cordials",
+    "slug": "flavoured-squashes-and-cordials",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Concentrated fruit squashes and cordials for dilution into beverages, mocktails and foodservice drinks.",
+    "detailPath": "products/fruit-and-cafe-ingredients.html"
   }
 ]
