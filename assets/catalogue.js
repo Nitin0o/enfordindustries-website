@@ -421,7 +421,7 @@ function filtered(){
 }
 function card(p,usedImages){
  const im=imageFor(p,usedImages);
- const detailUrl=p.detailPath||('products/'+encodeURIComponent(p.slug)+'.html');
+ const detailUrl=p.detailPath==='products/fruit-and-cafe-ingredients.html'?'products/fruit-and-cafe-ingredients.html?slug='+encodeURIComponent(p.slug):(p.detailPath||('products/'+encodeURIComponent(p.slug)+'.html'));
  return '<article class="catalogue-product-card reveal in-view">'+
   '<a class="catalogue-product-image" href="'+detailUrl+'" aria-label="View '+esc(p.name)+' details">'+
    '<img src="'+im.src+'" alt="'+esc(im.alt)+'" loading="lazy">'+
