@@ -153,13 +153,17 @@ const imageMap={
   },
   "Fruit Pulp & Purees": {"src":"https://images.pexels.com/photos/12132222/pexels-photo-12132222.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Fresh fruit ingredients for pulp and puree processing"},
   "Fruit Powders": {"src":"https://images.pexels.com/photos/5947523/pexels-photo-5947523.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Fine fruit and food ingredient powders"},
+  "Fruit Pulp & Purees": {"src":"https://images.pexels.com/photos/12132222/pexels-photo-12132222.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Fresh fruit ingredients for pulp and puree processing"},
+  "Fruit Concentrates": {"src":"https://images.pexels.com/photos/ juice","alt":"Fruit juice concentrates"},
+  "Fruit Powders": {"src":"https://images.pexels.com/photos/5947523/pexels-photo-5947523.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Fine fruit and food ingredient powders"},
+  "Cafe & Beverage Ingredients": {"src":"https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Cafe beverage ingredients and iced drinks"},
   "Agricultural & Fertilizer Inputs": {
     "src": "https://images.pexels.com/photos/3067707/pexels-photo-3067707.jpeg?auto=compress&cs=tinysrgb&w=900",
     "alt": "Green plant leaves and agricultural crop material"
   }
 };
 const verticalRules={
- food:/proteins|plant proteins|hydrocolloids|starches|sweeteners|food acids|emulsifiers|bakery|oils|colours|flavours|fruit pulp|fruit powders/i,
+ food:/proteins|plant proteins|hydrocolloids|starches|sweeteners|food acids|emulsifiers|bakery|oils|colours|flavours|fruit pulp|fruit powders|fruit concentrates|cafe & beverage/i,
  nutrition:/vitamins|premixes|proteins|plant proteins|nutraceutical/i,
  industrial:/industrial chemicals|home care|textile|paper|oilfield|lubricants|mining/i,
  water:/water & wastewater/i,
