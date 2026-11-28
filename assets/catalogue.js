@@ -418,7 +418,7 @@ function card(p,usedImages){
  const detailUrl=p.detailPath||('products/'+encodeURIComponent(p.slug)+'.html');
  return '<article class="catalogue-product-card reveal in-view">'+
   '<a class="catalogue-product-image" href="'+detailUrl+'" aria-label="View '+esc(p.name)+' details">'+
-   '<img src="'+im.src+'" alt="'+esc(im.alt)+'" loading="lazy"><span class="catalogue-image-note">Illustrative product image</span>'+
+   '<img src="'+im.src+'" alt="'+esc(im.alt)+'" loading="lazy">'+
   '</a><div class="catalogue-product-body">'+
    '<div class="catalogue-product-category">'+esc(p.category)+'</div>'+
    '<h3><a href="'+detailUrl+'">'+esc(p.name)+'</a></h3>'+
