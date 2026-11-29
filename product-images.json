@@ -49,9 +49,10 @@
       "sourcePage": "assets/product-images/soy-protein-isolate.webp"
     },
     "pea-protein": {
-      "src": "assets/product-images/pea-protein.webp",
-      "alt": "AI-generated pea protein ingredient",
-      "sourcePage": "assets/product-images/pea-protein.webp"
+      "src": "https://buxtrade.de/cdn/shop/collections/Collection_Protein_Pulver.jpg?v=1753102893",
+      "alt": "Plant protein powders — pea and rice protein ingredients",
+      "sourcePage": "https://buxtrade.de/cdn/shop/collections/Collection_Protein_Pulver.jpg?v=1753102893",
+      "sourceType": "product-specific reference image"
     },
     "xanthan-gum": {
       "src": "assets/product-images/xanthan-gum.webp",
@@ -74,9 +75,10 @@
       "sourcePage": "assets/product-images/locust-bean-gum.webp"
     },
     "gellan-gum": {
-      "src": "assets/product-images/gellan-gum.webp",
-      "alt": "AI-generated gellan gum gel ingredient",
-      "sourcePage": "assets/product-images/gellan-gum.webp"
+      "src": "https://image.made-in-china.com/202f0j00NRAcBCSPLLrI/Food-Grade-High-Purity-E418-Emulsifier-Gellan-Gum-Powder.jpg",
+      "alt": "Gellan gum E418 — off-white fine powder",
+      "sourcePage": "https://image.made-in-china.com/202f0j00NRAcBCSPLLrI/Food-Grade-High-Purity-E418-Emulsifier-Gellan-Gum-Powder.jpg",
+      "sourceType": "product-specific reference image"
     },
     "pectin": {
       "src": "assets/product-images/pectin.webp",
@@ -99,9 +101,10 @@
       "sourcePage": "https://images.pexels.com/photos/7235925/pexels-photo-7235925.jpeg?auto=compress&cs=tinysrgb&w=900"
     },
     "maltodextrin": {
-      "src": "https://images.pexels.com/photos/6088870/pexels-photo-6088870.jpeg?auto=compress&cs=tinysrgb&w=900",
-      "alt": "Baking ingredients arranged in glass bowls",
-      "sourcePage": "https://images.pexels.com/photos/6088870/pexels-photo-6088870.jpeg?auto=compress&cs=tinysrgb&w=900"
+      "src": "https://image.made-in-china.com/2f0j00DqeVsicFkBUC/Food-Grade-Maltodextrin-De-10-15-Emulsifier-Powder-for-Solid-Drinks.jpg",
+      "alt": "Maltodextrin — fine white food-grade powder",
+      "sourcePage": "https://image.made-in-china.com/2f0j00DqeVsicFkBUC/Food-Grade-Maltodextrin-De-10-15-Emulsifier-Powder-for-Solid-Drinks.jpg",
+      "sourceType": "product-specific reference image"
     },
     "dextrose-monohydrate": {
       "src": "https://images.pexels.com/photos/37105770/pexels-photo-37105770.jpeg?auto=compress&cs=tinysrgb&w=900",
@@ -119,19 +122,22 @@
       "sourcePage": "https://images.pexels.com/photos/5988340/pexels-photo-5988340.jpeg?auto=compress&cs=tinysrgb&w=900"
     },
     "stevia-extract": {
-      "src": "https://images.pexels.com/photos/3067707/pexels-photo-3067707.jpeg?auto=compress&cs=tinysrgb&w=900",
-      "alt": "Fresh green herbal leaves",
-      "sourcePage": "https://images.pexels.com/photos/3067707/pexels-photo-3067707.jpeg?auto=compress&cs=tinysrgb&w=900"
+      "src": "https://korean.herbwaybio.com/photo/ps167070177-stevia_leaf_extract_sweetener_powder_stevia_rebaudiana_bertoni_bertoni_hemsl_powder.jpg",
+      "alt": "Stevia leaf extract — fine white powder with stevia leaves",
+      "sourcePage": "https://korean.herbwaybio.com/photo/ps167070177-stevia_leaf_extract_sweetener_powder_stevia_rebaudiana_bertoni_bertoni_hemsl_powder.jpg",
+      "sourceType": "product-specific reference image"
     },
     "citric-acid": {
-      "src": "https://images.pexels.com/photos/12132222/pexels-photo-12132222.jpeg?auto=compress&cs=tinysrgb&w=900",
-      "alt": "Close-up of sliced citrus fruits",
-      "sourcePage": "https://images.pexels.com/photos/12132222/pexels-photo-12132222.jpeg?auto=compress&cs=tinysrgb&w=900"
+      "src": "https://image.made-in-china.com/365f3j00uEjbZvUzHIrF/Food-Grade-Citric-Acid-Anhydrous-Citric-Acid-CAS-77-92-9-Ensign.webp",
+      "alt": "Citric acid anhydrous — white crystalline powder",
+      "sourcePage": "https://image.made-in-china.com/365f3j00uEjbZvUzHIrF/Food-Grade-Citric-Acid-Anhydrous-Citric-Acid-CAS-77-92-9-Ensign.webp",
+      "sourceType": "product-specific reference image"
     },
     "lactic-acid": {
-      "src": "https://images.pexels.com/photos/15239070/pexels-photo-15239070.jpeg?auto=compress&cs=tinysrgb&w=900",
-      "alt": "Creamy dairy mixture in a bowl",
-      "sourcePage": "https://images.pexels.com/photos/15239070/pexels-photo-15239070.jpeg?auto=compress&cs=tinysrgb&w=900"
+      "src": "https://s.alicdn.com/%40sc04/kf/Hf8abdd828e6543eb902a8f94d300986bu/Verified-Supplier-Industrial-Grade-Raw-Material-for-Bioplastic-PLA-Production-High-Purity-L-Lactic-Acid.jpg",
+      "alt": "Lactic acid — clear liquid in sample bottles",
+      "sourcePage": "https://s.alicdn.com/%40sc04/kf/Hf8abdd828e6543eb902a8f94d300986bu/Verified-Supplier-Industrial-Grade-Raw-Material-for-Bioplastic-PLA-Production-High-Purity-L-Lactic-Acid.jpg",
+      "sourceType": "product-specific reference image"
     },
     "sodium-benzoate": {
       "src": "https://images.pexels.com/photos/8980448/pexels-photo-8980448.jpeg?auto=compress&cs=tinysrgb&w=900",
@@ -154,9 +160,10 @@
       "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/3/FX/BN/TB/3061328/mono-diglyceride-500x500.jpg"
     },
     "datem": {
-      "src": "https://5.imimg.com/data5/SELLER/Default/2023/7/327775158/QQ/HL/OL/2177899/datem-emulsifier-500x500.jpg",
-      "alt": "DATEM — industrial ingredient or raw material",
-      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/7/327775158/QQ/HL/OL/2177899/datem-emulsifier-500x500.jpg"
+      "src": "https://m.food-emulsifier.com/photo/pd32912574-datem_powder_diacetyl_taratric_acid_esters_e472e_for_pri_mixing_bakery.jpg",
+      "alt": "DATEM E472e — fine white emulsifier powder",
+      "sourcePage": "https://m.food-emulsifier.com/photo/pd32912574-datem_powder_diacetyl_taratric_acid_esters_e472e_for_pri_mixing_bakery.jpg",
+      "sourceType": "product-specific reference image"
     },
     "vitamin-c-ascorbic-acid": {
       "src": "assets/product-images/vitamin-c-ascorbic-acid.svg",
@@ -179,14 +186,16 @@
       "sourcePage": "https://image.made-in-china.com/2f0j00jZCoTlsqlWch/Vitamin-E-Powder-Food-Grade-for-Supplement-2102190915.webp"
     },
     "zinc-sulphate": {
-      "src": "https://iqrorwxhoilrmr5q.ldycdn.com/cloud/qjBpiKrpRmjSlrqoollqk/Zinc-sulfate-heptahydrate-ZnSO4-7H2O-Powder1-460-460.jpg",
-      "alt": "Zinc Sulphate — vitamin or mineral ingredient",
-      "sourcePage": "https://iqrorwxhoilrmr5q.ldycdn.com/cloud/qjBpiKrpRmjSlrqoollqk/Zinc-sulfate-heptahydrate-ZnSO4-7H2O-Powder1-460-460.jpg"
+      "src": "https://image.made-in-china.com/365f3j00HUscKdmWPJgZ/White-Granular-Zinc-Sulfate-Monohydrate-for-Feed-Additive.webp",
+      "alt": "Zinc sulphate monohydrate — white granular crystals",
+      "sourcePage": "https://image.made-in-china.com/365f3j00HUscKdmWPJgZ/White-Granular-Zinc-Sulfate-Monohydrate-for-Feed-Additive.webp",
+      "sourceType": "product-specific reference image"
     },
     "ferrous-sulphate": {
-      "src": "https://image.made-in-china.com/2f0j00fpncUPehgHzs/Industrial-Grade-Feso4-7H2O-98-99-Ferrous-Sulphate-Heptahydrate-CAS-7782-63-0-Green-Vitriol.webp",
-      "alt": "Ferrous Sulphate — vitamin or mineral ingredient",
-      "sourcePage": "https://image.made-in-china.com/2f0j00fpncUPehgHzs/Industrial-Grade-Feso4-7H2O-98-99-Ferrous-Sulphate-Heptahydrate-CAS-7782-63-0-Green-Vitriol.webp"
+      "src": "https://image.made-in-china.com/202f0j00yrscHjFGkIpd/Wholesale-High-Quality-98-99-Ferrous-Sulfate-Heptahydrate-Feso4-7H2O.webp",
+      "alt": "Ferrous sulphate heptahydrate — pale green crystals",
+      "sourcePage": "https://image.made-in-china.com/202f0j00yrscHjFGkIpd/Wholesale-High-Quality-98-99-Ferrous-Sulfate-Heptahydrate-Feso4-7H2O.webp",
+      "sourceType": "product-specific reference image"
     },
     "custom-vitamin-and-mineral-premix": {
       "src": "assets/product-images/vitamin-mineral-premix.svg",
@@ -600,9 +609,10 @@
       "sourcePage": "https://d1l8km4g5s76x5.cloudfront.net/Production/exb_doc/2041/49392/2041_49392_48441_1409.png"
     },
     "casein": {
-      "src": "https://spanish.sxzorui.com/photo/ps208637157-cas_9000_71_9_milk_protein_derived_rennet_casein_for_cheese.jpg",
-      "alt": "Casein — dairy protein or milk ingredient",
-      "sourcePage": "https://spanish.sxzorui.com/photo/ps208637157-cas_9000_71_9_milk_protein_derived_rennet_casein_for_cheese.jpg"
+      "src": "https://cpimg.tistatic.com/07419630/b/4/Casein-Powder.jpg",
+      "alt": "Casein — cream-white milk protein powder",
+      "sourcePage": "https://cpimg.tistatic.com/07419630/b/4/Casein-Powder.jpg",
+      "sourceType": "product-specific reference image"
     },
     "rennet-enzyme": {
       "src": "https://img2.tradewheel.com/uploads/images/products/1/5/0717325001776855200-rennet-powder-for-ch.jpg.webp",
@@ -652,9 +662,10 @@
       "sourceType": "product-specific reference image"
     },
     "sodium-citrate": {
-      "src": "https://www.ingredientsonline.com/wp-content/uploads/2020/12/Sodium-Citrate.jpg",
-      "alt": "Sodium Citrate — industrial ingredient or raw material",
-      "sourcePage": "https://www.ingredientsonline.com/wp-content/uploads/2020/12/Sodium-Citrate.jpg"
+      "src": "https://image.made-in-china.com/2f0j00yTfqrdEJOzga/Food-Grade-Additive-Ingredients-E331-Sodium-Citrate-Use-in-Food.jpg",
+      "alt": "Sodium citrate — white crystalline powder",
+      "sourcePage": "https://image.made-in-china.com/2f0j00yTfqrdEJOzga/Food-Grade-Additive-Ingredients-E331-Sodium-Citrate-Use-in-Food.jpg",
+      "sourceType": "product-specific reference image"
     },
     "glucono-delta-lactone-gdl": {
       "src": "https://www.ingredientsonline.com/wp-content/uploads/2022/05/Glucono-Delta-Lactone-GDL.jpg",
@@ -718,9 +729,10 @@
       "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/5/QU/PE/TE/1361811/povidone-k30-500x500.jpg"
     },
     "magnesium-stearate-pharma-grade": {
-      "src": "https://yashenterprisess.com/assets/img/webp/prd-Magnesium-Stearate.webp",
-      "alt": "Magnesium Stearate (Pharma Grade) — pharmaceutical excipient powder",
-      "sourcePage": "https://yashenterprisess.com/assets/img/webp/prd-Magnesium-Stearate.webp"
+      "src": "https://www.chemicalshop.com.au/cdn/shop/files/IMG-2635.png?v=1771990819",
+      "alt": "Magnesium stearate — fine white pharmaceutical excipient powder",
+      "sourcePage": "https://www.chemicalshop.com.au/cdn/shop/files/IMG-2635.png?v=1771990819",
+      "sourceType": "product-specific reference image"
     },
     "croscarmellose-sodium": {
       "src": "https://yashenterprisess.com/assets/img/webp/prd-Croscarmellose-Sodium.webp",
@@ -984,9 +996,10 @@
       "sourcePage": "https://hnti.co.in/assets/images/products/p-axxatec-80-c.webp"
     },
     "choline-chloride": {
-      "src": "https://images.pexels.com/photos/7782871/pexels-photo-7782871.jpeg?auto=compress&cs=tinysrgb&w=900",
-      "alt": "Choline Chloride — industrial ingredient or raw material",
-      "sourcePage": "https://images.pexels.com/photos/7782871/pexels-photo-7782871.jpeg?auto=compress&cs=tinysrgb&w=900"
+      "src": "https://image.made-in-china.com/2f0j00dYBMaeihZEqC/Feed-Grade-Choline-Chloride-60-Corn-COB-for-Enhancing-Livestock-Performance.webp",
+      "alt": "Choline chloride 60% — light yellow-brown granular feed ingredient",
+      "sourcePage": "https://image.made-in-china.com/2f0j00dYBMaeihZEqC/Feed-Grade-Choline-Chloride-60-Corn-COB-for-Enhancing-Livestock-Performance.webp",
+      "sourceType": "product-specific reference image"
     },
     "dl-methionine": {
       "src": "https://5.imimg.com/data5/SELLER/Default/2023/8/333304702/GA/OE/JC/1962697/dl-methionine-feed-grade-500x500.jpg",
