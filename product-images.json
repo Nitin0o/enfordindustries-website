@@ -1,0 +1,1634 @@
+{
+  "version": 1,
+  "created": "2026-11-29",
+  "description": "Product-specific ingredient imagery for ENFORD's 293-item catalogue. Each product is assigned a matching product photo or material-form reference.",
+  "products": {
+    "whey-protein-concentrate-wpc": {
+      "src": "assets/product-images/whey-protein-concentrate-wpc.webp",
+      "alt": "AI-generated whey protein powder and scoop",
+      "sourcePage": "assets/product-images/whey-protein-concentrate-wpc.webp"
+    },
+    "whey-protein-isolate-wpi": {
+      "src": "assets/product-images/whey-protein-isolate-wpi.webp",
+      "alt": "AI-generated whey protein isolate in a spoon",
+      "sourcePage": "assets/product-images/whey-protein-isolate-wpi.webp"
+    },
+    "milk-protein-concentrate-mpc": {
+      "src": "assets/product-images/milk-protein-concentrate-mpc.webp",
+      "alt": "AI-generated milk protein concentrate powder",
+      "sourcePage": "assets/product-images/milk-protein-concentrate-mpc.webp"
+    },
+    "milk-protein-isolate-mpi": {
+      "src": "assets/product-images/milk-protein-isolate-mpi.webp",
+      "alt": "AI-generated milk protein powder",
+      "sourcePage": "assets/product-images/milk-protein-isolate-mpi.webp"
+    },
+    "sodium-caseinate": {
+      "src": "assets/product-images/sodium-caseinate.webp",
+      "alt": "AI-generated sodium caseinate powder",
+      "sourcePage": "assets/product-images/sodium-caseinate.webp"
+    },
+    "skimmed-milk-powder": {
+      "src": "assets/product-images/skimmed-milk-powder.webp",
+      "alt": "AI-generated skimmed milk powder",
+      "sourcePage": "assets/product-images/skimmed-milk-powder.webp"
+    },
+    "whole-milk-powder": {
+      "src": "assets/product-images/whole-milk-powder.webp",
+      "alt": "AI-generated whole milk powder",
+      "sourcePage": "assets/product-images/whole-milk-powder.webp"
+    },
+    "lactose": {
+      "src": "assets/product-images/lactose.webp",
+      "alt": "AI-generated lactose crystals",
+      "sourcePage": "assets/product-images/lactose.webp"
+    },
+    "soy-protein-isolate": {
+      "src": "assets/product-images/soy-protein-isolate.webp",
+      "alt": "AI-generated soy protein ingredient",
+      "sourcePage": "assets/product-images/soy-protein-isolate.webp"
+    },
+    "pea-protein": {
+      "src": "assets/product-images/pea-protein.webp",
+      "alt": "AI-generated pea protein ingredient",
+      "sourcePage": "assets/product-images/pea-protein.webp"
+    },
+    "xanthan-gum": {
+      "src": "assets/product-images/xanthan-gum.webp",
+      "alt": "AI-generated xanthan gum powder",
+      "sourcePage": "assets/product-images/xanthan-gum.webp"
+    },
+    "guar-gum": {
+      "src": "assets/product-images/guar-gum.webp",
+      "alt": "AI-generated guar gum powder and guar pods",
+      "sourcePage": "assets/product-images/guar-gum.webp"
+    },
+    "carrageenan": {
+      "src": "assets/product-images/carrageenan.webp",
+      "alt": "AI-generated carrageenan seaweed ingredient",
+      "sourcePage": "assets/product-images/carrageenan.webp"
+    },
+    "locust-bean-gum": {
+      "src": "assets/product-images/locust-bean-gum.webp",
+      "alt": "AI-generated locust bean gum ingredient",
+      "sourcePage": "assets/product-images/locust-bean-gum.webp"
+    },
+    "gellan-gum": {
+      "src": "assets/product-images/gellan-gum.webp",
+      "alt": "AI-generated gellan gum gel ingredient",
+      "sourcePage": "assets/product-images/gellan-gum.webp"
+    },
+    "pectin": {
+      "src": "assets/product-images/pectin.webp",
+      "alt": "AI-generated pectin and apples",
+      "sourcePage": "assets/product-images/pectin.webp"
+    },
+    "carboxymethyl-cellulose-cmc": {
+      "src": "https://images.pexels.com/photos/6088886/pexels-photo-6088886.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Dry food powders in a glass bowl",
+      "sourcePage": "https://images.pexels.com/photos/6088886/pexels-photo-6088886.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "modified-starch": {
+      "src": "https://images.pexels.com/photos/6287221/pexels-photo-6287221.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Fine flour being sifted into a bowl",
+      "sourcePage": "https://images.pexels.com/photos/6287221/pexels-photo-6287221.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "native-tapioca-starch": {
+      "src": "https://images.pexels.com/photos/7235925/pexels-photo-7235925.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Flour and water mixed in a bowl",
+      "sourcePage": "https://images.pexels.com/photos/7235925/pexels-photo-7235925.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "maltodextrin": {
+      "src": "https://images.pexels.com/photos/6088870/pexels-photo-6088870.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Baking ingredients arranged in glass bowls",
+      "sourcePage": "https://images.pexels.com/photos/6088870/pexels-photo-6088870.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "dextrose-monohydrate": {
+      "src": "https://images.pexels.com/photos/37105770/pexels-photo-37105770.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "White sugar crystals on a spoon",
+      "sourcePage": "https://images.pexels.com/photos/37105770/pexels-photo-37105770.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "sorbitol": {
+      "src": "https://images.pexels.com/photos/40632004/pexels-photo-40632004.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Macro photograph of crystalline sugar",
+      "sourcePage": "https://images.pexels.com/photos/40632004/pexels-photo-40632004.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "erythritol": {
+      "src": "https://images.pexels.com/photos/5988340/pexels-photo-5988340.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Close-up of white sugar crystals",
+      "sourcePage": "https://images.pexels.com/photos/5988340/pexels-photo-5988340.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "stevia-extract": {
+      "src": "https://images.pexels.com/photos/3067707/pexels-photo-3067707.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Fresh green herbal leaves",
+      "sourcePage": "https://images.pexels.com/photos/3067707/pexels-photo-3067707.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "citric-acid": {
+      "src": "https://images.pexels.com/photos/12132222/pexels-photo-12132222.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Close-up of sliced citrus fruits",
+      "sourcePage": "https://images.pexels.com/photos/12132222/pexels-photo-12132222.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "lactic-acid": {
+      "src": "https://images.pexels.com/photos/15239070/pexels-photo-15239070.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Creamy dairy mixture in a bowl",
+      "sourcePage": "https://images.pexels.com/photos/15239070/pexels-photo-15239070.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "sodium-benzoate": {
+      "src": "https://images.pexels.com/photos/8980448/pexels-photo-8980448.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Powdered food ingredients with a spoon",
+      "sourcePage": "https://images.pexels.com/photos/8980448/pexels-photo-8980448.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "potassium-sorbate": {
+      "src": "https://images.pexels.com/photos/5078584/pexels-photo-5078584.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Powdered ingredients arranged in spoons",
+      "sourcePage": "https://images.pexels.com/photos/5078584/pexels-photo-5078584.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "lecithin": {
+      "src": "https://images.pexels.com/photos/4518617/pexels-photo-4518617.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Lecithin — industrial ingredient or raw material",
+      "sourcePage": "https://images.pexels.com/photos/4518617/pexels-photo-4518617.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "mono-and-diglycerides": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/3/FX/BN/TB/3061328/mono-diglyceride-500x500.jpg",
+      "alt": "Mono- and Diglycerides — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/3/FX/BN/TB/3061328/mono-diglyceride-500x500.jpg"
+    },
+    "datem": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/7/327775158/QQ/HL/OL/2177899/datem-emulsifier-500x500.jpg",
+      "alt": "DATEM — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/7/327775158/QQ/HL/OL/2177899/datem-emulsifier-500x500.jpg"
+    },
+    "vitamin-c-ascorbic-acid": {
+      "src": "assets/product-images/vitamin-c-ascorbic-acid.svg",
+      "alt": "White crystalline ascorbic acid powder with orange and molecular structure motif",
+      "sourcePage": "assets/product-images/vitamin-c-ascorbic-acid.svg"
+    },
+    "vitamin-a-palmitate": {
+      "src": "https://img.waimaoniu.net/2865/2865-202204131028147114.jpg",
+      "alt": "Vitamin A Palmitate — vitamin or mineral ingredient",
+      "sourcePage": "https://img.waimaoniu.net/2865/2865-202204131028147114.jpg"
+    },
+    "vitamin-d3": {
+      "src": "https://cn.wecaps.com/public/upload/20240119/240119135951209.jpg",
+      "alt": "Vitamin D3 — vitamin or mineral ingredient",
+      "sourcePage": "https://cn.wecaps.com/public/upload/20240119/240119135951209.jpg"
+    },
+    "vitamin-e": {
+      "src": "https://image.made-in-china.com/2f0j00jZCoTlsqlWch/Vitamin-E-Powder-Food-Grade-for-Supplement-2102190915.webp",
+      "alt": "Vitamin E — vitamin or mineral ingredient",
+      "sourcePage": "https://image.made-in-china.com/2f0j00jZCoTlsqlWch/Vitamin-E-Powder-Food-Grade-for-Supplement-2102190915.webp"
+    },
+    "zinc-sulphate": {
+      "src": "https://iqrorwxhoilrmr5q.ldycdn.com/cloud/qjBpiKrpRmjSlrqoollqk/Zinc-sulfate-heptahydrate-ZnSO4-7H2O-Powder1-460-460.jpg",
+      "alt": "Zinc Sulphate — vitamin or mineral ingredient",
+      "sourcePage": "https://iqrorwxhoilrmr5q.ldycdn.com/cloud/qjBpiKrpRmjSlrqoollqk/Zinc-sulfate-heptahydrate-ZnSO4-7H2O-Powder1-460-460.jpg"
+    },
+    "ferrous-sulphate": {
+      "src": "https://image.made-in-china.com/2f0j00fpncUPehgHzs/Industrial-Grade-Feso4-7H2O-98-99-Ferrous-Sulphate-Heptahydrate-CAS-7782-63-0-Green-Vitriol.webp",
+      "alt": "Ferrous Sulphate — vitamin or mineral ingredient",
+      "sourcePage": "https://image.made-in-china.com/2f0j00fpncUPehgHzs/Industrial-Grade-Feso4-7H2O-98-99-Ferrous-Sulphate-Heptahydrate-CAS-7782-63-0-Green-Vitriol.webp"
+    },
+    "custom-vitamin-and-mineral-premix": {
+      "src": "assets/product-images/vitamin-mineral-premix.svg",
+      "alt": "Custom Vitamin & Mineral Premix — nutraceutical ingredient or premix",
+      "sourcePage": "assets/product-images/vitamin-mineral-premix.svg"
+    },
+    "coenzyme-q10": {
+      "src": "https://ueeshop.ly200-cdn.com/u_file/UPAZ/UPAZ862/2310/05/products/Coenzyme-Q10-Powder-510x510-b7b4.jpg",
+      "alt": "Coenzyme Q10 — nutraceutical ingredient or premix",
+      "sourcePage": "https://ueeshop.ly200-cdn.com/u_file/UPAZ/UPAZ862/2310/05/products/Coenzyme-Q10-Powder-510x510-b7b4.jpg"
+    },
+    "collagen-peptides": {
+      "src": "https://www.vitalproteins.com/cdn/shop/products/VP-Collagen-Peptides-BlueTub-Front.png?v=1680712294",
+      "alt": "Collagen Peptides — nutraceutical ingredient or premix",
+      "sourcePage": "https://www.vitalproteins.com/cdn/shop/products/VP-Collagen-Peptides-BlueTub-Front.png?v=1680712294"
+    },
+    "amino-acids": {
+      "src": "assets/product-images/vitamin-mineral-premix.svg",
+      "alt": "Amino Acids — nutraceutical ingredient or premix",
+      "sourcePage": "assets/product-images/vitamin-mineral-premix.svg"
+    },
+    "botanical-extracts": {
+      "src": "assets/product-images/vitamin-mineral-premix.svg",
+      "alt": "Botanical Extracts — nutraceutical ingredient or premix",
+      "sourcePage": "assets/product-images/vitamin-mineral-premix.svg"
+    },
+    "food-enzymes": {
+      "src": "https://www.ecerimg.com/nimg/5f/61/92578690e0b89d69ed4ca69d0809-600x600-1/food_additives_immobilized_enzyme_main_enzymes_4000u_2fg.jpg",
+      "alt": "Food Enzymes — industrial ingredient or raw material",
+      "sourcePage": "https://www.ecerimg.com/nimg/5f/61/92578690e0b89d69ed4ca69d0809-600x600-1/food_additives_immobilized_enzyme_main_enzymes_4000u_2fg.jpg"
+    },
+    "bread-improvers": {
+      "src": "https://www.ingredion.com/content/dam/ingredion/na/us/en/products/bakery-improver.jpg",
+      "alt": "Bread Improvers — industrial ingredient or raw material",
+      "sourcePage": "https://www.ingredion.com/content/dam/ingredion/na/us/en/products/bakery-improver.jpg"
+    },
+    "cake-gel-and-cake-improvers": {
+      "src": "https://www.footanifoods.com/images/products/cake-gel/2.png",
+      "alt": "Cake Gel & Cake Improvers — industrial ingredient or raw material",
+      "sourcePage": "https://www.footanifoods.com/images/products/cake-gel/2.png"
+    },
+    "bakery-shortening": {
+      "src": "https://www.woodlandsfoods.com/wp-content/uploads/2020/09/shortening.jpg",
+      "alt": "Bakery Shortening — industrial ingredient or raw material",
+      "sourcePage": "https://www.woodlandsfoods.com/wp-content/uploads/2020/09/shortening.jpg"
+    },
+    "vegetable-oils-and-fats": {
+      "src": "https://images.pexels.com/photos/31275834/pexels-photo-31275834.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Vegetable Oils & Fats — industrial ingredient or raw material",
+      "sourcePage": "https://images.pexels.com/photos/31275834/pexels-photo-31275834.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "glucose-syrup": {
+      "src": "https://image.made-in-china.com/202f0j00DZholSTsrAbf/Glucose-Fructose-Syrup-Free-Sample-25kg-280kg-300kg-Metal-Drum-Bulk-High-Quality-Liquid-Glucose-Syrup-Price.jpg",
+      "alt": "Glucose Syrup — industrial ingredient or raw material",
+      "sourcePage": "https://image.made-in-china.com/202f0j00DZholSTsrAbf/Glucose-Fructose-Syrup-Free-Sample-25kg-280kg-300kg-Metal-Drum-Bulk-High-Quality-Liquid-Glucose-Syrup-Price.jpg"
+    },
+    "sodium-hydroxide-caustic-soda": {
+      "src": "https://image.made-in-china.com/365f3j00EsYWLOZqZcpb/Naoh-Caustic-Soda-Pearls-Flakes-Sodium-Hydroxide-98-99-for-Detergent-Water-Treatment.webp",
+      "alt": "Sodium Hydroxide (Caustic Soda) — industrial chemical raw material",
+      "sourcePage": "https://image.made-in-china.com/365f3j00EsYWLOZqZcpb/Naoh-Caustic-Soda-Pearls-Flakes-Sodium-Hydroxide-98-99-for-Detergent-Water-Treatment.webp"
+    },
+    "hydrochloric-acid": {
+      "src": "https://cpimg.tistatic.com/10571712/b/4/Concentrate-Hydrochloric-Acid..jpg",
+      "alt": "Hydrochloric Acid — industrial chemical raw material",
+      "sourcePage": "https://cpimg.tistatic.com/10571712/b/4/Concentrate-Hydrochloric-Acid..jpg"
+    },
+    "sulphuric-acid": {
+      "src": "https://alliancechemical.com/cdn/shop/files/sulfuric-acid-93-technical-330-gallon-front.jpg?v=1763398173&width=620",
+      "alt": "Sulphuric Acid — industrial chemical raw material",
+      "sourcePage": "https://alliancechemical.com/cdn/shop/files/sulfuric-acid-93-technical-330-gallon-front.jpg?v=1763398173&width=620"
+    },
+    "sodium-hypochlorite": {
+      "src": "https://alliancechemical.com/cdn/shop/files/sodium-hypochlorite-12.5-55-Gallon-1.jpg?v=1748983643",
+      "alt": "Sodium Hypochlorite — water treatment chemical",
+      "sourcePage": "https://alliancechemical.com/cdn/shop/files/sodium-hypochlorite-12.5-55-Gallon-1.jpg?v=1748983643"
+    },
+    "pac-polyaluminium-chloride": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/7/321969513/TG/RG/VZ/327210/polyaluminium-chloride-pac-500x500.jpg",
+      "alt": "PAC (Polyaluminium Chloride) — water treatment chemical",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/7/321969513/TG/RG/VZ/327210/polyaluminium-chloride-pac-500x500.jpg"
+    },
+    "polyacrylamide-pam": {
+      "src": "https://image.made-in-china.com/2f0j00iaLqNgfcOouP/High-Quality-Water-Treatment-Agriculture-Chemical-Polymer-Partially-Drilling-Anionic-Polyacrylamide-PAM-Powder.jpg",
+      "alt": "Polyacrylamide (PAM) — water treatment chemical",
+      "sourcePage": "https://image.made-in-china.com/2f0j00iaLqNgfcOouP/High-Quality-Water-Treatment-Agriculture-Chemical-Polymer-Partially-Drilling-Anionic-Polyacrylamide-PAM-Powder.jpg"
+    },
+    "antiscalants": {
+      "src": "https://www.roantiscalantindia.com/images/services/ro-chemicals.png",
+      "alt": "Antiscalants — water treatment chemical",
+      "sourcePage": "https://www.roantiscalantindia.com/images/services/ro-chemicals.png"
+    },
+    "biocides-for-water-treatment": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/6/YC/HS/QH/10394899/water-treatment-biocide-500x500.jpg",
+      "alt": "Biocides for Water Treatment — water treatment chemical",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/6/YC/HS/QH/10394899/water-treatment-biocide-500x500.jpg"
+    },
+    "ion-exchange-resins": {
+      "src": "https://www.purolite.com/dam/jcr:9d2e8d7d-7f8a-4d2b-b9da-64b7c8cfdc4a/ion-exchange-resin-beads.jpg",
+      "alt": "Ion Exchange Resins — water treatment chemical",
+      "sourcePage": "https://www.purolite.com/dam/jcr:9d2e8d7d-7f8a-4d2b-b9da-64b7c8cfdc4a/ion-exchange-resin-beads.jpg"
+    },
+    "industrial-degreasers": {
+      "src": "https://d91ztqmtx7u1k.cloudfront.net/ClientContent/Images/Catalogue/molygraph-u-kleen-fe-special-purpose-cleaner-and-degreaser-for-industrial-packaging-type-ms-drum-20240131135951633.jpg",
+      "alt": "Industrial Degreasers — industrial ingredient or raw material",
+      "sourcePage": "https://d91ztqmtx7u1k.cloudfront.net/ClientContent/Images/Catalogue/molygraph-u-kleen-fe-special-purpose-cleaner-and-degreaser-for-industrial-packaging-type-ms-drum-20240131135951633.jpg"
+    },
+    "pickling-chemicals": {
+      "src": "https://sesmetales.com/wp-content/uploads/2021/05/GENOX_LQ_DECAPANTE_LIQUIDO_20LT.jpg",
+      "alt": "Pickling Chemicals — industrial ingredient or raw material",
+      "sourcePage": "https://sesmetales.com/wp-content/uploads/2021/05/GENOX_LQ_DECAPANTE_LIQUIDO_20LT.jpg"
+    },
+    "phosphating-chemicals": {
+      "src": "https://bizimages.withfloats.com/actual/c4d6f41ea37a4e74b51815b3ac7db24f.jpg",
+      "alt": "Phosphating Chemicals — industrial ingredient or raw material",
+      "sourcePage": "https://bizimages.withfloats.com/actual/c4d6f41ea37a4e74b51815b3ac7db24f.jpg"
+    },
+    "passivation-chemicals": {
+      "src": "https://www.callington.co.th/assets/components/phpthumbof/cache/s-weld-passivating-solution.f5f7b144f8cec9c58d711e7cadf0769e.jpg",
+      "alt": "Passivation Chemicals — industrial ingredient or raw material",
+      "sourcePage": "https://www.callington.co.th/assets/components/phpthumbof/cache/s-weld-passivating-solution.f5f7b144f8cec9c58d711e7cadf0769e.jpg"
+    },
+    "aluminium-foundry-fluxes": {
+      "src": "https://www.pyrotek.com/assets/FeaturedPageImages/_resampled/CroppedFocusedImageWzczNiw0ODksInkiLDBd/Flux-Promag.jpg",
+      "alt": "Aluminium Foundry Fluxes — industrial ingredient or raw material",
+      "sourcePage": "https://www.pyrotek.com/assets/FeaturedPageImages/_resampled/CroppedFocusedImageWzczNiw0ODksInkiLDBd/Flux-Promag.jpg"
+    },
+    "die-release-agents": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/1/NC/WH/JF/3457994/die-casting-release-agent-500x500.jpg",
+      "alt": "Die Release Agents — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/1/NC/WH/JF/3457994/die-casting-release-agent-500x500.jpg"
+    },
+    "foundry-additives": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2021/8/EN/PN/NY/13607829/foundry-additives-500x500.jpg",
+      "alt": "Foundry Additives — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2021/8/EN/PN/NY/13607829/foundry-additives-500x500.jpg"
+    },
+    "epoxy-resins": {
+      "src": "https://adseal.co.in/wp-content/uploads/2023/06/epoxy-resin.jpg",
+      "alt": "Epoxy Resins — polymer or resin raw material",
+      "sourcePage": "https://adseal.co.in/wp-content/uploads/2023/06/epoxy-resin.jpg"
+    },
+    "polyurethane-systems": {
+      "src": "https://s.alicdn.com/@sc04/kf/H3ef684c2410d4efeb646329e2b5a418ae/REANIN-Closed-Cell-Polyurethane-Spray-Foam-Insulation-Raw-Material-for-Sale.jpg",
+      "alt": "Polyurethane Systems — polymer or resin raw material",
+      "sourcePage": "https://s.alicdn.com/@sc04/kf/H3ef684c2410d4efeb646329e2b5a418ae/REANIN-Closed-Cell-Polyurethane-Spray-Foam-Insulation-Raw-Material-for-Sale.jpg"
+    },
+    "plasticisers": {
+      "src": "https://bsg-i.nbxc.com/product/ea/02/bb/c81ddd0366abbef59dfd3ebbd8.png%4095Q.webp",
+      "alt": "Plasticisers — polymer or resin raw material",
+      "sourcePage": "https://bsg-i.nbxc.com/product/ea/02/bb/c81ddd0366abbef59dfd3ebbd8.png%4095Q.webp"
+    },
+    "polymer-processing-aids": {
+      "src": "https://image.made-in-china.com/202f0j00kThBKMeykgrd/Acrylic-Processing-Aid-ACR-Promotes-Plasticization-of-PVC-Resin.webp",
+      "alt": "Polymer Processing Aids — polymer or resin raw material",
+      "sourcePage": "https://image.made-in-china.com/202f0j00kThBKMeykgrd/Acrylic-Processing-Aid-ACR-Promotes-Plasticization-of-PVC-Resin.webp"
+    },
+    "pvc-stabilizers": {
+      "src": "https://image.made-in-china.com/2f0j00wDYcgslJlhzN/Color-Wire-and-Cable-Material-PVC-Processing-Calcium-Zinc-Heat-Stabilizer.jpg",
+      "alt": "PVC Stabilizers — polymer or resin raw material",
+      "sourcePage": "https://image.made-in-china.com/2f0j00wDYcgslJlhzN/Color-Wire-and-Cable-Material-PVC-Processing-Calcium-Zinc-Heat-Stabilizer.jpg"
+    },
+    "titanium-dioxide": {
+      "src": "https://imrorwxhmkqolk5p-static.micyjz.com/cloud/loBpnKqlliSRkjojrnrqio/218.jpg",
+      "alt": "Titanium Dioxide — industrial ingredient or raw material",
+      "sourcePage": "https://imrorwxhmkqolk5p-static.micyjz.com/cloud/loBpnKqlliSRkjojrnrqio/218.jpg"
+    },
+    "dispersing-agents": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/11/HE/KV/OS/141562/paint-dispersing-agent-500x500.jpg",
+      "alt": "Dispersing Agents — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/11/HE/KV/OS/141562/paint-dispersing-agent-500x500.jpg"
+    },
+    "defoamers": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/6/JA/VN/RB/1521855/defoamer-chemical-500x500.jpg",
+      "alt": "Defoamers — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/6/JA/VN/RB/1521855/defoamer-chemical-500x500.jpg"
+    },
+    "acrylic-resins": {
+      "src": "https://www.anhuiderun.com/photo/ps172022111-good_thermal_stability_solvent_based_acrylic_resin_neocryl_b851_for_powder_coating.jpg",
+      "alt": "Acrylic Resins — industrial ingredient or raw material",
+      "sourcePage": "https://www.anhuiderun.com/photo/ps172022111-good_thermal_stability_solvent_based_acrylic_resin_neocryl_b851_for_powder_coating.jpg"
+    },
+    "concrete-admixtures": {
+      "src": "https://image.made-in-china.com/2f0j00YFNhtIeKLwgk/PCE-Liquid-for-Concrete-Water-Reducing-Agent.webp",
+      "alt": "Concrete Admixtures — industrial ingredient or raw material",
+      "sourcePage": "https://image.made-in-china.com/2f0j00YFNhtIeKLwgk/PCE-Liquid-for-Concrete-Water-Reducing-Agent.webp"
+    },
+    "tile-adhesive-additives": {
+      "src": "https://ikrorwxhpjiplk5p.ldycdn.com/cloud/ljBpiKlnlnSRmknrooqqip/chinacoat.png",
+      "alt": "Tile Adhesive Additives — industrial ingredient or raw material",
+      "sourcePage": "https://ikrorwxhpjiplk5p.ldycdn.com/cloud/ljBpiKlnlnSRmknrooqqip/chinacoat.png"
+    },
+    "surfactants": {
+      "src": "https://www.hitechchemicals.in/assets/images/products/surfactants.jpg",
+      "alt": "Surfactants — industrial ingredient or raw material",
+      "sourcePage": "https://www.hitechchemicals.in/assets/images/products/surfactants.jpg"
+    },
+    "chelating-agents": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/3/295121158/CG/MB/IL/8491889/chelating-agent-500x500.jpg",
+      "alt": "Chelating Agents — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/3/295121158/CG/MB/IL/8491889/chelating-agent-500x500.jpg"
+    },
+    "detergent-builders": {
+      "src": "https://image.made-in-china.com/2f0j00mbrfVKhkFZRS/Sodium-Tripolyphosphate-STPP-Powder-Industrial-Grade-Detergent-Builder.webp",
+      "alt": "Detergent Builders — industrial ingredient or raw material",
+      "sourcePage": "https://image.made-in-china.com/2f0j00mbrfVKhkFZRS/Sodium-Tripolyphosphate-STPP-Powder-Industrial-Grade-Detergent-Builder.webp"
+    },
+    "fragrance-compounds": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/4/WD/HO/PS/105371729/fragrance-compound-500x500.jpg",
+      "alt": "Fragrance Compounds — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/4/WD/HO/PS/105371729/fragrance-compound-500x500.jpg"
+    },
+    "textile-wetting-agents": {
+      "src": "https://cpimg.tistatic.com/9646707/b/5/textile-wetting-agent.jpg",
+      "alt": "Textile Wetting Agents — industrial ingredient or raw material",
+      "sourcePage": "https://cpimg.tistatic.com/9646707/b/5/textile-wetting-agent.jpg"
+    },
+    "textile-softeners": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2025/12/568090461/UM/ZU/AL/7746748/softener-for-pigment-printing-500x500.png",
+      "alt": "Textile Softeners — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2025/12/568090461/UM/ZU/AL/7746748/softener-for-pigment-printing-500x500.png"
+    },
+    "leather-fatliquors": {
+      "src": "https://s.alicdn.com/@sc04/kf/H6678e524f7084c339d6cc7e9a96f79fa3/Wholesale-Prices-ZSIVIROL-B3M-FATLIQUOR-Top-Quality-Auxiliary-Chemicals-Leather-Industry-Uses-ZSIVIROL-B3M-For-Sale.png",
+      "alt": "Leather Fatliquors — industrial ingredient or raw material",
+      "sourcePage": "https://s.alicdn.com/@sc04/kf/H6678e524f7084c339d6cc7e9a96f79fa3/Wholesale-Prices-ZSIVIROL-B3M-FATLIQUOR-Top-Quality-Auxiliary-Chemicals-Leather-Industry-Uses-ZSIVIROL-B3M-For-Sale.png"
+    },
+    "paper-retention-aids": {
+      "src": "https://www.waterpurifyingchemicals.com/photo/pl217731712-blufloc_f5517_paper_retention_and_dispersion_polymer_for_modern_papermaking_systems.jpg",
+      "alt": "Paper Retention Aids — industrial ingredient or raw material",
+      "sourcePage": "https://www.waterpurifyingchemicals.com/photo/pl217731712-blufloc_f5517_paper_retention_and_dispersion_polymer_for_modern_papermaking_systems.jpg"
+    },
+    "paper-sizing-agents": {
+      "src": "https://s.alicdn.com/@sc04/kf/Hd1bfd6eed2d345f0b531a08d09a31b54u/Alkyl-Ketene-Dimer-AKD-Emulsion-for-Papermaking-Surface-Neutral-Sizing-Agent.jpg",
+      "alt": "Paper Sizing Agents — industrial ingredient or raw material",
+      "sourcePage": "https://s.alicdn.com/@sc04/kf/Hd1bfd6eed2d345f0b531a08d09a31b54u/Alkyl-Ketene-Dimer-AKD-Emulsion-for-Papermaking-Surface-Neutral-Sizing-Agent.jpg"
+    },
+    "rubber-accelerators": {
+      "src": "https://s.alicdn.com/@sc04/kf/HTB1KtaKXLvsK1RjSspdq6AZepXaL/Best-Quality-Made-in-China-Factory-Price-Rubber-Accelerator-MBTS-DM-for-Tyre-for-Tire-for-Rubber.jpg",
+      "alt": "Rubber Accelerators — industrial ingredient or raw material",
+      "sourcePage": "https://s.alicdn.com/@sc04/kf/HTB1KtaKXLvsK1RjSspdq6AZepXaL/Best-Quality-Made-in-China-Factory-Price-Rubber-Accelerator-MBTS-DM-for-Tyre-for-Tire-for-Rubber.jpg"
+    },
+    "rubber-antioxidants": {
+      "src": "https://www.ftz-richon.com/uploads/202338516/antioxidant-6ppd-4020-n-1-3-dimethylbutyl-n509ba984-bc80-4ccf-9790-80f2d8059010.jpg",
+      "alt": "Rubber Antioxidants — industrial ingredient or raw material",
+      "sourcePage": "https://www.ftz-richon.com/uploads/202338516/antioxidant-6ppd-4020-n-1-3-dimethylbutyl-n509ba984-bc80-4ccf-9790-80f2d8059010.jpg"
+    },
+    "lubricant-additives": {
+      "src": "https://tiimg.tistatic.com/fp/1/005/326/zinc-dialkyl-dithiophosphate-437.jpg",
+      "alt": "Lubricant Additives — industrial ingredient or raw material",
+      "sourcePage": "https://tiimg.tistatic.com/fp/1/005/326/zinc-dialkyl-dithiophosphate-437.jpg"
+    },
+    "metalworking-fluids": {
+      "src": "https://susacdn.azureedge.net/product/Industrial/MasterFluid/MS585XT-54.jpg",
+      "alt": "Metalworking Fluids — industrial ingredient or raw material",
+      "sourcePage": "https://susacdn.azureedge.net/product/Industrial/MasterFluid/MS585XT-54.jpg"
+    },
+    "flotation-reagents": {
+      "src": "https://img1.exportersindia.com/product_images/bc-full/2023/9/7142491/potassium-amyl-xanthate-pax-1655231804-6394810.jpg",
+      "alt": "Flotation Reagents — industrial ingredient or raw material",
+      "sourcePage": "https://img1.exportersindia.com/product_images/bc-full/2023/9/7142491/potassium-amyl-xanthate-pax-1655231804-6394810.jpg"
+    },
+    "filtration-aids": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/2/BW/PE/GA/1125837/diatomaceous-earth-filter-aid-500x500.jpg",
+      "alt": "Filtration Aids — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/2/BW/PE/GA/1125837/diatomaceous-earth-filter-aid-500x500.jpg"
+    },
+    "sodium-silicate": {
+      "src": "https://lntsufin.com/storage/mediafiles/catalog/live/16820-1935/original/16820-1935_image_0.jpg",
+      "alt": "Sodium Silicate — industrial chemical raw material",
+      "sourcePage": "https://lntsufin.com/storage/mediafiles/catalog/live/16820-1935/original/16820-1935_image_0.jpg"
+    },
+    "hydrogen-peroxide": {
+      "src": "https://cdn11.bigcommerce.com/s-9aklphzoxx/images/stencil/600x600/products/122/471/Peroxide_BDrum__39579.1753148644.jpg?c=1",
+      "alt": "Hydrogen Peroxide — industrial chemical raw material",
+      "sourcePage": "https://cdn11.bigcommerce.com/s-9aklphzoxx/images/stencil/600x600/products/122/471/Peroxide_BDrum__39579.1753148644.jpg?c=1"
+    },
+    "calcium-carbonate": {
+      "src": "https://www.srggroup.info/images/blog/types-of-powdered-minerals-calcium-carbonate-talc-quartz-dolomite-china-clay-barytes.webp",
+      "alt": "Calcium Carbonate — industrial ingredient or raw material",
+      "sourcePage": "https://www.srggroup.info/images/blog/types-of-powdered-minerals-calcium-carbonate-talc-quartz-dolomite-china-clay-barytes.webp"
+    },
+    "talc-powder": {
+      "src": "https://www.srggroup.info/images/blog/types-of-powdered-minerals-calcium-carbonate-talc-quartz-dolomite-china-clay-barytes.webp",
+      "alt": "Talc Powder — industrial ingredient or raw material",
+      "sourcePage": "https://www.srggroup.info/images/blog/types-of-powdered-minerals-calcium-carbonate-talc-quartz-dolomite-china-clay-barytes.webp"
+    },
+    "bentonite": {
+      "src": "https://www.srggroup.info/images/blog/types-of-powdered-minerals-calcium-carbonate-talc-quartz-dolomite-china-clay-barytes.webp",
+      "alt": "Bentonite — industrial ingredient or raw material",
+      "sourcePage": "https://www.srggroup.info/images/blog/types-of-powdered-minerals-calcium-carbonate-talc-quartz-dolomite-china-clay-barytes.webp"
+    },
+    "activated-carbon": {
+      "src": "https://image.made-in-china.com/2f0j00fdSVcpUInloZ/Coal-Based-Granular-Activated-Carbon-for-Reduce-The-Water-Turbidity.webp",
+      "alt": "Activated Carbon — water treatment chemical",
+      "sourcePage": "https://image.made-in-china.com/2f0j00fdSVcpUInloZ/Coal-Based-Granular-Activated-Carbon-for-Reduce-The-Water-Turbidity.webp"
+    },
+    "sodium-bicarbonate": {
+      "src": "https://image.made-in-china.com/2f0j00mtpeDvGqJirR/Food-Grade-Sodium-Bicarbonate-Powder-High-Purity-Baking-Soda-for-Cooking-Baking.webp",
+      "alt": "Sodium Bicarbonate — industrial ingredient or raw material",
+      "sourcePage": "https://image.made-in-china.com/2f0j00mtpeDvGqJirR/Food-Grade-Sodium-Bicarbonate-Powder-High-Purity-Baking-Soda-for-Cooking-Baking.webp"
+    },
+    "calcium-chloride": {
+      "src": "https://cpimg.tistatic.com/4965240/b/4/calcium-chloride-flakes-74-.jpg",
+      "alt": "Calcium Chloride — industrial chemical raw material",
+      "sourcePage": "https://cpimg.tistatic.com/4965240/b/4/calcium-chloride-flakes-74-.jpg"
+    },
+    "magnesium-sulphate": {
+      "src": "https://2.wlimg.com/product_images/bc-full/2024/5/110357/magnesium-sulphate-bp-1715681685-7427229.jpeg",
+      "alt": "Magnesium Sulphate — vitamin or mineral ingredient",
+      "sourcePage": "https://2.wlimg.com/product_images/bc-full/2024/5/110357/magnesium-sulphate-bp-1715681685-7427229.jpeg"
+    },
+    "glycerine": {
+      "src": "https://i.ebayimg.com/images/g/h8EAAOSwczxfszXO/s-l1600.jpg",
+      "alt": "Glycerine — industrial ingredient or raw material",
+      "sourcePage": "https://i.ebayimg.com/images/g/h8EAAOSwczxfszXO/s-l1600.jpg"
+    },
+    "propylene-glycol": {
+      "src": "https://i.ebayimg.com/images/g/h8EAAOSwczxfszXO/s-l1600.jpg",
+      "alt": "Propylene Glycol — industrial ingredient or raw material",
+      "sourcePage": "https://i.ebayimg.com/images/g/h8EAAOSwczxfszXO/s-l1600.jpg"
+    },
+    "carbomer": {
+      "src": "https://www.wellgreenxa.com/uploads/8957/small/carbomer-940-polymerf2570.jpg",
+      "alt": "Carbomer — industrial ingredient or raw material",
+      "sourcePage": "https://www.wellgreenxa.com/uploads/8957/small/carbomer-940-polymerf2570.jpg"
+    },
+    "hpmc": {
+      "src": "https://ikrorwxhpjiplk5p.ldycdn.com/cloud/ljBpiKlnlnSRmknrooqqip/chinacoat.png",
+      "alt": "HPMC — industrial ingredient or raw material",
+      "sourcePage": "https://ikrorwxhpjiplk5p.ldycdn.com/cloud/ljBpiKlnlnSRmknrooqqip/chinacoat.png"
+    },
+    "redispersible-polymer-powder-rdp": {
+      "src": "https://ikrorwxhpjiplk5p.ldycdn.com/cloud/ljBpiKlnlnSRmknrooqqip/chinacoat.png",
+      "alt": "Redispersible Polymer Powder (RDP) — industrial ingredient or raw material",
+      "sourcePage": "https://ikrorwxhpjiplk5p.ldycdn.com/cloud/ljBpiKlnlnSRmknrooqqip/chinacoat.png"
+    },
+    "drilling-fluid-chemicals": {
+      "src": "https://image.made-in-china.com/2f0j00DOncFPyRMVpM/Barite-4-1-Drilling-Fluid-Additive.webp",
+      "alt": "Drilling Fluid Chemicals — industrial ingredient or raw material",
+      "sourcePage": "https://image.made-in-china.com/2f0j00DOncFPyRMVpM/Barite-4-1-Drilling-Fluid-Additive.webp"
+    },
+    "oilfield-polymers": {
+      "src": "https://image.made-in-china.com/2f0j00iaLqNgfcOouP/High-Quality-Water-Treatment-Agriculture-Chemical-Polymer-Partially-Drilling-Anionic-Polyacrylamide-PAM-Powder.jpg",
+      "alt": "Oilfield Polymers — industrial ingredient or raw material",
+      "sourcePage": "https://image.made-in-china.com/2f0j00iaLqNgfcOouP/High-Quality-Water-Treatment-Agriculture-Chemical-Polymer-Partially-Drilling-Anionic-Polyacrylamide-PAM-Powder.jpg"
+    },
+    "industrial-solvents": {
+      "src": "https://image.made-in-china.com/365f3j00EsYWLOZqZcpb/Naoh-Caustic-Soda-Pearls-Flakes-Sodium-Hydroxide-98-99-for-Detergent-Water-Treatment.webp",
+      "alt": "Industrial Solvents — industrial chemical raw material",
+      "sourcePage": "https://image.made-in-china.com/365f3j00EsYWLOZqZcpb/Naoh-Caustic-Soda-Pearls-Flakes-Sodium-Hydroxide-98-99-for-Detergent-Water-Treatment.webp"
+    },
+    "adhesive-resins-and-tackifiers": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/4/NN/MB/YR/18184355/hydrocarbon-resin-500x500.jpg",
+      "alt": "Adhesive Resins & Tackifiers — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/4/NN/MB/YR/18184355/hydrocarbon-resin-500x500.jpg"
+    },
+    "silicone-emulsions": {
+      "src": "https://image.made-in-china.com/2f0j00agrbeRNlOpoL/Silicone-Emulsion-60-for-Car-Care-Products.jpg",
+      "alt": "Silicone Emulsions — polymer or resin raw material",
+      "sourcePage": "https://image.made-in-china.com/2f0j00agrbeRNlOpoL/Silicone-Emulsion-60-for-Car-Care-Products.jpg"
+    },
+    "natural-colours": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/1/AC/NN/CQ/10254012/natural-food-colours-500x500.jpg",
+      "alt": "Natural Colours — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/1/AC/NN/CQ/10254012/natural-food-colours-500x500.jpg"
+    },
+    "food-flavours": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/7/TF/RA/HJ/1058146/food-flavour-compound-500x500.jpg",
+      "alt": "Food Flavours — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/7/TF/RA/HJ/1058146/food-flavour-compound-500x500.jpg"
+    },
+    "spice-extracts-and-oleoresins": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/5/YA/IX/LJ/13200367/spice-oleoresins-500x500.jpg",
+      "alt": "Spice Extracts & Oleoresins — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/5/YA/IX/LJ/13200367/spice-oleoresins-500x500.jpg"
+    },
+    "custom-food-stabilizer-systems": {
+      "src": "https://images.pexels.com/photos/5947523/pexels-photo-5947523.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Custom Food Stabilizer Systems — industrial ingredient or raw material",
+      "sourcePage": "https://images.pexels.com/photos/5947523/pexels-photo-5947523.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "custom-industrial-chemical-blends": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/4/MC/DY/HK/131476820/industrial-chemical-blends-500x500.jpg",
+      "alt": "Custom Industrial Chemical Blends — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/4/MC/DY/HK/131476820/industrial-chemical-blends-500x500.jpg"
+    },
+    "contract-manufacturing-and-private-label-sourcing": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/4/MC/DY/HK/131476820/industrial-chemical-blends-500x500.jpg",
+      "alt": "Contract Manufacturing & Private Label Sourcing — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/4/MC/DY/HK/131476820/industrial-chemical-blends-500x500.jpg"
+    },
+    "anhydrous-milk-fat-amf": {
+      "src": "https://cdn.open-pr.com/L/a/La21516328_g.jpg",
+      "alt": "Anhydrous Milk Fat (AMF) — dairy protein or milk ingredient",
+      "sourcePage": "https://cdn.open-pr.com/L/a/La21516328_g.jpg"
+    },
+    "buttermilk-powder": {
+      "src": "https://www.webstaurantstore.com/images/products/extra_large/701120/2412305.jpg",
+      "alt": "Buttermilk Powder — dairy protein or milk ingredient",
+      "sourcePage": "https://www.webstaurantstore.com/images/products/extra_large/701120/2412305.jpg"
+    },
+    "whey-permeate-powder": {
+      "src": "https://mlekovita.com.pl/storage/products/220/355219permeatserwatkiwproszku25kgw01jpg.jpg",
+      "alt": "Whey Permeate Powder — dairy protein or milk ingredient",
+      "sourcePage": "https://mlekovita.com.pl/storage/products/220/355219permeatserwatkiwproszku25kgw01jpg.jpg"
+    },
+    "milk-permeate-powder": {
+      "src": "https://d1l8km4g5s76x5.cloudfront.net/Production/exb_doc/2041/49392/2041_49392_48441_1409.png",
+      "alt": "Milk Permeate Powder — dairy protein or milk ingredient",
+      "sourcePage": "https://d1l8km4g5s76x5.cloudfront.net/Production/exb_doc/2041/49392/2041_49392_48441_1409.png"
+    },
+    "casein": {
+      "src": "https://spanish.sxzorui.com/photo/ps208637157-cas_9000_71_9_milk_protein_derived_rennet_casein_for_cheese.jpg",
+      "alt": "Casein — dairy protein or milk ingredient",
+      "sourcePage": "https://spanish.sxzorui.com/photo/ps208637157-cas_9000_71_9_milk_protein_derived_rennet_casein_for_cheese.jpg"
+    },
+    "rennet-enzyme": {
+      "src": "https://img2.tradewheel.com/uploads/images/products/1/5/0717325001776855200-rennet-powder-for-ch.jpg.webp",
+      "alt": "Rennet Enzyme — industrial ingredient or raw material",
+      "sourcePage": "https://img2.tradewheel.com/uploads/images/products/1/5/0717325001776855200-rennet-powder-for-ch.jpg.webp"
+    },
+    "cheese-starter-cultures": {
+      "src": "https://pro-syr.ru/image/cache/catalog/tovary/zakvaski/hansen/zakvaska-hansen-r-703-50u-850x850.jpg",
+      "alt": "Cheese Starter Cultures — industrial ingredient or raw material",
+      "sourcePage": "https://pro-syr.ru/image/cache/catalog/tovary/zakvaski/hansen/zakvaska-hansen-r-703-50u-850x850.jpg"
+    },
+    "vital-wheat-gluten": {
+      "src": "https://www.bakersauthority.com/cdn/shop/products/vital-wheat-gluten.jpg",
+      "alt": "Vital Wheat Gluten — industrial ingredient or raw material",
+      "sourcePage": "https://www.bakersauthority.com/cdn/shop/products/vital-wheat-gluten.jpg"
+    },
+    "instant-dry-yeast": {
+      "src": "https://www.bakersauthority.com/cdn/shop/products/yeast-A_fba1b3ec-a688-49dc-9bf6-a1fc39ec544d.jpg?v=1659082676",
+      "alt": "Instant Dry Yeast — industrial ingredient or raw material",
+      "sourcePage": "https://www.bakersauthority.com/cdn/shop/products/yeast-A_fba1b3ec-a688-49dc-9bf6-a1fc39ec544d.jpg?v=1659082676"
+    },
+    "cocoa-powder": {
+      "src": "https://cdnimg.webstaurantstore.com/images/products/large/716630/2463239.jpg",
+      "alt": "Cocoa Powder — industrial ingredient or raw material",
+      "sourcePage": "https://cdnimg.webstaurantstore.com/images/products/large/716630/2463239.jpg"
+    },
+    "potato-starch": {
+      "src": "https://images.squarespace-cdn.com/content/v1/6090a3e908fff025fb610159/1700605170927-OBFOMBC7JJ2GF12WZS4D/POTATO-STARCH.jpg?format=1000w",
+      "alt": "Potato Starch — starch or fibre ingredient",
+      "sourcePage": "https://images.squarespace-cdn.com/content/v1/6090a3e908fff025fb610159/1700605170927-OBFOMBC7JJ2GF12WZS4D/POTATO-STARCH.jpg?format=1000w"
+    },
+    "pea-starch": {
+      "src": "https://www.ingredion.com/content/dam/ingredion/na/us/en/products/pea-starch.jpg",
+      "alt": "Pea Starch — starch or fibre ingredient",
+      "sourcePage": "https://www.ingredion.com/content/dam/ingredion/na/us/en/products/pea-starch.jpg"
+    },
+    "rice-protein-concentrate": {
+      "src": "https://wholesale.bulksupplements.com/cdn/shop/files/RiceProteinConcentrate_50lbs.jpg?v=1718053097&width=1445",
+      "alt": "Rice Protein Concentrate — plant protein powder",
+      "sourcePage": "https://wholesale.bulksupplements.com/cdn/shop/files/RiceProteinConcentrate_50lbs.jpg?v=1718053097&width=1445"
+    },
+    "calcium-propionate": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/7/322934829/OG/JK/GZ/1469672/calcium-propionate-powder-500x500.jpg",
+      "alt": "Calcium Propionate — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/7/322934829/OG/JK/GZ/1469672/calcium-propionate-powder-500x500.jpg"
+    },
+    "sodium-citrate": {
+      "src": "https://www.ingredientsonline.com/wp-content/uploads/2020/12/Sodium-Citrate.jpg",
+      "alt": "Sodium Citrate — industrial ingredient or raw material",
+      "sourcePage": "https://www.ingredientsonline.com/wp-content/uploads/2020/12/Sodium-Citrate.jpg"
+    },
+    "glucono-delta-lactone-gdl": {
+      "src": "https://www.ingredientsonline.com/wp-content/uploads/2022/05/Glucono-Delta-Lactone-GDL.jpg",
+      "alt": "Glucono Delta Lactone (GDL) — industrial ingredient or raw material",
+      "sourcePage": "https://www.ingredientsonline.com/wp-content/uploads/2022/05/Glucono-Delta-Lactone-GDL.jpg"
+    },
+    "ascorbyl-palmitate": {
+      "src": "https://www.ingredientsonline.com/wp-content/uploads/2020/12/Ascorbyl-Palmitate.jpg",
+      "alt": "Ascorbyl Palmitate — industrial ingredient or raw material",
+      "sourcePage": "https://www.ingredientsonline.com/wp-content/uploads/2020/12/Ascorbyl-Palmitate.jpg"
+    },
+    "inulin": {
+      "src": "https://image.made-in-china.com/202f0j00cEeBCaLGglbM/Zio-Water-Soluble-Dietary-Fiber-Powder-Inulin-From-Chicory.webp",
+      "alt": "Inulin — nutraceutical ingredient or premix",
+      "sourcePage": "https://image.made-in-china.com/202f0j00cEeBCaLGglbM/Zio-Water-Soluble-Dietary-Fiber-Powder-Inulin-From-Chicory.webp"
+    },
+    "fructooligosaccharides-fos": {
+      "src": "https://liftmode.com/cdn/shop/files/fructooligosaccharides_500g_34oz_1_1.png?v=1714419800",
+      "alt": "Fructooligosaccharides (FOS) — nutraceutical ingredient or premix",
+      "sourcePage": "https://liftmode.com/cdn/shop/files/fructooligosaccharides_500g_34oz_1_1.png?v=1714419800"
+    },
+    "probiotic-premix": {
+      "src": "assets/product-images/vitamin-mineral-premix.svg",
+      "alt": "Probiotic Premix — nutraceutical ingredient or premix",
+      "sourcePage": "assets/product-images/vitamin-mineral-premix.svg"
+    },
+    "electrolyte-premix": {
+      "src": "assets/product-images/vitamin-mineral-premix.svg",
+      "alt": "Electrolyte Premix — nutraceutical ingredient or premix",
+      "sourcePage": "assets/product-images/vitamin-mineral-premix.svg"
+    },
+    "taurine": {
+      "src": "https://cdn0.woolworths.media/content/wowproductimages/large/1097619005_6.jpg",
+      "alt": "Taurine — nutraceutical ingredient or premix",
+      "sourcePage": "https://cdn0.woolworths.media/content/wowproductimages/large/1097619005_6.jpg"
+    },
+    "l-carnitine": {
+      "src": "https://image.made-in-china.com/2f0j00zKOlTRqBaPgu/Factory-Supply-High-Quality-L-Carnitine-Powder-CAS-541-15-1.webp",
+      "alt": "L-Carnitine — nutraceutical ingredient or premix",
+      "sourcePage": "https://image.made-in-china.com/2f0j00zKOlTRqBaPgu/Factory-Supply-High-Quality-L-Carnitine-Powder-CAS-541-15-1.webp"
+    },
+    "bcaa-blend": {
+      "src": "https://gatsport.com/cdn/shop/products/bcaa-powder-715325.jpg?v=1754634686",
+      "alt": "BCAA Blend — nutraceutical ingredient or premix",
+      "sourcePage": "https://gatsport.com/cdn/shop/products/bcaa-powder-715325.jpg?v=1754634686"
+    },
+    "pharmaceutical-grade-lactose": {
+      "src": "https://farmel.nl/media/cache/image_square/media/uploads/blocks/68ff2644a353a_68ff26449c2e7.jpeg",
+      "alt": "Pharmaceutical Grade Lactose — pharmaceutical excipient powder",
+      "sourcePage": "https://farmel.nl/media/cache/image_square/media/uploads/blocks/68ff2644a353a_68ff26449c2e7.jpeg"
+    },
+    "microcrystalline-cellulose-mcc": {
+      "src": "https://www.maplebiotech.co.in/PHARMACEUTICAL%20EXCIPIENTS%20Product%20Image/AMBICEL%20MCC%20101%20-%201.png",
+      "alt": "Microcrystalline Cellulose (MCC) — pharmaceutical excipient powder",
+      "sourcePage": "https://www.maplebiotech.co.in/PHARMACEUTICAL%20EXCIPIENTS%20Product%20Image/AMBICEL%20MCC%20101%20-%201.png"
+    },
+    "povidone-k30": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/5/QU/PE/TE/1361811/povidone-k30-500x500.jpg",
+      "alt": "Povidone K30 — pharmaceutical excipient powder",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/5/QU/PE/TE/1361811/povidone-k30-500x500.jpg"
+    },
+    "magnesium-stearate-pharma-grade": {
+      "src": "https://yashenterprisess.com/assets/img/webp/prd-Magnesium-Stearate.webp",
+      "alt": "Magnesium Stearate (Pharma Grade) — pharmaceutical excipient powder",
+      "sourcePage": "https://yashenterprisess.com/assets/img/webp/prd-Magnesium-Stearate.webp"
+    },
+    "croscarmellose-sodium": {
+      "src": "https://yashenterprisess.com/assets/img/webp/prd-Croscarmellose-Sodium.webp",
+      "alt": "Croscarmellose Sodium — pharmaceutical excipient powder",
+      "sourcePage": "https://yashenterprisess.com/assets/img/webp/prd-Croscarmellose-Sodium.webp"
+    },
+    "sodium-starch-glycolate": {
+      "src": "https://7cad390533514c32acc8-75d23ce06fcfaf780446d85d50c33f7b.ssl.cf6.rackcdn.com/sc/1767841615-normal-PI11328.JPG",
+      "alt": "Sodium Starch Glycolate — pharmaceutical excipient powder",
+      "sourcePage": "https://7cad390533514c32acc8-75d23ce06fcfaf780446d85d50c33f7b.ssl.cf6.rackcdn.com/sc/1767841615-normal-PI11328.JPG"
+    },
+    "crospovidone": {
+      "src": "https://yashenterprisess.com/assets/img/webp/prd-Crospovidone.webp",
+      "alt": "Crospovidone — pharmaceutical excipient powder",
+      "sourcePage": "https://yashenterprisess.com/assets/img/webp/prd-Crospovidone.webp"
+    },
+    "colloidal-silicon-dioxide": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/9/VB/NN/RW/2476429/colloidal-silicon-dioxide-500x500.jpg",
+      "alt": "Colloidal Silicon Dioxide — pharmaceutical excipient powder",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/9/VB/NN/RW/2476429/colloidal-silicon-dioxide-500x500.jpg"
+    },
+    "sodium-lauryl-ether-sulphate-sles-70": {
+      "src": "https://image.made-in-china.com/2f0j00vMPiqEFdMYcm/Detergent-Chemical-Raw-Materials-CAS-68891-38-3-Liquid-Soap-Material-Sodium-Laureth-Sulfate-SLES-70-.jpg",
+      "alt": "Sodium Lauryl Ether Sulphate (SLES 70%) — industrial ingredient or raw material",
+      "sourcePage": "https://image.made-in-china.com/2f0j00vMPiqEFdMYcm/Detergent-Chemical-Raw-Materials-CAS-68891-38-3-Liquid-Soap-Material-Sodium-Laureth-Sulfate-SLES-70-.jpg"
+    },
+    "linear-alkylbenzene-sulphonic-acid-labsa": {
+      "src": "https://img2.grofrom.com/keaichemical/11b1c81d1e447fd9b90a0f0519c83249.webp",
+      "alt": "Linear Alkylbenzene Sulphonic Acid (LABSA) — industrial ingredient or raw material",
+      "sourcePage": "https://img2.grofrom.com/keaichemical/11b1c81d1e447fd9b90a0f0519c83249.webp"
+    },
+    "cocamidopropyl-betaine-capb": {
+      "src": "https://image.made-in-china.com/365f3j00MvneUoryMick/Light-Yellow-Liquid-Mtl-Surfactant-Cocamidopropyl-Betaine-Cab-45-for-Personal-Care-Chemicals.webp",
+      "alt": "Cocamidopropyl Betaine (CAPB) — industrial ingredient or raw material",
+      "sourcePage": "https://image.made-in-china.com/365f3j00MvneUoryMick/Light-Yellow-Liquid-Mtl-Surfactant-Cocamidopropyl-Betaine-Cab-45-for-Personal-Care-Chemicals.webp"
+    },
+    "alpha-olefin-sulphonate-aos": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/4/300238115/CB/GS/BD/1075749/alpha-olefin-sulfonate-aos-500x500.jpg",
+      "alt": "Alpha Olefin Sulphonate (AOS) — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/4/300238115/CB/GS/BD/1075749/alpha-olefin-sulfonate-aos-500x500.jpg"
+    },
+    "alcohol-ethoxylates": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/6/317854046/KT/HP/UV/2315659/alcohol-ethoxylates-500x500.jpg",
+      "alt": "Alcohol Ethoxylates — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/6/317854046/KT/HP/UV/2315659/alcohol-ethoxylates-500x500.jpg"
+    },
+    "sodium-metasilicate": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/6/XJ/ZA/JG/1328130/sodium-metasilicate-500x500.jpg",
+      "alt": "Sodium Metasilicate — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/6/XJ/ZA/JG/1328130/sodium-metasilicate-500x500.jpg"
+    },
+    "sodium-tripolyphosphate-stpp": {
+      "src": "https://image.made-in-china.com/2f0j00mbrfVKhkFZRS/Sodium-Tripolyphosphate-STPP-Powder-Industrial-Grade-Detergent-Builder.webp",
+      "alt": "Sodium Tripolyphosphate (STPP) — industrial ingredient or raw material",
+      "sourcePage": "https://image.made-in-china.com/2f0j00mbrfVKhkFZRS/Sodium-Tripolyphosphate-STPP-Powder-Industrial-Grade-Detergent-Builder.webp"
+    },
+    "soda-ash-light": {
+      "src": "https://image.made-in-china.com/2f0j00nKcGzQbCdvGQ/Soda-Ash-Light-Sodium-Carbonate-Powder.webp",
+      "alt": "Soda Ash Light — industrial ingredient or raw material",
+      "sourcePage": "https://image.made-in-china.com/2f0j00nKcGzQbCdvGQ/Soda-Ash-Light-Sodium-Carbonate-Powder.webp"
+    },
+    "ferric-chloride": {
+      "src": "https://italian.fecl3ferricchloride.com/photo/pt35299369-96_min_fecl3_7705_08_0_anhydrous_ferric_chloride_for_water_treatment.jpg",
+      "alt": "Ferric Chloride — water treatment chemical",
+      "sourcePage": "https://italian.fecl3ferricchloride.com/photo/pt35299369-96_min_fecl3_7705_08_0_anhydrous_ferric_chloride_for_water_treatment.jpg"
+    },
+    "aluminium-sulphate-alum": {
+      "src": "https://www.aojinchem.com/uploads/1276.jpg",
+      "alt": "Aluminium Sulphate (Alum) — water treatment chemical",
+      "sourcePage": "https://www.aojinchem.com/uploads/1276.jpg"
+    },
+    "polyamine-coagulant": {
+      "src": "https://spanish.waterpurifyingchemicals.com/photo/pl175171442-low_molecular_weight_polyamine_am501_chemicals_used_in_water_treatment_sewage_treatment_chemicals.jpg",
+      "alt": "Polyamine Coagulant — water treatment chemical",
+      "sourcePage": "https://spanish.waterpurifyingchemicals.com/photo/pl175171442-low_molecular_weight_polyamine_am501_chemicals_used_in_water_treatment_sewage_treatment_chemicals.jpg"
+    },
+    "polydadmac": {
+      "src": "https://image.made-in-china.com/2f0j00NDwvzMAHpyqP/Bluwat-Water-Treatment-Chemicals-for-Potable-Water-Wastewater-Treatment.jpg",
+      "alt": "PolyDADMAC — water treatment chemical",
+      "sourcePage": "https://image.made-in-china.com/2f0j00NDwvzMAHpyqP/Bluwat-Water-Treatment-Chemicals-for-Potable-Water-Wastewater-Treatment.jpg"
+    },
+    "sodium-aluminate": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/6/316132415/EB/WM/UU/1285541/sodium-aluminate-powder-500x500.jpg",
+      "alt": "Sodium Aluminate — water treatment chemical",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/6/316132415/EB/WM/UU/1285541/sodium-aluminate-powder-500x500.jpg"
+    },
+    "wastewater-defoamer": {
+      "src": "https://www.chemtexspeciality.com/wp-content/uploads/2023/02/Defoamer.jpg",
+      "alt": "Wastewater Defoamer — water treatment chemical",
+      "sourcePage": "https://www.chemtexspeciality.com/wp-content/uploads/2023/02/Defoamer.jpg"
+    },
+    "bacterial-nutrient-blend-effluent": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/12/CP/JS/JT/12656397/biological-nutrient-for-wastewater-treatment-500x500.jpg",
+      "alt": "Bacterial Nutrient Blend for Effluent — water treatment chemical",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/12/CP/JS/JT/12656397/biological-nutrient-for-wastewater-treatment-500x500.jpg"
+    },
+    "polyethylene-wax": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/4/300225462/DR/IL/IL/1200836/polyethylene-wax-powder-500x500.jpg",
+      "alt": "Polyethylene Wax — polymer or resin raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/4/300225462/DR/IL/IL/1200836/polyethylene-wax-powder-500x500.jpg"
+    },
+    "silicone-oil": {
+      "src": "https://www.water-treatmentchemical.com/photo/pl206293607-100_pure_50_100_350_750_1000_5000_12500_cst_pdms_dimethyl_silicone_oil.jpg",
+      "alt": "Silicone Oil — polymer or resin raw material",
+      "sourcePage": "https://www.water-treatmentchemical.com/photo/pl206293607-100_pure_50_100_350_750_1000_5000_12500_cst_pdms_dimethyl_silicone_oil.jpg"
+    },
+    "pvc-processing-aid": {
+      "src": "https://image.made-in-china.com/2f0j00wDYcgslJlhzN/Color-Wire-and-Cable-Material-PVC-Processing-Calcium-Zinc-Heat-Stabilizer.jpg",
+      "alt": "PVC Processing Aid — polymer or resin raw material",
+      "sourcePage": "https://image.made-in-china.com/2f0j00wDYcgslJlhzN/Color-Wire-and-Cable-Material-PVC-Processing-Calcium-Zinc-Heat-Stabilizer.jpg"
+    },
+    "organic-peroxides": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/5/306998426/KB/BF/SA/1935475/organic-peroxide-500x500.jpg",
+      "alt": "Organic Peroxides — polymer or resin raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/5/306998426/KB/BF/SA/1935475/organic-peroxide-500x500.jpg"
+    },
+    "polycarboxylate-ether-pce-superplasticizer": {
+      "src": "https://image.made-in-china.com/2f0j00YFNhtIeKLwgk/PCE-Liquid-for-Concrete-Water-Reducing-Agent.webp",
+      "alt": "Polycarboxylate Ether (PCE) Superplasticizer — industrial ingredient or raw material",
+      "sourcePage": "https://image.made-in-china.com/2f0j00YFNhtIeKLwgk/PCE-Liquid-for-Concrete-Water-Reducing-Agent.webp"
+    },
+    "calcium-formate": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/7/323133472/YN/VC/TV/12697112/calcium-formate-500x500.jpg",
+      "alt": "Calcium Formate — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/7/323133472/YN/VC/TV/12697112/calcium-formate-500x500.jpg"
+    },
+    "palm-olein": {
+      "src": "https://www.fortunepalm.com/images/products/palm-olein.jpg",
+      "alt": "Palm Olein — industrial ingredient or raw material",
+      "sourcePage": "https://www.fortunepalm.com/images/products/palm-olein.jpg"
+    },
+    "palm-stearin": {
+      "src": "https://s.alicdn.com/@sc04/kf/A9281046e20c84a3d97d4cd4903dc692an.png",
+      "alt": "Palm Stearin — industrial ingredient or raw material",
+      "sourcePage": "https://s.alicdn.com/@sc04/kf/A9281046e20c84a3d97d4cd4903dc692an.png"
+    },
+    "bakery-margarine": {
+      "src": "https://eccolofoods.com/cdn/shop/files/IMG_3199_600x600.jpg?v=1762372880",
+      "alt": "Bakery Margarine — industrial ingredient or raw material",
+      "sourcePage": "https://eccolofoods.com/cdn/shop/files/IMG_3199_600x600.jpg?v=1762372880"
+    },
+    "cocoa-butter-equivalent-cbe": {
+      "src": "https://static.wixstatic.com/media/b7199a_c33b099a3ce940f9808c5a7c39429ebe~mv2.jpg/v1/fill/w_800%2Ch_800%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/b7199a_c33b099a3ce940f9808c5a7c39429ebe~mv2.jpg",
+      "alt": "Cocoa Butter Equivalent (CBE) — industrial ingredient or raw material",
+      "sourcePage": "https://static.wixstatic.com/media/b7199a_c33b099a3ce940f9808c5a7c39429ebe~mv2.jpg/v1/fill/w_800%2Ch_800%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/b7199a_c33b099a3ce940f9808c5a7c39429ebe~mv2.jpg"
+    },
+    "mbts-rubber-accelerator": {
+      "src": "https://s.alicdn.com/@sc04/kf/HTB1KtaKXLvsK1RjSspdq6AZepXaL/Best-Quality-Made-in-China-Factory-Price-Rubber-Accelerator-MBTS-DM-for-Tyre-for-Tire-for-Rubber.jpg",
+      "alt": "MBTS Rubber Accelerator — industrial ingredient or raw material",
+      "sourcePage": "https://s.alicdn.com/@sc04/kf/HTB1KtaKXLvsK1RjSspdq6AZepXaL/Best-Quality-Made-in-China-Factory-Price-Rubber-Accelerator-MBTS-DM-for-Tyre-for-Tire-for-Rubber.jpg"
+    },
+    "cbs-rubber-accelerator": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/9/DZ/LP/ET/2096396/rubber-accelerator-cbs-500x500.jpg",
+      "alt": "CBS Rubber Accelerator — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/9/DZ/LP/ET/2096396/rubber-accelerator-cbs-500x500.jpg"
+    },
+    "tmtd-rubber-accelerator": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/4/QK/VS/HM/7489648/tdq-rubber-accelerator-500x500.jpg",
+      "alt": "TMTD Rubber Accelerator — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/4/QK/VS/HM/7489648/tdq-rubber-accelerator-500x500.jpg"
+    },
+    "6ppd-rubber-antioxidant": {
+      "src": "https://www.ftz-richon.com/uploads/202338516/antioxidant-6ppd-4020-n-1-3-dimethylbutyl-n509ba984-bc80-4ccf-9790-80f2d8059010.jpg",
+      "alt": "6PPD Rubber Antioxidant — industrial ingredient or raw material",
+      "sourcePage": "https://www.ftz-richon.com/uploads/202338516/antioxidant-6ppd-4020-n-1-3-dimethylbutyl-n509ba984-bc80-4ccf-9790-80f2d8059010.jpg"
+    },
+    "tmq-rubber-antioxidant": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/3/YE/RK/HU/1468821/tmq-rubber-antioxidant-500x500.jpg",
+      "alt": "TMQ Rubber Antioxidant — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/3/YE/RK/HU/1468821/tmq-rubber-antioxidant-500x500.jpg"
+    },
+    "zinc-oxide-rubber-grade": {
+      "src": "https://www.chemical-sales.com/upload/images/03/ef4a82bb-a929-4897-b7c3-d1d6580f89e2.jpg",
+      "alt": "Zinc Oxide (Rubber Grade) — industrial ingredient or raw material",
+      "sourcePage": "https://www.chemical-sales.com/upload/images/03/ef4a82bb-a929-4897-b7c3-d1d6580f89e2.jpg"
+    },
+    "potassium-amyl-xanthate-pax": {
+      "src": "https://img1.exportersindia.com/product_images/bc-full/2023/9/7142491/potassium-amyl-xanthate-pax-1655231804-6394810.jpg",
+      "alt": "Potassium Amyl Xanthate (PAX) — industrial ingredient or raw material",
+      "sourcePage": "https://img1.exportersindia.com/product_images/bc-full/2023/9/7142491/potassium-amyl-xanthate-pax-1655231804-6394810.jpg"
+    },
+    "sodium-isopropyl-xanthate-sipx": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/5/307063476/BN/PM/ZL/4693428/sodium-isopropyl-xanthate-sipx-500x500.jpg",
+      "alt": "Sodium Isopropyl Xanthate (SIPX) — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/5/307063476/BN/PM/ZL/4693428/sodium-isopropyl-xanthate-sipx-500x500.jpg"
+    },
+    "mibc-frother": {
+      "src": "https://thaichemalliance.asia/uploads/products/6a2787e5c21c0.png",
+      "alt": "MIBC Frother — industrial ingredient or raw material",
+      "sourcePage": "https://thaichemalliance.asia/uploads/products/6a2787e5c21c0.png"
+    },
+    "drilling-grade-barite": {
+      "src": "https://images.pexels.com/photos/257770/pexels-photo-257770.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Industrial machinery and steel pipework",
+      "sourcePage": "https://images.pexels.com/photos/257770/pexels-photo-257770.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "pac-lv": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/4/UD/KF/JW/3457375/pac-lv-drilling-fluid-500x500.jpg",
+      "alt": "PAC-LV — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/4/UD/KF/JW/3457375/pac-lv-drilling-fluid-500x500.jpg"
+    },
+    "oilfield-corrosion-inhibitor": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/3/JB/BD/SL/11806896/oilfield-corrosion-inhibitor-500x500.jpg",
+      "alt": "Oilfield Corrosion Inhibitor — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/3/JB/BD/SL/11806896/oilfield-corrosion-inhibitor-500x500.jpg"
+    },
+    "oilfield-demulsifier": {
+      "src": "https://images.pexels.com/photos/5411674/pexels-photo-5411674.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Oilfield Demulsifier — industrial ingredient or raw material",
+      "sourcePage": "https://images.pexels.com/photos/5411674/pexels-photo-5411674.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "textile-levelling-agent": {
+      "src": "https://5.imimg.com/data5/VF/VW/QH/SELLER-4032105/aezo-free-dye-fixer-500x500.jpg",
+      "alt": "Textile Levelling Agent — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/VF/VW/QH/SELLER-4032105/aezo-free-dye-fixer-500x500.jpg"
+    },
+    "dye-fixing-agent": {
+      "src": "https://5.imimg.com/data5/VF/VW/QH/SELLER-4032105/aezo-free-dye-fixer-500x500.jpg",
+      "alt": "Dye Fixing Agent — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/VF/VW/QH/SELLER-4032105/aezo-free-dye-fixer-500x500.jpg"
+    },
+    "paper-defoamer": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/1/CH/DB/FO/1736658/paper-defoamer-500x500.jpg",
+      "alt": "Paper Defoamer — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/1/CH/DB/FO/1736658/paper-defoamer-500x500.jpg"
+    },
+    "paper-biocide": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/2/QA/MJ/GW/2118102/paper-biocide-500x500.jpg",
+      "alt": "Paper Biocide — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/2/QA/MJ/GW/2118102/paper-biocide-500x500.jpg"
+    },
+    "chelated-zinc-edta": {
+      "src": "https://arableacres.com/media/catalog/product/cache/6e0cacada9c00c250923a3dd4dd4907f/h/a/haifa_micro_products.jpg",
+      "alt": "Chelated Zinc EDTA — industrial ingredient or raw material",
+      "sourcePage": "https://arableacres.com/media/catalog/product/cache/6e0cacada9c00c250923a3dd4dd4907f/h/a/haifa_micro_products.jpg"
+    },
+    "chelated-iron-edta": {
+      "src": "https://arableacres.com/media/catalog/product/cache/6e0cacada9c00c250923a3dd4dd4907f/h/a/haifa_micro_products.jpg",
+      "alt": "Chelated Iron EDTA — industrial ingredient or raw material",
+      "sourcePage": "https://arableacres.com/media/catalog/product/cache/6e0cacada9c00c250923a3dd4dd4907f/h/a/haifa_micro_products.jpg"
+    },
+    "agricultural-micronutrient-premix": {
+      "src": "https://arableacres.com/media/catalog/product/cache/6e0cacada9c00c250923a3dd4dd4907f/h/a/haifa_micro_products.jpg",
+      "alt": "Micronutrient Premix — industrial ingredient or raw material",
+      "sourcePage": "https://arableacres.com/media/catalog/product/cache/6e0cacada9c00c250923a3dd4dd4907f/h/a/haifa_micro_products.jpg"
+    },
+    "water-soluble-npk-blend": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/5/306246637/VB/VX/FY/147107970/water-soluble-npk-fertilizer-500x500.jpg",
+      "alt": "Water-Soluble NPK Blend — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/5/306246637/VB/VX/FY/147107970/water-soluble-npk-fertilizer-500x500.jpg"
+    },
+    "acid-pickling-inhibitor": {
+      "src": "https://www.chemtexspeciality.com/wp-content/uploads/2023/02/Pickling-Inhibitor.jpg",
+      "alt": "Acid Pickling Inhibitor — industrial ingredient or raw material",
+      "sourcePage": "https://www.chemtexspeciality.com/wp-content/uploads/2023/02/Pickling-Inhibitor.jpg"
+    },
+    "rust-preventive-chemicals": {
+      "src": "https://hnti.co.in/assets/images/products/p-axxatec-80-c.webp",
+      "alt": "Rust Preventive Chemicals — industrial ingredient or raw material",
+      "sourcePage": "https://hnti.co.in/assets/images/products/p-axxatec-80-c.webp"
+    },
+    "choline-chloride": {
+      "src": "https://images.pexels.com/photos/7782871/pexels-photo-7782871.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Choline Chloride — industrial ingredient or raw material",
+      "sourcePage": "https://images.pexels.com/photos/7782871/pexels-photo-7782871.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "dl-methionine": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/8/333304702/GA/OE/JC/1962697/dl-methionine-feed-grade-500x500.jpg",
+      "alt": "DL-Methionine — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/8/333304702/GA/OE/JC/1962697/dl-methionine-feed-grade-500x500.jpg"
+    },
+    "l-lysine-hcl": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/8/333304707/CR/OW/IM/1962697/l-lysine-hcl-feed-grade-500x500.jpg",
+      "alt": "L-Lysine HCl — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/8/333304707/CR/OW/IM/1962697/l-lysine-hcl-feed-grade-500x500.jpg"
+    },
+    "l-threonine": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/8/333304710/JE/JJ/OB/1962697/l-threonine-feed-grade-500x500.jpg",
+      "alt": "L-Threonine — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/8/333304710/JE/JJ/OB/1962697/l-threonine-feed-grade-500x500.jpg"
+    },
+    "feed-vitamin-mineral-premix": {
+      "src": "https://images.pexels.com/photos/12627160/pexels-photo-12627160.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Assorted powdered seasonings and seeds",
+      "sourcePage": "https://images.pexels.com/photos/12627160/pexels-photo-12627160.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "dicalcium-phosphate-dcp": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/9/FT/KA/VF/1391042/dicalcium-phosphate-dcp-500x500.jpg",
+      "alt": "Dicalcium Phosphate (DCP) — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/9/FT/KA/VF/1391042/dicalcium-phosphate-dcp-500x500.jpg"
+    },
+    "sodium-sulphate-anhydrous": {
+      "src": "https://image.made-in-china.com/2f0j00kWfRYhZqZmaE/Sodium-Sulphate-Anhydrous-99-Industrial-Grade.webp",
+      "alt": "Sodium Sulphate Anhydrous — industrial ingredient or raw material",
+      "sourcePage": "https://image.made-in-china.com/2f0j00kWfRYhZqZmaE/Sodium-Sulphate-Anhydrous-99-Industrial-Grade.webp"
+    },
+    "borax-pentahydrate": {
+      "src": "https://www.yixinchemical.com/photo/pt197600844-safe_to_use_borax_pentahydrate_for_standards_with_99_9_min_purity_exhibits_ph_of_7_0_8_5.jpg",
+      "alt": "Borax Pentahydrate — industrial ingredient or raw material",
+      "sourcePage": "https://www.yixinchemical.com/photo/pt197600844-safe_to_use_borax_pentahydrate_for_standards_with_99_9_min_purity_exhibits_ph_of_7_0_8_5.jpg"
+    },
+    "feldspar-powder": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/6/318279930/LL/ND/XN/1036866/feldspar-powder-500x500.jpg",
+      "alt": "Feldspar Powder — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/6/318279930/LL/ND/XN/1036866/feldspar-powder-500x500.jpg"
+    },
+    "kaolin-china-clay": {
+      "src": "https://qorexint.co.uk/wp-content/uploads/2026/10/Qorex_Kaolin_Brochure_v2_r6.pdf",
+      "alt": "Kaolin (China Clay) — industrial ingredient or raw material",
+      "sourcePage": "https://qorexint.co.uk/wp-content/uploads/2026/10/Qorex_Kaolin_Brochure_v2_r6.pdf"
+    },
+    "zirconium-silicate": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/6/MQ/UB/UA/3906341/zirconium-silicate-500x500.jpg",
+      "alt": "Zirconium Silicate — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2022/6/MQ/UB/UA/3906341/zirconium-silicate-500x500.jpg"
+    },
+    "soda-ash-dense": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/5/306131232/VP/EG/EB/1021158/soda-ash-dense-500x500.jpg",
+      "alt": "Soda Ash Dense — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/5/306131232/VP/EG/EB/1021158/soda-ash-dense-500x500.jpg"
+    },
+    "stearic-acid": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/5/307087202/SH/BO/GC/1197931/stearic-acid-flakes-500x500.jpg",
+      "alt": "Stearic Acid — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/5/307087202/SH/BO/GC/1197931/stearic-acid-flakes-500x500.jpg"
+    },
+    "coconut-fatty-acid": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/6/319299563/RA/MK/YD/15333631/coconut-fatty-acid-500x500.jpg",
+      "alt": "Coconut Fatty Acid — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/6/319299563/RA/MK/YD/15333631/coconut-fatty-acid-500x500.jpg"
+    },
+    "palm-fatty-acid-distillate-pfad": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/6/319299611/LH/EP/GO/15333631/palm-fatty-acid-distillate-pfad-500x500.jpg",
+      "alt": "Palm Fatty Acid Distillate (PFAD) — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/6/319299611/LH/EP/GO/15333631/palm-fatty-acid-distillate-pfad-500x500.jpg"
+    },
+    "soap-noodles": {
+      "src": "https://images.pexels.com/photos/17571841/pexels-photo-17571841.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Soap products and raw-material packaging",
+      "sourcePage": "https://images.pexels.com/photos/17571841/pexels-photo-17571841.jpeg?auto=compress&cs=tinysrgb&w=900"
+    },
+    "fatty-alcohols": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/6/319299744/SE/JC/HR/15333631/fatty-alcohols-500x500.jpg",
+      "alt": "Fatty Alcohols — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/6/319299744/SE/JC/HR/15333631/fatty-alcohols-500x500.jpg"
+    },
+    "methyl-ester-sulphonate-mes": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/6/319300004/FT/FQ/MG/15333631/methyl-ester-sulphonate-mes-500x500.jpg",
+      "alt": "Methyl Ester Sulphonate (MES) — industrial ingredient or raw material",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/6/319300004/FT/FQ/MG/15333631/methyl-ester-sulphonate-mes-500x500.jpg"
+    },
+    "alphonso-mango-pulp": {
+      "src": "https://www.jainfarmfresh.com/_next/image?q=75&url=%2Fassets%2Fproduct_detail%2Fleft_image%2Fretail%2F441.png&w=640",
+      "alt": "Alphonso Mango Pulp — fruit pulp or puree ingredient",
+      "sourcePage": "https://www.jainfarmfresh.com/_next/image?q=75&url=%2Fassets%2Fproduct_detail%2Fleft_image%2Fretail%2F441.png&w=640"
+    },
+    "totapuri-mango-pulp": {
+      "src": "https://hopewellexports.in/images/product/product-totapuri.jpg",
+      "alt": "Totapuri Mango Pulp — fruit pulp or puree ingredient",
+      "sourcePage": "https://hopewellexports.in/images/product/product-totapuri.jpg"
+    },
+    "kesar-mango-pulp": {
+      "src": "https://sushi-sklep.pl/environment/cache/images/productGfx_25008_750_750/Kesar-Owoce-Mango-Pulpa-Przecier-Do-Deserow-Puree-o-Smaku-Mango-850g-TRS.webp",
+      "alt": "Kesar Mango Pulp — fruit pulp or puree ingredient",
+      "sourcePage": "https://sushi-sklep.pl/environment/cache/images/productGfx_25008_750_750/Kesar-Owoce-Mango-Pulpa-Przecier-Do-Deserow-Puree-o-Smaku-Mango-850g-TRS.webp"
+    },
+    "pink-guava-pulp": {
+      "src": "https://cdn10.bigcommerce.com/s-f70ch/products/467/images/804/IMG_5984__27083.1736909963.1280.1280.jpg?c=2",
+      "alt": "Pink Guava Pulp — fruit pulp or puree ingredient",
+      "sourcePage": "https://cdn10.bigcommerce.com/s-f70ch/products/467/images/804/IMG_5984__27083.1736909963.1280.1280.jpg?c=2"
+    },
+    "white-guava-pulp": {
+      "src": "https://www.cropottofoods.com/images/White-Guava-PulpPuree.jpg",
+      "alt": "White Guava Pulp — fruit pulp or puree ingredient",
+      "sourcePage": "https://www.cropottofoods.com/images/White-Guava-PulpPuree.jpg"
+    },
+    "papaya-pulp": {
+      "src": "https://cpimg.tistatic.com/10383203/b/4/Aseptic-Yellow-Papaya-Pulp..jpg",
+      "alt": "Papaya Pulp — fruit pulp or puree ingredient",
+      "sourcePage": "https://cpimg.tistatic.com/10383203/b/4/Aseptic-Yellow-Papaya-Pulp..jpg"
+    },
+    "pineapple-pulp": {
+      "src": "https://www.webstaurantstore.com/images/products/large/669871/2320149.jpg",
+      "alt": "Pineapple Pulp — fruit pulp or puree ingredient",
+      "sourcePage": "https://www.webstaurantstore.com/images/products/large/669871/2320149.jpg"
+    },
+    "banana-puree": {
+      "src": "https://www.gourmetimports.com/images/product/large/banana-puree-details-1s-4632.jpg",
+      "alt": "Banana Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://www.gourmetimports.com/images/product/large/banana-puree-details-1s-4632.jpg"
+    },
+    "mango-powder": {
+      "src": "https://cpimg.tistatic.com/11447249/b/4/Spray-Dried-Mango-Powder..jpg",
+      "alt": "Mango Powder — fruit-derived powder",
+      "sourcePage": "https://cpimg.tistatic.com/11447249/b/4/Spray-Dried-Mango-Powder..jpg"
+    },
+    "banana-powder": {
+      "src": "https://2.wlimg.com/product_images/bc-full/2025/10/14647401/dehydrated-banana-powder-1759741406-8370769.jpeg",
+      "alt": "Banana Powder — fruit-derived powder",
+      "sourcePage": "https://2.wlimg.com/product_images/bc-full/2025/10/14647401/dehydrated-banana-powder-1759741406-8370769.jpeg"
+    },
+    "guava-powder": {
+      "src": "https://cpimg.tistatic.com/12834119/b/4/Guava-Fruit-Spray-Dried-Powder..jpg",
+      "alt": "Guava Powder — fruit-derived powder",
+      "sourcePage": "https://cpimg.tistatic.com/12834119/b/4/Guava-Fruit-Spray-Dried-Powder..jpg"
+    },
+    "papaya-powder": {
+      "src": "https://www.medikonda.com/cdn/shop/articles/Papaya-Powder_d29d7d1c-5873-4ebc-ac57-43feca0e88a6_2000x.webp?v=1754655504",
+      "alt": "Papaya Powder — fruit-derived powder",
+      "sourcePage": "https://www.medikonda.com/cdn/shop/articles/Papaya-Powder_d29d7d1c-5873-4ebc-ac57-43feca0e88a6_2000x.webp?v=1754655504"
+    },
+    "pineapple-powder": {
+      "src": "https://botanyauraco.in/cdn/shop/files/pineapple-powder-ananas-comosus-natural-fruit-powder.png?v=1766426953&width=1445",
+      "alt": "Pineapple Powder — fruit-derived powder",
+      "sourcePage": "https://botanyauraco.in/cdn/shop/files/pineapple-powder-ananas-comosus-natural-fruit-powder.png?v=1766426953&width=1445"
+    },
+    "amla-powder": {
+      "src": "https://tiimg.tistatic.com/fp/2/008/933/dried-amla-powders-158.jpg",
+      "alt": "Amla Powder — fruit-derived powder",
+      "sourcePage": "https://tiimg.tistatic.com/fp/2/008/933/dried-amla-powders-158.jpg"
+    },
+    "apple-puree": {
+      "src": "https://cdn.tortino.pl/13051-large_default/puree-jablko-tortino-100-pasteryzowane-paleta-750-kg-1505-kg-hurt-produkcja-horeca.jpg",
+      "alt": "Apple Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://cdn.tortino.pl/13051-large_default/puree-jablko-tortino-100-pasteryzowane-paleta-750-kg-1505-kg-hurt-produkcja-horeca.jpg"
+    },
+    "pear-puree": {
+      "src": "https://image.made-in-china.com/2f0j00YnztjHuZaIgc/Pear-Puree-Concentrate-with-High-Quality.webp",
+      "alt": "Pear Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://image.made-in-china.com/2f0j00YnztjHuZaIgc/Pear-Puree-Concentrate-with-High-Quality.webp"
+    },
+    "lychee-puree": {
+      "src": "https://shop.classicfinefoods.hk/19568-large_default/lychee-from-madagascar-100-puree-1-kg-.jpg",
+      "alt": "Lychee Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://shop.classicfinefoods.hk/19568-large_default/lychee-from-madagascar-100-puree-1-kg-.jpg"
+    },
+    "passion-fruit-puree": {
+      "src": "https://static.tildacdn.com/tild3561-3538-4634-b666-346461363135/__1.jpg",
+      "alt": "Passion Fruit Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://static.tildacdn.com/tild3561-3538-4634-b666-346461363135/__1.jpg"
+    },
+    "strawberry-puree": {
+      "src": "https://mayers.com.au/Images/ProductImages/Original/8028.jpg",
+      "alt": "Strawberry Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://mayers.com.au/Images/ProductImages/Original/8028.jpg"
+    },
+    "raspberry-puree": {
+      "src": "https://cdnimg.webstaurantstore.com/images/products/large/625065/2496172.jpg",
+      "alt": "Raspberry Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://cdnimg.webstaurantstore.com/images/products/large/625065/2496172.jpg"
+    },
+    "blueberry-puree": {
+      "src": "https://alimentsduquebec.com/files/20230213/bleuets_1676320524.png",
+      "alt": "Blueberry Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://alimentsduquebec.com/files/20230213/bleuets_1676320524.png"
+    },
+    "blackberry-puree": {
+      "src": "https://azzadgourmet.com/image/cache/catalog/Resize%20Ponthier/Blackberry%20Puree-1017002-800x800.jpg",
+      "alt": "Blackberry Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://azzadgourmet.com/image/cache/catalog/Resize%20Ponthier/Blackberry%20Puree-1017002-800x800.jpg"
+    },
+    "cherry-puree": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/5/307236678/XY/DH/EV/14834931/cherry-puree-500x500.jpg",
+      "alt": "Cherry Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/5/307236678/XY/DH/EV/14834931/cherry-puree-500x500.jpg"
+    },
+    "peach-puree": {
+      "src": "https://terkongida.com/images/seftalipure.png",
+      "alt": "Peach Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://terkongida.com/images/seftalipure.png"
+    },
+    "plum-puree": {
+      "src": "https://cdn.tortino.pl/13066-large_default/puree-sliwka-tortino-100-pasteryzowane-paleta-750-kg-1505-kg-hurt-produkcja-horeca.jpg",
+      "alt": "Plum Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://cdn.tortino.pl/13066-large_default/puree-sliwka-tortino-100-pasteryzowane-paleta-750-kg-1505-kg-hurt-produkcja-horeca.jpg"
+    },
+    "apricot-puree": {
+      "src": "https://www.puratos.fi/content/dam/finland/images/products/Vivafil%20Apricot%20aprikoosit%C3%A4yte.jpeg/jcr%3Acontent/renditions/cq5dam.web.1280.1280.webp",
+      "alt": "Apricot Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://www.puratos.fi/content/dam/finland/images/products/Vivafil%20Apricot%20aprikoosit%C3%A4yte.jpeg/jcr%3Acontent/renditions/cq5dam.web.1280.1280.webp"
+    },
+    "watermelon-puree": {
+      "src": "https://bierfrucht.com/cdn/shop/files/Watermelon-aseptic-fruit-puree-44lb-bag.png?v=1780431352",
+      "alt": "Watermelon Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://bierfrucht.com/cdn/shop/files/Watermelon-aseptic-fruit-puree-44lb-bag.png?v=1780431352"
+    },
+    "muskmelon-puree": {
+      "src": "https://saboreiaavida.nestle.pt/sites/default/files/styles/receita_card_620x560/public/2020-12/Pure_de_Meloa.png?h=fd38a500&itok=dYWsJVbU",
+      "alt": "Muskmelon Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://saboreiaavida.nestle.pt/sites/default/files/styles/receita_card_620x560/public/2020-12/Pure_de_Meloa.png?h=fd38a500&itok=dYWsJVbU"
+    },
+    "kiwi-puree": {
+      "src": "https://cdn.tortino.pl/13055-large_default/puree-kiwi-tortino-100-pasteryzowane-paleta-750-kg-1505-kg-hurt-produkcja-horeca.jpg",
+      "alt": "Kiwi Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://cdn.tortino.pl/13055-large_default/puree-kiwi-tortino-100-pasteryzowane-paleta-750-kg-1505-kg-hurt-produkcja-horeca.jpg"
+    },
+    "avocado-puree": {
+      "src": "https://sapodaklak.com/wp-content/uploads/2020/09/Frozen-avocado-puree-1kg-Box.jpg",
+      "alt": "Avocado Puree — fruit pulp or puree ingredient",
+      "sourcePage": "https://sapodaklak.com/wp-content/uploads/2020/09/Frozen-avocado-puree-1kg-Box.jpg"
+    },
+    "pomegranate-preparation": {
+      "src": "https://www.melissas.com/cdn/shop/products/3-packages-5-ounces-each-image-of-pomegranate-arils-5-oz-fruit-32735155191852_600x600.jpg?v=1671635095",
+      "alt": "Pomegranate Preparation — fruit pulp or puree ingredient",
+      "sourcePage": "https://www.melissas.com/cdn/shop/products/3-packages-5-ounces-each-image-of-pomegranate-arils-5-oz-fruit-32735155191852_600x600.jpg?v=1671635095"
+    },
+    "jamun-pulp": {
+      "src": "https://aus.vadilalglobal.com/cdn/shop/files/Jamun_Pulp_1.png?v=1733910518&width=1946",
+      "alt": "Jamun Pulp — fruit pulp or puree ingredient",
+      "sourcePage": "https://aus.vadilalglobal.com/cdn/shop/files/Jamun_Pulp_1.png?v=1733910518&width=1946"
+    },
+    "chikoo-sapota-pulp": {
+      "src": "https://vadilalglobal.com/cdn/shop/files/Chikoo_Pulp.png?v=1725703941&width=1946",
+      "alt": "Chikoo (Sapota) Pulp — fruit pulp or puree ingredient",
+      "sourcePage": "https://vadilalglobal.com/cdn/shop/files/Chikoo_Pulp.png?v=1725703941&width=1946"
+    },
+    "custard-apple-sitaphal-pulp": {
+      "src": "https://dyimg77.exportersindia.com/product_images/bc-full/2026/1/4972094/frozen-custard-apple-pulp-1767331398-8512406.jpeg",
+      "alt": "Custard Apple (Sitaphal) Pulp — fruit pulp or puree ingredient",
+      "sourcePage": "https://dyimg77.exportersindia.com/product_images/bc-full/2026/1/4972094/frozen-custard-apple-pulp-1767331398-8512406.jpeg"
+    },
+    "jackfruit-pulp": {
+      "src": "https://foodcare.in/cdn/shop/files/Gemini_Generated_Image_tzkyyetzkyyetzky_2e5571d7-38b3-4354-bb43-66319a856e00.png?v=1768273352&width=1445",
+      "alt": "Jackfruit Pulp — fruit pulp or puree ingredient",
+      "sourcePage": "https://foodcare.in/cdn/shop/files/Gemini_Generated_Image_tzkyyetzkyyetzky_2e5571d7-38b3-4354-bb43-66319a856e00.png?v=1768273352&width=1445"
+    },
+    "tamarind-paste": {
+      "src": "https://pekis.net/sites/default/files/2025-02/Tamarind.jpg",
+      "alt": "Tamarind Paste — fruit pulp or puree ingredient",
+      "sourcePage": "https://pekis.net/sites/default/files/2025-02/Tamarind.jpg"
+    },
+    "amla-pulp": {
+      "src": "https://agrobridgefoods.com/images/product/fruit-pulps-concentrates/amla-pulp-2.jpg",
+      "alt": "Amla Pulp — fruit pulp or puree ingredient",
+      "sourcePage": "https://agrobridgefoods.com/images/product/fruit-pulps-concentrates/amla-pulp-2.jpg"
+    },
+    "tomato-paste": {
+      "src": "https://mojo.generalmills.com/api/public/content/0isZW6yERI-Rv668Bdc2TQ_gmi_hi_res_jpeg.jpeg?t=bc0cec1fd4bc4c35b967df95af8c1fcc&v=42e661c9",
+      "alt": "Tomato Paste — fruit pulp or puree ingredient",
+      "sourcePage": "https://mojo.generalmills.com/api/public/content/0isZW6yERI-Rv668Bdc2TQ_gmi_hi_res_jpeg.jpeg?t=bc0cec1fd4bc4c35b967df95af8c1fcc&v=42e661c9"
+    },
+    "mango-juice-concentrate": {
+      "src": "https://sgp1.vultrobjects.com/vinutwebmain/products/uploads/2022/07/Mango-cocentrate-100_-juice_200kg.jpg",
+      "alt": "Mango Juice Concentrate — fruit juice concentrate",
+      "sourcePage": "https://sgp1.vultrobjects.com/vinutwebmain/products/uploads/2022/07/Mango-cocentrate-100_-juice_200kg.jpg"
+    },
+    "apple-juice-concentrate": {
+      "src": "https://beerco.com.au/cdn/shop/files/v4pd8W3jjE.webp?v=1721106838&width=2000",
+      "alt": "Apple Juice Concentrate — fruit juice concentrate",
+      "sourcePage": "https://beerco.com.au/cdn/shop/files/v4pd8W3jjE.webp?v=1721106838&width=2000"
+    },
+    "pineapple-juice-concentrate": {
+      "src": "https://sgp1.vultrobjects.com/vinutwebmain/products/uploads/2019/12/200L_Drum_Pineapple_Juice_Drink_Concentrate.jpg",
+      "alt": "Pineapple Juice Concentrate — fruit juice concentrate",
+      "sourcePage": "https://sgp1.vultrobjects.com/vinutwebmain/products/uploads/2019/12/200L_Drum_Pineapple_Juice_Drink_Concentrate.jpg"
+    },
+    "guava-juice-concentrate": {
+      "src": "https://s.alicdn.com/@sc04/kf/A7b26b324352041efb26fca5b3bd46f90Y/200kg-apple-juice-concentrate-price-Guave-Juice-Lemon-Juice-Concentrate-by-Beverage-Manufacturers-Vietnam.jpg",
+      "alt": "Guava Juice Concentrate — fruit juice concentrate",
+      "sourcePage": "https://s.alicdn.com/@sc04/kf/A7b26b324352041efb26fca5b3bd46f90Y/200kg-apple-juice-concentrate-price-Guave-Juice-Lemon-Juice-Concentrate-by-Beverage-Manufacturers-Vietnam.jpg"
+    },
+    "orange-juice-concentrate": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2025/7/524252755/WK/QQ/SP/102678522/orange-juice-concentrate-500x500.jpg",
+      "alt": "Orange Juice Concentrate — fruit juice concentrate",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2025/7/524252755/WK/QQ/SP/102678522/orange-juice-concentrate-500x500.jpg"
+    },
+    "lemon-juice-concentrate": {
+      "src": "https://www.zainfresh.com/assets/images/products/lemon-juice-concentrate-clear.jpg",
+      "alt": "Lemon Juice Concentrate — fruit juice concentrate",
+      "sourcePage": "https://www.zainfresh.com/assets/images/products/lemon-juice-concentrate-clear.jpg"
+    },
+    "pomegranate-juice-concentrate": {
+      "src": "https://images.tridge.com/600x600/attachment-file/1d/ff/66/1dff6692c1797970e2c0069c38941e75b9fab8e9/Screen_Shot_2022-01-28_at_15.40.47.png",
+      "alt": "Pomegranate Juice Concentrate — fruit juice concentrate",
+      "sourcePage": "https://images.tridge.com/600x600/attachment-file/1d/ff/66/1dff6692c1797970e2c0069c38941e75b9fab8e9/Screen_Shot_2022-01-28_at_15.40.47.png"
+    },
+    "grape-juice-concentrate": {
+      "src": "https://cdn-img.freshdi.com/480x480/files/c6310391755f497d98a41657b93f52227cae25.png",
+      "alt": "Grape Juice Concentrate — fruit juice concentrate",
+      "sourcePage": "https://cdn-img.freshdi.com/480x480/files/c6310391755f497d98a41657b93f52227cae25.png"
+    },
+    "passion-fruit-juice-concentrate": {
+      "src": "https://imgproducts.yellowpagesvn.com/395773057/drum-passion-fruit-juice-concentrate.jpg",
+      "alt": "Passion Fruit Juice Concentrate — fruit juice concentrate",
+      "sourcePage": "https://imgproducts.yellowpagesvn.com/395773057/drum-passion-fruit-juice-concentrate.jpg"
+    },
+    "lime-juice-concentrate": {
+      "src": "https://cdnimg.webstaurantstore.com/images/products/large/106194/1892949.jpg",
+      "alt": "Lime Juice Concentrate — fruit juice concentrate",
+      "sourcePage": "https://cdnimg.webstaurantstore.com/images/products/large/106194/1892949.jpg"
+    },
+    "strawberry-powder": {
+      "src": "https://images-cdn.ubuy.com.sa/66e587ca62a213502b085f94-freeze-dried-strawberry-powder-for.jpg",
+      "alt": "Strawberry Powder — fruit-derived powder",
+      "sourcePage": "https://images-cdn.ubuy.com.sa/66e587ca62a213502b085f94-freeze-dried-strawberry-powder-for.jpg"
+    },
+    "blueberry-powder": {
+      "src": "https://arcticfarms.com/cdn/shop/files/blueberry_46dd9ff8-8a3f-4da6-8156-57c25431e4dd_grande.jpg?v=1764330171",
+      "alt": "Blueberry Powder — fruit-derived powder",
+      "sourcePage": "https://arcticfarms.com/cdn/shop/files/blueberry_46dd9ff8-8a3f-4da6-8156-57c25431e4dd_grande.jpg?v=1764330171"
+    },
+    "raspberry-powder": {
+      "src": "https://www.znaturalfoods.com/cdn-cgi/image/width%3D828/https%3A/r2.znaturalfoods.com/product-images/5212336947337/1764172615740-mxuuxzdd.webp",
+      "alt": "Raspberry Powder — fruit-derived powder",
+      "sourcePage": "https://www.znaturalfoods.com/cdn-cgi/image/width%3D828/https%3A/r2.znaturalfoods.com/product-images/5212336947337/1764172615740-mxuuxzdd.webp"
+    },
+    "pomegranate-powder": {
+      "src": "https://i5.walmartimages.com/asr/1694c53f-90ec-4696-88a3-59fada98e54d.07475dcb238aaf88fa02cf94959c5c02.jpeg",
+      "alt": "Pomegranate Powder — fruit-derived powder",
+      "sourcePage": "https://i5.walmartimages.com/asr/1694c53f-90ec-4696-88a3-59fada98e54d.07475dcb238aaf88fa02cf94959c5c02.jpeg"
+    },
+    "apple-juice-powder": {
+      "src": "https://img2.exportersindia.com/product_images/bc-full/2024/4/13208354/spray-dried-apple-fruit-powder-1712902611-7380683.jpg",
+      "alt": "Apple Juice Powder — fruit-derived powder",
+      "sourcePage": "https://img2.exportersindia.com/product_images/bc-full/2024/4/13208354/spray-dried-apple-fruit-powder-1712902611-7380683.jpg"
+    },
+    "pineapple-juice-powder": {
+      "src": "https://botanyauraco.in/cdn/shop/files/pineapple-powder-ananas-comosus-natural-fruit-powder.png?v=1766426953&width=1445",
+      "alt": "Pineapple Juice Powder — fruit-derived powder",
+      "sourcePage": "https://botanyauraco.in/cdn/shop/files/pineapple-powder-ananas-comosus-natural-fruit-powder.png?v=1766426953&width=1445"
+    },
+    "passion-fruit-powder": {
+      "src": "https://www.gosupps.com/media/catalog/product/cache/25/image/1500x/040ec09b1e35df139433887a97daa66f/6/1/61FFzc_OIgL._AC_.jpg",
+      "alt": "Passion Fruit Powder — fruit-derived powder",
+      "sourcePage": "https://www.gosupps.com/media/catalog/product/cache/25/image/1500x/040ec09b1e35df139433887a97daa66f/6/1/61FFzc_OIgL._AC_.jpg"
+    },
+    "dragon-fruit-powder": {
+      "src": "https://wildernesspoets.com/cdn/shop/files/12ozDragonFruitcropped_600x.png?v=1772142020",
+      "alt": "Dragon Fruit Powder — fruit-derived powder",
+      "sourcePage": "https://wildernesspoets.com/cdn/shop/files/12ozDragonFruitcropped_600x.png?v=1772142020"
+    },
+    "blackcurrant-powder": {
+      "src": "https://ricco.co.nz/cdn/shop/files/hfAIBLi3aIgLjbUy1Dzeko51vtEBKwRrbDib8x47Mhg.jpg?v=1769652544",
+      "alt": "Blackcurrant Powder — fruit-derived powder",
+      "sourcePage": "https://ricco.co.nz/cdn/shop/files/hfAIBLi3aIgLjbUy1Dzeko51vtEBKwRrbDib8x47Mhg.jpg?v=1769652544"
+    },
+    "cranberry-powder": {
+      "src": "https://urbanplatter.com/cdn/shop/files/11616-01-Freeze-Dried-Cranberry-Powder-40g.jpg?v=1727797231",
+      "alt": "Cranberry Powder — fruit-derived powder",
+      "sourcePage": "https://urbanplatter.com/cdn/shop/files/11616-01-Freeze-Dried-Cranberry-Powder-40g.jpg?v=1727797231"
+    },
+    "jackfruit-powder": {
+      "src": "https://2.wlimg.com/product_images/bc-500/2025/5/14568752/jackfruit-powder-1747158431-8062631.jpg",
+      "alt": "Jackfruit Powder — fruit-derived powder",
+      "sourcePage": "https://2.wlimg.com/product_images/bc-500/2025/5/14568752/jackfruit-powder-1747158431-8062631.jpg"
+    },
+    "coconut-water-powder": {
+      "src": "https://images-static.nykaa.com/media/catalog/product/3/0/30b3f7b8904342607212.jpg",
+      "alt": "Coconut Water Powder — fruit-derived powder",
+      "sourcePage": "https://images-static.nykaa.com/media/catalog/product/3/0/30b3f7b8904342607212.jpg"
+    },
+    "cafe-fruit-purees": {
+      "src": "https://www.gourmetimports.com/images/product/large/banana-puree-details-1s-4632.jpg",
+      "alt": "Cafe Fruit Purees — beverage ingredient or inclusion",
+      "sourcePage": "https://www.gourmetimports.com/images/product/large/banana-puree-details-1s-4632.jpg"
+    },
+    "fruit-crushes-and-cocktail-mixers": {
+      "src": "https://rallisingh.com/cdn/shop/files/MixFruitCrushfront_jpg.jpg?v=1771323798",
+      "alt": "Fruit Crushes & Cocktail Mixers — beverage ingredient or inclusion",
+      "sourcePage": "https://rallisingh.com/cdn/shop/files/MixFruitCrushfront_jpg.jpg?v=1771323798"
+    },
+    "flavoured-beverage-syrups": {
+      "src": "https://cashmeresyrups.com.au/cdn/shop/files/CafePackwhitebg1-12048.png?v=1714703414&width=1946",
+      "alt": "Flavoured Beverage Syrups — beverage ingredient or inclusion",
+      "sourcePage": "https://cashmeresyrups.com.au/cdn/shop/files/CafePackwhitebg1-12048.png?v=1714703414&width=1946"
+    },
+    "coffee-and-cafe-sauces": {
+      "src": "https://graocoffee.co/cdn/shop/collections/sauces-09.jpg?v=1721899278",
+      "alt": "Coffee & Cafe Sauces — beverage ingredient or inclusion",
+      "sourcePage": "https://graocoffee.co/cdn/shop/collections/sauces-09.jpg?v=1721899278"
+    },
+    "frappe-and-beverage-base-powders": {
+      "src": "https://down-ph.img.susercontent.com/file/ph-11134207-7r98v-lowcygwj73gvf0",
+      "alt": "Frappe & Beverage Base Powders — beverage ingredient or inclusion",
+      "sourcePage": "https://down-ph.img.susercontent.com/file/ph-11134207-7r98v-lowcygwj73gvf0"
+    },
+    "milkshake-premixes": {
+      "src": "https://www.dawnfoods.com/-/media/dawnfoods/images/products/milkshake-mix.jpg",
+      "alt": "Milkshake Premixes — beverage ingredient or inclusion",
+      "sourcePage": "https://www.dawnfoods.com/-/media/dawnfoods/images/products/milkshake-mix.jpg"
+    },
+    "bubble-tea-and-milk-tea-premixes": {
+      "src": "https://img06.weeecdn.com/item/image/459/461/1B8A7F979BFE0DEB.jpeg",
+      "alt": "Bubble Tea & Milk Tea Premixes — beverage ingredient or inclusion",
+      "sourcePage": "https://img06.weeecdn.com/item/image/459/461/1B8A7F979BFE0DEB.jpeg"
+    },
+    "popping-boba": {
+      "src": "https://i5.walmartimages.com/seo/Fusion-Select-Strawberry-Mango-Passion-Fruit-Bursting-Boba-Popping-Boba-Pearls-Fruit-Tea-Snack-Toppings_b69d7df5-fe29-45cf-8c6c-59568cd3dd4c.f4c1de7f186ff4902440c639d4233729.png?odnBg=FFFFFF&odnHeight=768&odnWidth=768",
+      "alt": "Popping Boba — beverage ingredient or inclusion",
+      "sourcePage": "https://i5.walmartimages.com/seo/Fusion-Select-Strawberry-Mango-Passion-Fruit-Bursting-Boba-Popping-Boba-Pearls-Fruit-Tea-Snack-Toppings_b69d7df5-fe29-45cf-8c6c-59568cd3dd4c.f4c1de7f186ff4902440c639d4233729.png?odnBg=FFFFFF&odnHeight=768&odnWidth=768"
+    },
+    "tapioca-pearls": {
+      "src": "https://pictures-ghana.jijistatic.net/60343100_NjIwLTYyMC1hMGM3NzYxMmJi.webp",
+      "alt": "Tapioca Pearls — beverage ingredient or inclusion",
+      "sourcePage": "https://pictures-ghana.jijistatic.net/60343100_NjIwLTYyMC1hMGM3NzYxMmJi.webp"
+    },
+    "nata-de-coco": {
+      "src": "https://static.wixstatic.com/media/02c90d_268bea0984b94890b9c6b1f9094e0879~mv2.jpg/v1/fill/w_640%2Ch_460%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/02c90d_268bea0984b94890b9c6b1f9094e0879~mv2.jpg",
+      "alt": "Nata de Coco — beverage ingredient or inclusion",
+      "sourcePage": "https://static.wixstatic.com/media/02c90d_268bea0984b94890b9c6b1f9094e0879~mv2.jpg/v1/fill/w_640%2Ch_460%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/02c90d_268bea0984b94890b9c6b1f9094e0879~mv2.jpg"
+    },
+    "konjac-jelly-pearls": {
+      "src": "https://yizkonjac.com/upfile/2022/20220426171153954.jpg",
+      "alt": "Konjac Jelly Pearls — beverage ingredient or inclusion",
+      "sourcePage": "https://yizkonjac.com/upfile/2022/20220426171153954.jpg"
+    },
+    "fruit-jellies-and-beverage-inclusions": {
+      "src": "https://sunwide.com.au/cdn/shop/files/ChatGPTImageJun30_2026_10_31_15PM.png?v=1784203322",
+      "alt": "Fruit Jellies & Beverage Inclusions — beverage ingredient or inclusion",
+      "sourcePage": "https://sunwide.com.au/cdn/shop/files/ChatGPTImageJun30_2026_10_31_15PM.png?v=1784203322"
+    },
+    "smoothie-and-slush-bases": {
+      "src": "https://static.wixstatic.com/media/64779f_55194b3d96a74559b3dc7e04db81c5ee~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/64779f_55194b3d96a74559b3dc7e04db81c5ee~mv2.png",
+      "alt": "Smoothie & Slush Bases — beverage ingredient or inclusion",
+      "sourcePage": "https://static.wixstatic.com/media/64779f_55194b3d96a74559b3dc7e04db81c5ee~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/64779f_55194b3d96a74559b3dc7e04db81c5ee~mv2.png"
+    },
+    "iced-tea-and-lemonade-premixes": {
+      "src": "https://chaayos.com/cdn/shop/files/8906069841337_3.jpg?v=1747820566",
+      "alt": "Iced Tea & Lemonade Premixes — beverage ingredient or inclusion",
+      "sourcePage": "https://chaayos.com/cdn/shop/files/8906069841337_3.jpg?v=1747820566"
+    },
+    "tea-and-coffee-concentrates": {
+      "src": "https://mawiyafoods.com/wp-content/uploads/2022/05/lemon-juice-concentrate.jpg",
+      "alt": "Tea & Coffee Concentrates — beverage ingredient or inclusion",
+      "sourcePage": "https://mawiyafoods.com/wp-content/uploads/2022/05/lemon-juice-concentrate.jpg"
+    },
+    "hot-chocolate-and-mocha-premixes": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/8/330176146/VC/HN/SU/1920344/hot-chocolate-premix-500x500.jpg",
+      "alt": "Hot Chocolate & Mocha Premixes — beverage ingredient or inclusion",
+      "sourcePage": "https://5.imimg.com/data5/SELLER/Default/2023/8/330176146/VC/HN/SU/1920344/hot-chocolate-premix-500x500.jpg"
+    },
+    "matcha-and-flavoured-latte-premixes": {
+      "src": "https://origintea.com/cdn/shop/files/Elixir_-_500g_Matcha_Latte_-_OT-MATCHA-500_-_FRONT.png?v=1740718430&width=1000",
+      "alt": "Matcha & Flavoured Latte Premixes — beverage ingredient or inclusion",
+      "sourcePage": "https://origintea.com/cdn/shop/files/Elixir_-_500g_Matcha_Latte_-_OT-MATCHA-500_-_FRONT.png?v=1740718430&width=1000"
+    },
+    "dessert-toppings-and-fruit-fillings": {
+      "src": "https://seleki.es/server/Portal_0005967_0041940/img/products/veteados-con-frutas-enteras-o-con-trozos-para-helados-varios-sabores_1516186.jpg",
+      "alt": "Dessert Toppings & Fruit Fillings — beverage ingredient or inclusion",
+      "sourcePage": "https://seleki.es/server/Portal_0005967_0041940/img/products/veteados-con-frutas-enteras-o-con-trozos-para-helados-varios-sabores_1516186.jpg"
+    },
+    "caramel-and-chocolate-toppings": {
+      "src": "https://shop.redmanshop.com/cdn/shop/files/105308_1.jpg?crop=center&height=1200&v=1776154900&width=1200",
+      "alt": "Caramel & Chocolate Toppings — beverage ingredient or inclusion",
+      "sourcePage": "https://shop.redmanshop.com/cdn/shop/files/105308_1.jpg?crop=center&height=1200&v=1776154900&width=1200"
+    },
+    "flavoured-squashes-and-cordials": {
+      "src": "https://www.manamatoppings.com/web/images/banners/mmtp-idea.jpg",
+      "alt": "Flavoured Squashes & Cordials — beverage ingredient or inclusion",
+      "sourcePage": "https://www.manamatoppings.com/web/images/banners/mmtp-idea.jpg"
+    }
+  },
+  "categories": {
+    "Proteins & Dairy Ingredients": {
+      "src": "https://farmel.nl/media/cache/image_square/media/uploads/blocks/68ff2644a353a_68ff26449c2e7.jpeg",
+      "alt": "Dairy ingredient powder"
+    },
+    "Plant Proteins": {
+      "src": "https://img2.exportersindia.com/product_images/bc-full/2023/11/6717215/pea-protein-isolate-1694950331-7085627.jpg",
+      "alt": "Plant protein ingredient powder"
+    },
+    "Hydrocolloids & Stabilizers": {
+      "src": "https://dweepindiatrading.com/img/products/guar-gum.png",
+      "alt": "Hydrocolloid gum powder"
+    },
+    "Starches & Fibres": {
+      "src": "https://caremoligroup.com/uploads/product/17176558226DNzy.jpg",
+      "alt": "Native starch powder"
+    },
+    "Sweeteners & Carbohydrates": {
+      "src": "https://image.made-in-china.com/2f0j00VUJoReTcVYra/Factory-Sorbitol-Powder-Sweetener-Crystalline-Sorbitol-Food-Grade-D-Sorbitol-Sorbitol-Liquid-Sorbitol-Solution.jpg",
+      "alt": "Crystalline sweetener ingredient"
+    },
+    "Food Acids, Salts & Preservatives": {
+      "src": "https://images-cdn.ubuy.co.id/64dbfcc748fa314196678fd6-chefs-co-pure-citric-acid-food.jpg",
+      "alt": "Food acid crystals"
+    },
+    "Emulsifiers": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2022/3/FX/BN/TB/3061328/mono-diglyceride-500x500.jpg",
+      "alt": "Food emulsifier ingredient"
+    },
+    "Vitamins & Minerals": {
+      "src": "assets/product-images/vitamins-minerals.svg",
+      "alt": "Vitamin and mineral ingredient powders"
+    },
+    "Premixes & Nutraceutical Ingredients": {
+      "src": "assets/product-images/vitamin-mineral-premix.svg",
+      "alt": "Premix powder with micronutrient granules"
+    },
+    "Enzymes & Processing Aids": {
+      "src": "https://www.ecerimg.com/nimg/5f/61/92578690e0b89d69ed4ca69d0809-600x600-1/food_additives_immobilized_enzyme_main_enzymes_4000u_2fg.jpg",
+      "alt": "Food enzyme preparation"
+    },
+    "Bakery & Food Processing": {
+      "src": "https://www.bakersauthority.com/cdn/shop/products/yeast-A_fba1b3ec-a688-49dc-9bf6-a1fc39ec544d.jpg?v=1659082676",
+      "alt": "Instant dry yeast granules"
+    },
+    "Oils, Fats & Bakery": {
+      "src": "https://eccolofoods.com/cdn/shop/files/IMG_3199_600x600.jpg?v=1762372880",
+      "alt": "Bakery margarine block"
+    },
+    "Industrial Chemicals": {
+      "src": "https://image.made-in-china.com/365f3j00EsYWLOZqZcpb/Naoh-Caustic-Soda-Pearls-Flakes-Sodium-Hydroxide-98-99-for-Detergent-Water-Treatment.webp",
+      "alt": "Industrial caustic soda flakes"
+    },
+    "Water & Wastewater Treatment": {
+      "src": "https://image.made-in-china.com/2f0j00iaLqNgfcOouP/High-Quality-Water-Treatment-Agriculture-Chemical-Polymer-Partially-Drilling-Anionic-Polyacrylamide-PAM-Powder.jpg",
+      "alt": "Water-treatment polymer powder"
+    },
+    "Metal Treatment & Surface Finishing": {
+      "src": "https://sesmetales.com/wp-content/uploads/2021/05/GENOX_LQ_DECAPANTE_LIQUIDO_20LT.jpg",
+      "alt": "Metal pickling process chemical"
+    },
+    "Aluminium, Foundry & Casting": {
+      "src": "https://www.pyrotek.com/assets/FeaturedPageImages/_resampled/CroppedFocusedImageWzczNiw0ODksInkiLDBd/Flux-Promag.jpg",
+      "alt": "Aluminium foundry flux"
+    },
+    "Polymers, Resins & Plastics": {
+      "src": "https://image.made-in-china.com/2f0j00kThBKMeykgrd/Acrylic-Processing-Aid-ACR-Promotes-Plasticization-of-PVC-Resin.webp",
+      "alt": "Polymer processing aid powder"
+    },
+    "Paints, Coatings & Construction": {
+      "src": "https://imrorwxhmkqolk5p-static.micyjz.com/cloud/loBpnKqlliSRkjojrnrqio/218.jpg",
+      "alt": "Titanium dioxide pigment powder"
+    },
+    "Home Care & Institutional Cleaning": {
+      "src": "https://image.made-in-china.com/2f0j00vMPiqEFdMYcm/Detergent-Chemical-Raw-Materials-CAS-68891-38-3-Liquid-Soap-Material-Sodium-Laureth-Sulfate-SLES-70-.jpg",
+      "alt": "Surfactant raw material"
+    },
+    "Textile & Leather Chemicals": {
+      "src": "https://cpimg.tistatic.com/9646707/b/5/textile-wetting-agent.jpg",
+      "alt": "Textile processing wetting agent"
+    },
+    "Paper, Pulp & Process Chemicals": {
+      "src": "https://s.alicdn.com/@sc04/kf/Hd1bfd6eed2d345f0b531a08d09a31b54u/Alkyl-Ketene-Dimer-AKD-Emulsion-for-Papermaking-Surface-Neutral-Sizing-Agent.jpg",
+      "alt": "Paper sizing emulsion"
+    },
+    "Rubber & Elastomer Chemicals": {
+      "src": "https://s.alicdn.com/@sc04/kf/HTB1KtaKXLvsK1RjSspdq6AZepXaL/Best-Quality-Made-in-China-Factory-Price-Rubber-Accelerator-MBTS-DM-for-Tyre-for-Tire-for-Rubber.jpg",
+      "alt": "Rubber accelerator powder"
+    },
+    "Lubricants & Metalworking Fluids": {
+      "src": "https://susacdn.azureedge.net/product/Industrial/MasterFluid/MS585XT-54.jpg",
+      "alt": "Metalworking fluid product"
+    },
+    "Mining & Mineral Processing": {
+      "src": "https://img1.exportersindia.com/product_images/bc-full/2023/9/7142491/potassium-amyl-xanthate-pax-1655231804-6394810.jpg",
+      "alt": "Mining flotation reagent"
+    },
+    "Minerals, Fillers & Extenders": {
+      "src": "https://www.srggroup.info/images/blog/types-of-powdered-minerals-calcium-carbonate-talc-quartz-dolomite-china-clay-barytes.webp",
+      "alt": "Industrial mineral powders"
+    },
+    "Personal Care & Cosmetic Ingredients": {
+      "src": "https://www.wellgreenxa.com/uploads/8957/small/carbomer-940-polymerf2570.jpg",
+      "alt": "Carbomer cosmetic ingredient powder"
+    },
+    "Construction & Industrial Additives": {
+      "src": "https://image.made-in-china.com/2f0j00YFNhtIeKLwgk/PCE-Liquid-for-Concrete-Water-Reducing-Agent.webp",
+      "alt": "Concrete admixture"
+    },
+    "Oilfield & Drilling Chemicals": {
+      "src": "https://image.made-in-china.com/2f0j00DOncFPyRMVpM/Barite-4-1-Drilling-Fluid-Additive.webp",
+      "alt": "Drilling-grade barite weighting powder"
+    },
+    "Adhesives & Sealants": {
+      "src": "https://adseal.co.in/wp-content/uploads/2023/06/epoxy-resin.jpg",
+      "alt": "Epoxy resin"
+    },
+    "Colours, Flavours & Extracts": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/5/YA/IX/LJ/13200367/spice-oleoresins-500x500.jpg",
+      "alt": "Spice extract oleoresin"
+    },
+    "Customized Solutions": {
+      "src": "https://images.pexels.com/photos/5947523/pexels-photo-5947523.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "alt": "Custom ingredient blend powder"
+    },
+    "Animal Nutrition": {
+      "src": "https://5.imimg.com/data5/SELLER/Default/2023/8/333304702/GA/OE/JC/1962697/dl-methionine-feed-grade-500x500.jpg",
+      "alt": "Feed-grade amino-acid ingredient"
+    },
+    "Glass & Ceramics": {
+      "src": "https://www.yixinchemical.com/photo/pt197600844-safe_to_use_borax_pentahydrate_for_standards_with_99_9_min_purity_exhibits_ph_of_7_0_8_5.jpg",
+      "alt": "Borax pentahydrate crystals"
+    },
+    "Soap & Oleochemicals": {
+      "src": "https://cpimg.tistatic.com/07480199/b/4/Snow-White-Soap-Noodles-9010-78-TFM.jpg",
+      "alt": "Soap noodle pellets"
+    },
+    "Pharmaceutical Excipients": {
+      "src": "https://www.maplebiotech.co.in/PHARMACEUTICAL%20EXCIPIENTS%20Product%20Image/AMBICEL%20MCC%20101%20-%201.png",
+      "alt": "Pharmaceutical microcrystalline cellulose powder"
+    },
+    "Fruit Pulp & Purees": {
+      "src": "https://www.gourmetimports.com/images/product/large/banana-puree-details-1s-4632.jpg",
+      "alt": "Fruit puree ingredient"
+    },
+    "Fruit Powders": {
+      "src": "https://darlacfarms.vn/data/upload/3.png",
+      "alt": "Spray-dried fruit powders"
+    },
+    "Fruit Concentrates": {
+      "src": "https://sgp1.vultrobjects.com/vinutwebmain/products/uploads/2022/07/Mango-cocentrate-100_-juice_200kg.jpg",
+      "alt": "Bulk fruit juice concentrate"
+    },
+    "Cafe & Beverage Ingredients": {
+      "src": "https://bobabit.eu/cdn/shop/files/StartL_c3892e70-f5d9-46eb-808d-ecc31ed022aa_1024x1024.png?v=1773242121",
+      "alt": "Cafe beverage ingredients and toppings"
+    },
+    "Agricultural & Fertilizer Inputs": {
+      "src": "https://arableacres.com/media/catalog/product/cache/6e0cacada9c00c250923a3dd4dd4907f/h/a/haifa_micro_products.jpg",
+      "alt": "Chelated micronutrient products"
+    }
+  }
+}
