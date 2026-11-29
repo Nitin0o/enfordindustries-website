@@ -119,6 +119,10 @@ document.querySelectorAll('a[href*="wa.me"]').forEach(link=>{
 const productSlug=location.pathname.match(/\/products\/([^/]+)\.html$/)?.[1];
 if(productSlug){
   const productImages={
+  "vitamin-c-ascorbic-acid": {
+    "src": "assets/product-images/vitamin-c-ascorbic-acid.svg",
+    "alt": "White crystalline ascorbic acid powder with orange and molecular structure motif"
+  },
   "whey-protein-concentrate-wpc": {
     "src": "assets/product-images/whey-protein-concentrate-wpc.webp",
     "alt": "AI-generated whey protein powder and scoop"
@@ -350,12 +354,12 @@ if(productSlug){
     "alt": "Laboratory formulation and ingredient handling"
   },
   "Vitamins & Minerals": {
-    "src": "https://images.pexels.com/photos/3735769/pexels-photo-3735769.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Laboratory sample preparation"
+    "src": "assets/product-images/vitamins-minerals.svg",
+    "alt": "Vitamin and mineral ingredient powders with molecular structures"
   },
   "Premixes & Nutraceutical Ingredients": {
-    "src": "https://images.pexels.com/photos/3735769/pexels-photo-3735769.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Laboratory sample preparation"
+    "src": "assets/product-images/vitamin-mineral-premix.svg",
+    "alt": "Fine vitamin and mineral premix powder with micronutrient granules"
   },
   "Enzymes & Processing Aids": {
     "src": "https://images.pexels.com/photos/3735769/pexels-photo-3735769.jpeg?auto=compress&cs=tinysrgb&w=900",
