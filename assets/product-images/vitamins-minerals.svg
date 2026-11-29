@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Vitamins and minerals ingredient powders</title>
+<desc id="desc">A still life of fine vitamin and mineral powders in clear glass dishes with a molecular structure motif.</desc>
+<rect width="1200" height="675" fill="#f3f6f8"/>
+<circle cx="975" cy="105" r="210" fill="#e7edf1"/>
+<g opacity=".55" stroke="#7890a5" stroke-width="7" fill="none">
+<path d="M790 155L920 220L1048 150L1125 255L1037 365L914 330L790 155Z"/>
+<path d="M920 220L914 330M1048 150L1088 55"/>
+</g>
+<g fill="#e4a33a"><circle cx="790" cy="155" r="19"/><circle cx="1048" cy="150" r="19"/><circle cx="914" cy="330" r="19"/></g>
+<g fill="#18314f"><circle cx="920" cy="220" r="22"/><circle cx="1125" cy="255" r="22"/><circle cx="1037" cy="365" r="22"/></g>
+<ellipse cx="325" cy="530" rx="250" ry="75" fill="#d9e0e7"/>
+<ellipse cx="325" cy="485" rx="250" ry="82" fill="#fff" stroke="#cad4dd" stroke-width="8"/>
+<ellipse cx="325" cy="466" rx="202" ry="54" fill="#fff" stroke="#edf1f4" stroke-width="5"/>
+<path d="M133 461C175 399 252 382 325 384C399 382 472 401 517 461C454 483 196 483 133 461Z" fill="#f6f7f7"/>
+<g fill="#e9edf0"><circle cx="221" cy="443" r="6"/><circle cx="275" cy="424" r="5"/><circle cx="331" cy="438" r="7"/><circle cx="387" cy="421" r="5"/><circle cx="435" cy="447" r="6"/></g>
+<ellipse cx="685" cy="540" rx="194" ry="59" fill="#d9e0e7"/>
+<ellipse cx="685" cy="504" rx="194" ry="68" fill="#fff" stroke="#cad4dd" stroke-width="8"/>
+<ellipse cx="685" cy="489" rx="151" ry="43" fill="#fff" stroke="#edf1f4" stroke-width="5"/>
+<path d="M535 486C576 439 629 422 685 422C747 422 796 443 835 486C783 508 585 508 535 486Z" fill="#f7efd9"/>
+<g fill="#d7b77a"><circle cx="635" cy="470" r="5"/><circle cx="666" cy="455" r="6"/><circle cx="704" cy="472" r="5"/><circle cx="741" cy="461" r="6"/><circle cx="766" cy="484" r="4"/></g>
+<ellipse cx="435" cy="593" rx="215" ry="25" fill="#bbc7d1" opacity=".35"/>
+<text x="104" y="118" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#18314f" letter-spacing="4">VITAMINS &amp; MINERALS</text>
+<text x="104" y="163" font-family="Arial, sans-serif" font-size="20" fill="#5d7084">Powdered ingredients • crystalline salts • micronutrients</text>
+<path d="M104 193H350" stroke="#d49a32" stroke-width="7" stroke-linecap="round"/>
+<g fill="#18314f" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">
+<text x="172" y="630">VITAMIN POWDERS</text>
+<text x="600" y="630">MINERAL GRADES</text>
+</g>
+</svg>
