@@ -118,19 +118,31 @@ document.querySelectorAll('a[href*="wa.me"]').forEach(link=>{
 /* Render product-specific ingredient imagery from the central catalogue manifest. */
 const productSlug=location.pathname.match(/\/products\/([^/]+)\.html$/)?.[1];
 if(productSlug){
-  fetch('../product-images.json').then(r=>{if(!r.ok)throw Error('Image manifest unavailable');return r.json()}).then(manifest=>{
+  Promise.all([fetch('../products.json'),fetch('../product-images.json')]).then(async ([productsResponse,imagesResponse])=>{
+    if(!productsResponse.ok||!imagesResponse.ok)throw Error('Product image data unavailable');
+    const [rows,manifest]=await Promise.all([productsResponse.json(),imagesResponse.json()]);
+    const product=rows.find(item=>item.slug===productSlug);
     const selected=manifest.products?.[productSlug];
-    const product=(manifest.products&&manifest.products[productSlug])?productSlug:null;
+    const fallback=product?manifest.categories?.[product.category]:null;
     const column=document.querySelector('main .section .wrap.split>div:first-child');
     if(!selected||!column||column.querySelector('.product-detail-visual'))return;
     const figure=document.createElement('figure');
     figure.className='product-detail-visual';
     const img=document.createElement('img');
-    img.src=selected.src.startsWith('assets/')?'../'+selected.src:selected.src;
-    img.alt=selected.alt||product||productSlug;
+    const assetPath=src=>src.startsWith('assets/')?'../'+src:src;
+    img.src=assetPath(selected.src);
+    img.alt=selected.alt||product?.name||productSlug;
     img.loading='lazy';
     img.decoding='async';
-    img.addEventListener('error',()=>figure.remove(),{once:true});
+    img.addEventListener('error',()=>{
+      if(fallback&&img.dataset.fallbackApplied!=='1'){
+        img.dataset.fallbackApplied='1';
+        img.src=assetPath(fallback.src);
+        img.alt=fallback.alt||product?.category||productSlug;
+      }else{
+        figure.remove();
+      }
+    });
     figure.append(img);
     column.prepend(figure);
   }).catch(()=>{});
