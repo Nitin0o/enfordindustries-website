@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Vitamin C — L-Ascorbic Acid powder</title>
+<desc id="desc">White crystalline ascorbic acid powder in a glass dish, with citrus and a molecular structure motif.</desc>
+<rect width="1200" height="675" fill="#f5f7fa"/>
+<rect x="0" y="0" width="1200" height="675" fill="#eef2f5"/>
+<circle cx="268" cy="340" r="190" fill="#f4a324"/>
+<circle cx="268" cy="340" r="155" fill="#ffca63"/>
+<circle cx="268" cy="340" r="18" fill="#fff0c9"/>
+<g stroke="#fff0c9" stroke-width="13" opacity=".9">
+<path d="M268 185V495M113 340H423M158 230L378 450M158 450L378 230"/>
+</g>
+<path d="M128 143C190 68 277 68 328 125C244 145 180 160 128 143Z" fill="#4e7953"/>
+<path d="M353 116C410 61 491 69 522 125C447 137 397 139 353 116Z" fill="#6b9367"/>
+<g fill="none" stroke="#e4a24b" stroke-width="10" opacity=".8">
+<path d="M268 200V480M128 340H408M170 242L366 438M170 438L366 242"/>
+</g>
+<ellipse cx="535" cy="495" rx="352" ry="94" fill="#dbe2e9" opacity=".8"/>
+<path d="M185 414C260 360 357 344 535 345C707 346 800 370 876 416L836 513C773 562 297 566 226 513Z" fill="#ffffff" opacity=".9" stroke="#cbd4de" stroke-width="8"/>
+<path d="M231 413C312 380 389 370 536 371C682 372 758 386 832 413C761 458 307 461 231 413Z" fill="#fff"/>
+<path d="M267 405C311 360 374 331 440 324C497 313 539 290 591 306C658 321 725 357 788 407C698 429 364 431 267 405Z" fill="#ffffff" stroke="#eef1f4" stroke-width="3"/>
+<g fill="#e8edf2" opacity=".95">
+<circle cx="366" cy="379" r="7"/><circle cx="407" cy="348" r="6"/><circle cx="456" cy="367" r="5"/><circle cx="507" cy="333" r="7"/><circle cx="556" cy="358" r="5"/><circle cx="610" cy="341" r="6"/><circle cx="655" cy="375" r="7"/><circle cx="704" cy="389" r="5"/><circle cx="481" cy="397" r="5"/><circle cx="577" cy="397" r="6"/>
+</g>
+<path d="M186 416C260 472 778 475 875 416" fill="none" stroke="#c5ced9" stroke-width="9"/>
+<g opacity=".95" stroke="#18314f" stroke-width="9" stroke-linecap="round" fill="none">
+<path d="M898 175L1002 235L1092 177L1110 292L1017 354L930 296Z"/>
+<path d="M1002 235L1017 354M1092 177L1175 225"/>
+</g>
+<g fill="#f0a52a" stroke="#fff" stroke-width="6">
+<circle cx="898" cy="175" r="24"/><circle cx="1110" cy="292" r="24"/><circle cx="1017" cy="354" r="24"/>
+</g>
+<g fill="#18314f" stroke="#fff" stroke-width="6">
+<circle cx="1002" cy="235" r="27"/><circle cx="1092" cy="177" r="27"/><circle cx="930" cy="296" r="25"/><circle cx="1175" cy="225" r="24"/>
+</g>
+<text x="908" y="462" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#18314f" letter-spacing="3">L-ASCORBIC ACID</text>
+<text x="908" y="506" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#b67b1e">C₆H₈O₆</text>
+<path d="M920 536H1120" stroke="#e1a23b" stroke-width="7" stroke-linecap="round"/>
+<text x="104" y="617" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="3" fill="#52667d">CRYSTALLINE VITAMIN INGREDIENT</text>
+</svg>

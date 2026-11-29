@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Vitamin and mineral premix powder</title>
+<desc id="desc">Fine pale premix powder with subtle micronutrient granules in a glass dish, shown as an ingredient still life.</desc>
+<rect width="1200" height="675" fill="#f5f7f9"/>
+<circle cx="1000" cy="130" r="245" fill="#eaf0f3"/>
+<g stroke="#8295a6" stroke-width="7" fill="none" opacity=".6">
+<path d="M837 160L950 218L1056 155L1135 255L1045 355L930 330L837 160Z"/>
+<path d="M950 218L930 330M1056 155L1090 72"/>
+</g>
+<g fill="#d99a32"><circle cx="837" cy="160" r="18"/><circle cx="1056" cy="155" r="18"/><circle cx="930" cy="330" r="18"/></g>
+<g fill="#18314f"><circle cx="950" cy="218" r="20"/><circle cx="1135" cy="255" r="20"/><circle cx="1045" cy="355" r="20"/></g>
+<ellipse cx="490" cy="538" rx="355" ry="92" fill="#d9e1e8"/>
+<path d="M140 442C206 396 311 377 489 377C670 377 773 399 840 442L805 545C724 590 248 591 177 545Z" fill="#fff" stroke="#cbd5df" stroke-width="8"/>
+<path d="M177 440C260 400 365 388 489 388C614 388 719 402 805 440C728 482 257 482 177 440Z" fill="#f9f2df"/>
+<g fill="#eadfbd"><circle cx="256" cy="435" r="8"/><circle cx="294" cy="418" r="6"/><circle cx="341" cy="443" r="7"/><circle cx="381" cy="420" r="6"/><circle cx="421" cy="446" r="7"/><circle cx="465" cy="417" r="6"/><circle cx="510" cy="440" r="8"/><circle cx="552" cy="417" r="6"/><circle cx="598" cy="445" r="7"/><circle cx="641" cy="420" r="6"/><circle cx="688" cy="441" r="8"/><circle cx="735" cy="425" r="6"/></g>
+<g fill="#e2a142"><circle cx="281" cy="445" r="5"/><circle cx="367" cy="438" r="5"/><circle cx="495" cy="451" r="5"/><circle cx="579" cy="430" r="5"/><circle cx="716" cy="450" r="5"/></g>
+<g fill="#8da982"><circle cx="317" cy="429" r="5"/><circle cx="450" cy="444" r="5"/><circle cx="624" cy="438" r="5"/><circle cx="763" cy="440" r="5"/></g>
+<path d="M873 480L1085 542L1058 574L851 512Z" fill="#fff" stroke="#cbd5df" stroke-width="7"/>
+<path d="M879 485L1062 540" stroke="#eef1f3" stroke-width="10"/>
+<text x="100" y="124" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#18314f" letter-spacing="4">CUSTOM PREMIXES</text>
+<text x="100" y="168" font-family="Arial, sans-serif" font-size="20" fill="#5d7084">Vitamin • mineral • micronutrient blends</text>
+<path d="M100 196H355" stroke="#d49a32" stroke-width="7" stroke-linecap="round"/>
+<text x="100" y="626" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#536a80" letter-spacing="3">FORMULATION-LED INGREDIENT SYSTEMS</text>
+</svg>
