@@ -10,156 +10,9 @@ if(!q||!category||!vertical||!sort||!out||!meta)return;
 const PAGE_SIZE=18;
 let allProducts=[];
 let visibleCount=PAGE_SIZE;
-const imageMap={
-  "Proteins & Dairy Ingredients": {
-    "src": "https://images.pexels.com/photos/32936318/pexels-photo-32936318.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Cheese curds and dairy production"
-  },
-  "Plant Proteins": {
-    "src": "https://images.pexels.com/photos/15120889/pexels-photo-15120889.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Unbranded protein powder being measured"
-  },
-  "Hydrocolloids & Stabilizers": {
-    "src": "https://images.pexels.com/photos/5947523/pexels-photo-5947523.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Fine food powder and baking ingredients"
-  },
-  "Starches & Fibres": {
-    "src": "https://images.pexels.com/photos/5947523/pexels-photo-5947523.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Flour and starch ingredients"
-  },
-  "Sweeteners & Carbohydrates": {
-    "src": "https://images.pexels.com/photos/5947523/pexels-photo-5947523.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Powdered food ingredient close-up"
-  },
-  "Food Acids, Salts & Preservatives": {
-    "src": "https://images.pexels.com/photos/15120889/pexels-photo-15120889.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Fine powdered ingredient"
-  },
-  "Emulsifiers": {
-    "src": "https://images.pexels.com/photos/3735769/pexels-photo-3735769.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Laboratory formulation and ingredient handling"
-  },
-  "Vitamins & Minerals": {
-    "src": "assets/product-images/vitamins-minerals.svg",
-    "alt": "Vitamin and mineral ingredient powders with molecular structures"
-  },
-  "Premixes & Nutraceutical Ingredients": {
-    "src": "assets/product-images/vitamin-mineral-premix.svg",
-    "alt": "Fine vitamin and mineral premix powder with micronutrient granules"
-  },
-  "Enzymes & Processing Aids": {
-    "src": "https://images.pexels.com/photos/3735769/pexels-photo-3735769.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Laboratory formulation work"
-  },
-  "Bakery & Food Processing": {
-    "src": "https://images.pexels.com/photos/6291408/pexels-photo-6291408.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Bakery dough production line"
-  },
-  "Oils, Fats & Bakery": {
-    "src": "https://images.pexels.com/photos/31275834/pexels-photo-31275834.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Golden oils in unbranded glass bottles"
-  },
-  "Industrial Chemicals": {
-    "src": "https://images.pexels.com/photos/7598915/pexels-photo-7598915.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Stainless steel industrial process tank"
-  },
-  "Water & Wastewater Treatment": {
-    "src": "https://images.pexels.com/photos/20309517/pexels-photo-20309517.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Industrial wastewater treatment tanks"
-  },
-  "Metal Treatment & Surface Finishing": {
-    "src": "https://images.pexels.com/photos/33514501/pexels-photo-33514501.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Industrial metalworking equipment"
-  },
-  "Aluminium, Foundry & Casting": {
-    "src": "https://images.pexels.com/photos/33514501/pexels-photo-33514501.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Industrial metal processing"
-  },
-  "Polymers, Resins & Plastics": {
-    "src": "https://images.pexels.com/photos/14745095/pexels-photo-14745095.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Close-up of polymer granules"
-  },
-  "Paints, Coatings & Construction": {
-    "src": "https://images.pexels.com/photos/29842696/pexels-photo-29842696.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Industrial manufacturing and pipework"
-  },
-  "Home Care & Institutional Cleaning": {
-    "src": "https://images.pexels.com/photos/7598915/pexels-photo-7598915.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Industrial chemical process equipment"
-  },
-  "Textile & Leather Chemicals": {
-    "src": "https://images.pexels.com/photos/8246480/pexels-photo-8246480.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Industrial textile yarn production line"
-  },
-  "Paper, Pulp & Process Chemicals": {
-    "src": "https://images.pexels.com/photos/7598915/pexels-photo-7598915.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Industrial process vessels and pipework"
-  },
-  "Rubber & Elastomer Chemicals": {
-    "src": "https://images.pexels.com/photos/14745095/pexels-photo-14745095.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Industrial polymer and elastomer granules"
-  },
-  "Lubricants & Metalworking Fluids": {
-    "src": "https://images.pexels.com/photos/33514501/pexels-photo-33514501.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Metalworking process equipment"
-  },
-  "Mining & Mineral Processing": {
-    "src": "https://images.pexels.com/photos/29842696/pexels-photo-29842696.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Heavy industrial material processing"
-  },
-  "Minerals, Fillers & Extenders": {
-    "src": "https://images.pexels.com/photos/14745095/pexels-photo-14745095.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Industrial granules and raw materials"
-  },
-  "Personal Care & Cosmetic Ingredients": {
-    "src": "https://images.pexels.com/photos/3735769/pexels-photo-3735769.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Laboratory formulation work"
-  },
-  "Construction & Industrial Additives": {
-    "src": "https://images.pexels.com/photos/29842696/pexels-photo-29842696.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Industrial materials production"
-  },
-  "Oilfield & Drilling Chemicals": {
-    "src": "https://images.pexels.com/photos/7598915/pexels-photo-7598915.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Industrial process plant and tanks"
-  },
-  "Adhesives & Sealants": {
-    "src": "https://images.pexels.com/photos/3735769/pexels-photo-3735769.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Laboratory formulation sample"
-  },
-  "Colours, Flavours & Extracts": {
-    "src": "https://images.pexels.com/photos/5947523/pexels-photo-5947523.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Powdered food ingredient preparation"
-  },
-  "Customized Solutions": {
-    "src": "https://images.pexels.com/photos/3735769/pexels-photo-3735769.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Laboratory formulation work"
-  },
-  "Animal Nutrition": {
-    "src": "https://images.pexels.com/photos/12928245/pexels-photo-12928245.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Animal feed pellets in a bowl"
-  },
-  "Glass & Ceramics": {
-    "src": "https://images.pexels.com/photos/34667373/pexels-photo-34667373.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Glass manufacturing workshop with active furnace"
-  },
-  "Soap & Oleochemicals": {
-    "src": "https://images.pexels.com/photos/8298499/pexels-photo-8298499.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Soap products and raw material textures"
-  },
-  "Pharmaceutical Excipients": {
-    "src": "https://images.pexels.com/photos/3735769/pexels-photo-3735769.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Laboratory sample preparation for pharmaceutical formulations"
-  },
-  "Fruit Pulp & Purees": {"src":"https://images.pexels.com/photos/12132222/pexels-photo-12132222.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Fresh fruit ingredients for pulp and puree processing"},
-  "Fruit Concentrates": {"src":"https://images.pexels.com/photos/1337825/pexels-photo-1337825.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Fresh fruit juice and concentrate ingredients"},
-  "Fruit Powders": {"src":"https://images.pexels.com/photos/5947523/pexels-photo-5947523.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Fine fruit and food ingredient powders"},
-  "Cafe & Beverage Ingredients": {"src":"https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Cafe beverage ingredients and iced drinks"},
-  "Agricultural & Fertilizer Inputs": {
-    "src": "https://images.pexels.com/photos/3067707/pexels-photo-3067707.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "alt": "Green plant leaves and agricultural crop material"
-  }
-};
+let imageMap={};
+let productImageMap={};
+const imageFor=p=>productImageMap[p.slug]||imageMap[p.category]||{src:"assets/product-images/vitamins-minerals.svg",alt:p.name+" ingredient visual"};
 const verticalRules={
  food:/proteins|plant proteins|hydrocolloids|starches|sweeteners|food acids|emulsifiers|bakery|oils|colours|flavours|fruit pulp|fruit powders|fruit concentrates|cafe & beverage/i,
  nutrition:/vitamins|premixes|proteins|plant proteins|nutraceutical/i,
@@ -435,9 +288,11 @@ function render(){
 }
 [q,category,vertical,sort].forEach(el=>el.addEventListener(el===q?'input':'change',()=>{visibleCount=PAGE_SIZE;render()}));
 more.addEventListener('click',()=>{visibleCount+=PAGE_SIZE;render()});
-fetch('products.json').then(r=>{if(!r.ok)throw Error('Could not load product data');return r.json()}).then(data=>{
- if(!Array.isArray(data))throw Error('Invalid product data');
- allProducts=data;populateFilters();if(initialCategory)category.value=initialCategory;render();
+Promise.all([fetch('products.json'),fetch('product-images.json')]).then(async ([productsResponse,imagesResponse])=>{
+ if(!productsResponse.ok||!imagesResponse.ok)throw Error('Catalogue data unavailable');
+ const [data,images]=await Promise.all([productsResponse.json(),imagesResponse.json()]);
+ if(!Array.isArray(data)||!images||!images.products)throw Error('Invalid catalogue data');
+ allProducts=data;productImageMap=images.products;imageMap=images.categories||{};populateFilters();if(initialCategory)category.value=initialCategory;render();
 }).catch(()=>{
  meta.textContent='The product catalogue could not be loaded. Please contact ENFORD for assistance.';
  out.innerHTML='<div class="catalogue-empty"><strong>Catalogue temporarily unavailable.</strong><p>Please contact ENFORD for assistance.</p></div>';
