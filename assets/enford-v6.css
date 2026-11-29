@@ -1612,3 +1612,15 @@ header.nav button:focus-visible{
   display:block;
   object-fit:cover;
 }
+
+/* Product photography: preserve the full ingredient and packshot in view. */
+.catalogue-product-image img{
+  object-fit:contain;
+  padding:10px;
+  background:#f4f6f8;
+}
+.product-detail-visual img{
+  object-fit:contain;
+  padding:12px;
+  background:#f4f6f8;
+}
