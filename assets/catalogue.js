@@ -266,10 +266,11 @@ function filtered(){
 }
 function card(p){
  const im=imageFor(p);
+ const fallback=(imageMap[p.category]||{}).src||'assets/product-images/vitamins-minerals.svg';
  const detailUrl=p.detailPath||( 'products/'+encodeURIComponent(p.slug)+'.html');
  return '<article class="catalogue-product-card reveal in-view">'+
   '<a class="catalogue-product-image" href="'+detailUrl+'" aria-label="View '+esc(p.name)+' details">'+
-   '<img src="'+im.src+'" alt="'+esc(im.alt)+'" loading="lazy">'+
+   '<img src="'+esc(im.src)+'" data-fallback="'+esc(fallback)+'" alt="'+esc(im.alt||p.name)+'" loading="lazy" decoding="async">'+
   '</a><div class="catalogue-product-body">'+
    '<div class="catalogue-product-category">'+esc(p.category)+'</div>'+
    '<h3><a href="'+detailUrl+'">'+esc(p.name)+'</a></h3>'+
@@ -288,6 +289,14 @@ function render(){
 }
 [q,category,vertical,sort].forEach(el=>el.addEventListener(el===q?'input':'change',()=>{visibleCount=PAGE_SIZE;render()}));
 more.addEventListener('click',()=>{visibleCount+=PAGE_SIZE;render()});
+out.addEventListener('error',event=>{
+ const img=event.target;
+ if(!img||img.tagName!=='IMG'||img.dataset.fallbackApplied)return;
+ img.dataset.fallbackApplied='1';
+ const fallback=img.dataset.fallback;
+ if(fallback&&img.getAttribute('src')!==fallback)img.src=fallback;
+ else img.closest('.catalogue-product-image')?.classList.add('image-unavailable');
+},true);
 Promise.all([fetch('products.json'),fetch('product-images.json')]).then(async ([productsResponse,imagesResponse])=>{
  if(!productsResponse.ok||!imagesResponse.ok)throw Error('Catalogue data unavailable');
  const [data,images]=await Promise.all([productsResponse.json(),imagesResponse.json()]);
