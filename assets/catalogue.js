@@ -379,22 +379,12 @@ const productImageMap={
     "alt": "Industrial textile spinning and fabric machinery"
   }
 };
-const fallbackImagePool=[
- ...Object.values(productImageMap),
- ...Object.values(imageMap)
-];
-const imageFor=(p,usedImages)=>{
- const preferred=productImageMap[p.slug]||imageMap[p.category]||imageMap['Industrial Chemicals'];
- const unique=(img)=>img&&img.src&&!usedImages.has(img.src);
- if(unique(preferred)){usedImages.add(preferred.src);return preferred;}
- const pool=fallbackImagePool;
- const hash=[...String(p.slug||p.name)].reduce((n,ch)=>((n*31)+ch.charCodeAt(0))>>>0,7);
- for(let i=0;i<pool.length;i++){
-  const candidate=pool[(hash+i)%pool.length];
-  if(unique(candidate)){usedImages.add(candidate.src);return candidate;}
- }
- const final=preferred||imageMap['Industrial Chemicals'];
- return final;
+// Use the product-specific image where one exists; otherwise keep the product in its own category visual family.
+// Never substitute an unrelated image just to make every catalogue card look different.
+const imageFor=p=>{
+ const specific=productImageMap[p.slug];
+ if(specific)return specific;
+ return imageMap[p.category]||imageMap['Industrial Chemicals'];
 };
 const enquiryUrl=p=>'https://wa.me/917585870505?text='+encodeURIComponent('Hello ENFORD Team, I would like to enquire about '+p.name+'.');
 const params=new URLSearchParams(location.search);
@@ -419,8 +409,8 @@ function filtered(){
  else if(term)rows.sort((a,b)=>a.name.toLowerCase().indexOf(term)-b.name.toLowerCase().indexOf(term));
  return rows;
 }
-function card(p,usedImages){
- const im=imageFor(p,usedImages);
+function card(p){
+ const im=imageFor(p);
  const detailUrl=p.detailPath||( 'products/'+encodeURIComponent(p.slug)+'.html');
  return '<article class="catalogue-product-card reveal in-view">'+
   '<a class="catalogue-product-image" href="'+detailUrl+'" aria-label="View '+esc(p.name)+' details">'+
@@ -436,8 +426,7 @@ function card(p,usedImages){
 function render(){
  const rows=filtered();
  const shown=rows.slice(0,visibleCount);
- const usedImages=new Set();
- out.innerHTML=shown.map(p=>card(p,usedImages)).join('')||'<div class="catalogue-empty"><strong>No matching product found.</strong><p>Try another keyword or category, or send ENFORD the product name and specification for a sourcing review.</p><a class="btn btn-primary" href="contact.html">Send a product enquiry</a></div>';
+ out.innerHTML=shown.map(p=>card(p)).join('')||'<div class="catalogue-empty"><strong>No matching product found.</strong><p>Try another keyword or category, or send ENFORD the product name and specification for a sourcing review.</p><a class="btn btn-primary" href="contact.html">Send a product enquiry</a></div>';
  meta.innerHTML='<strong>'+rows.length+'</strong> matching products <span>in the catalogue</span>';
  more.hidden=shown.length>=rows.length;
  more.textContent='Show more products ('+(rows.length-shown.length)+' remaining)';
