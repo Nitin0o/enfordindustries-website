@@ -152,8 +152,6 @@ const imageMap={
     "alt": "Laboratory sample preparation for pharmaceutical formulations"
   },
   "Fruit Pulp & Purees": {"src":"https://images.pexels.com/photos/12132222/pexels-photo-12132222.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Fresh fruit ingredients for pulp and puree processing"},
-  "Fruit Powders": {"src":"https://images.pexels.com/photos/5947523/pexels-photo-5947523.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Fine fruit and food ingredient powders"},
-  "Fruit Pulp & Purees": {"src":"https://images.pexels.com/photos/12132222/pexels-photo-12132222.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Fresh fruit ingredients for pulp and puree processing"},
   "Fruit Concentrates": {"src":"https://images.pexels.com/photos/1337825/pexels-photo-1337825.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Fresh fruit juice and concentrate ingredients"},
   "Fruit Powders": {"src":"https://images.pexels.com/photos/5947523/pexels-photo-5947523.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Fine fruit and food ingredient powders"},
   "Cafe & Beverage Ingredients": {"src":"https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=900","alt":"Cafe beverage ingredients and iced drinks"},
