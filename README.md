@@ -4,9 +4,9 @@ Static corporate website intended for GitHub Pages.
 ## Main areas
 - `index.html`: homepage
 - `catalogue.html`: searchable product catalogue
-- `products/`: individual product pages
-- `categories/`: category landing pages
-- `products.json`: structured product data (213 enquiry listings across 36 categories)
+- `products/`: individual product pages and grouped detail pages for fruit, beverage and foodservice ranges
+- `categories/`: category landing pages (36 dedicated pages across a 40-category catalogue)
+- `products.json`: structured product data (293 enquiry listings across 40 categories)
 - `product-detail.html` and `assets/product-detail.js`: shared detail route for newly added catalogue items
 - `assets/product-images/`: original AI-generated illustrative product images
 - `product-master.csv`: editable product master
