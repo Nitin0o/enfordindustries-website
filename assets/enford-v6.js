@@ -152,3 +152,119 @@ if(productSlug){
 }
 
 })();
+/* Liro-inspired motion system for secondary pages, content sections and catalogue.
+   The homepage hero, molecular canvas and first-viewport composition are excluded. */
+(()=>{
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const pageHero=document.querySelector('.page-hero,.division-hero,.catalogue-hero,.presence-hero');
+ const progress=document.createElement('div');
+ progress.className='motion-progress';
+ progress.setAttribute('aria-hidden','true');
+ progress.innerHTML='<span></span>';
+ document.body.append(progress);
+ const progressFill=progress.firstElementChild;
+ let scrollTick=false;
+ const updateProgress=()=>{
+  const max=document.documentElement.scrollHeight-window.innerHeight;
+  const pct=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;
+  progressFill.style.transform='scaleX('+pct+')';
+  scrollTick=false;
+ };
+ const onScroll=()=>{if(!scrollTick){requestAnimationFrame(updateProgress);scrollTick=true;}};
+ window.addEventListener('scroll',onScroll,{passive:true});
+ window.addEventListener('resize',updateProgress,{passive:true});
+ updateProgress();
+
+ const pageIntro=[];
+ if(pageHero){
+  const nodes=pageHero.querySelectorAll('.breadcrumbs,.eyebrow,h1,.intro,.lead,.actions,.catalogue-hero-stats');
+  nodes.forEach((el,i)=>{
+   el.classList.add('motion-page-intro');
+   el.style.transitionDelay=(i*85)+'ms';
+   pageIntro.push(el);
+  });
+ }
+ const selectors=[
+  '.section-head',
+  '.catalogue-toolbar-heading',
+  '.home-positioning-image',
+  '.home-positioning-copy',
+  '.home-industry-grid > a',
+  '.home-value-list > div',
+  '.home-process-card',
+  '.home-development-copy',
+  '.home-development-image',
+  '.home-division-card',
+  '.division-hub-card',
+  '.division-product-card',
+  '.division-category-links',
+  '.usecase-tile',
+  '.photo-card',
+  '.application-image-card',
+  '.application-service-card',
+  '.consult-card',
+  '.service-card',
+  '.consultancy-band',
+  '.steps .step',
+  '.tile',
+  '.product-card',
+  '.product-detail-visual',
+  '.presence-map-card',
+  '.office-panel',
+  '.presence-side > *',
+  '.catalogue-filter-panel',
+  '.catalogue-download-panel',
+  '.catalogue-product-grid > *',
+  '.division-product-grid > *',
+  '.division-hub-grid > *',
+  '.home-division-grid > *',
+  '.home-industry-grid > *',
+  '.home-process-grid > *',
+  '.grid > *',
+  '.grid-2 > *',
+  '.service-grid > *'
+ ];
+ const seen=new WeakSet();
+ let observer=null;
+ const motionContainers=document.querySelectorAll('.catalogue-product-grid,.catalogue-grid,.product-grid,.division-product-grid,.division-hub-grid,.home-division-grid,.home-industry-grid,.home-process-grid,.grid,.grid-2,.service-grid');
+ const observe=(el,delay)=>{
+  if(!el||seen.has(el)||el.classList.contains('reveal')||el.closest('.hero.home-hero'))return;
+  seen.add(el);
+  el.classList.add('motion-reveal');
+  if(el.matches('.division-hub-card,.application-image-card,.application-service-card,.home-division-card,.home-industry-grid > a,.home-process-card,.service-card,.division-product-card,.product-card,.tile')){
+   el.classList.add('motion-card');
+  }
+  el.style.setProperty('--motion-delay',(delay||0)+'ms');
+  if(reduced||!observer){el.classList.add('motion-in');return;}
+  observer.observe(el);
+ };
+ if(!reduced&&'IntersectionObserver'in window){
+  observer=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('motion-in');observer.unobserve(entry.target);}
+   });
+  },{threshold:.12,rootMargin:'0px 0px -45px 0px'});
+ }
+ pageIntro.forEach(el=>observe(el,0));
+ const allTargets=[...new Set(selectors.flatMap(s=>Array.from(document.querySelectorAll(s))))];
+ const perParent=new Map();
+ allTargets.forEach(el=>{
+  const parent=el.parentElement;
+  const n=perParent.get(parent)||0;
+  perParent.set(parent,n+1);
+  observe(el,Math.min(n,6)*70);
+ });
+ motionContainers.forEach(container=>{
+  if(!('MutationObserver'in window))return;
+  const mo=new MutationObserver(records=>{
+   records.forEach(record=>record.addedNodes.forEach(node=>{
+    if(node.nodeType!==1)return;
+    const children=[node,...node.querySelectorAll('*')];
+    children.forEach((el,i)=>{
+     if(el.matches(selectors.join(',')))observe(el,Math.min(i,5)*55);
+    });
+   }));
+  });
+  mo.observe(container,{childList:true,subtree:true});
+ });
+})();
