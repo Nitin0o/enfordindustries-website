@@ -1667,3 +1667,19 @@ header.nav>.btn:focus-visible,
 @media(max-width:850px){.home-hero{min-height:690px}.home-hero .wrap{padding-top:110px;padding-bottom:130px}.home-hero-layout{display:block}.home-hero .hero-copy{max-width:650px}.molecule-caption{right:28px;bottom:82px}.home-hero:after{background:linear-gradient(90deg,rgba(3,14,30,.97),rgba(4,19,39,.78) 72%,rgba(4,19,39,.56)),linear-gradient(0deg,rgba(3,13,28,.7),transparent 40%)}}
 @media(max-width:600px){.home-hero{min-height:690px}.home-hero .wrap{padding-top:106px;padding-bottom:125px}.home-hero h1{font-size:clamp(42px,11vw,58px);max-width:520px}.home-hero .lead{font-size:17px}.home-hero .hero-support{font-size:12px}.molecule-caption{right:18px;bottom:76px;font-size:8px}.molecule-caption small{font-size:7px}.hero-bottom-line{gap:8px;font-size:7px;letter-spacing:.09em}}
 @media(prefers-reduced-motion:reduce){.molecular-canvas{display:none}.home-hero{background:#061426 url('home-hero.svg') center/cover no-repeat}}
+
+
+/* ENFORD site-wide motion layer inspired by the Liro prompt library.
+   The homepage hero and its molecular canvas are intentionally untouched. */
+.motion-reveal{opacity:0;transform:translate3d(0,28px,0);filter:blur(3px);transition:opacity .78s cubic-bezier(.22,1,.36,1),transform .78s cubic-bezier(.22,1,.36,1),filter .78s cubic-bezier(.22,1,.36,1);will-change:opacity,transform}
+.motion-reveal.motion-in{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}
+.motion-card{transform-style:preserve-3d;transition:transform .42s cubic-bezier(.22,1,.36,1),box-shadow .42s cubic-bezier(.22,1,.36,1),border-color .3s ease}
+.motion-card:hover{box-shadow:0 18px 42px rgba(0,29,79,.12)}
+.home-positioning-image{isolation:isolate}
+.home-positioning-image>img{transition:transform .9s cubic-bezier(.22,1,.36,1),filter .7s ease}
+.home-positioning-image:hover>img{transform:scale(1.045);filter:saturate(1.06)}
+.home-positioning-image .image-caption-box{z-index:2;transform:translateY(8px);opacity:.94;transition:transform .45s cubic-bezier(.22,1,.36,1),opacity .45s ease}
+.home-positioning-image:hover .image-caption-box{transform:translateY(0);opacity:1}
+.home-division-card .home-division-image:before,.business-grid .industry-card .card-image:before,.industry-grid .industry-card .card-image:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;background-image:linear-gradient(rgba(5,23,48,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(5,23,48,.12) 1px,transparent 1px);background-size:12px 12px;transition:opacity .35s ease}
+.home-division-card:hover .home-division-image:before,.business-grid .industry-card:hover .card-image:before,.industry-grid .industry-card:hover .card-image:before{opacity:1}
+@media(prefers-reduced-motion:reduce){.motion-reveal{opacity:1;transform:none;filter:none;transition:none}.motion-card,.home-positioning-image>img,.home-positioning-image .image-caption-box{transition:none}.home-positioning-image:hover>img{transform:none}}
