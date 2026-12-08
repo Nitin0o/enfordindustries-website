@@ -8,7 +8,7 @@ const bonds=[];for(let i=0;i<count;i++)for(let j=i+1;j<count;j++){const a=points
 let w=0,h=0,dpr=1,frame=0,scroll=0,pointer={x:0,y:0},target={x:0,y:0};
 function resize(){const r=canvas.getBoundingClientRect();w=Math.max(1,r.width);h=Math.max(1,r.height);dpr=Math.min(window.devicePixelRatio||1,1.7);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);}
 function onPointer(e){const r=canvas.getBoundingClientRect();target.x=((e.clientX-r.left)/r.width-.5)*.6;target.y=((e.clientY-r.top)/r.height-.5)*.45;}
-function onScroll(){const r=canvas.getBoundingClientRect();scroll=Math.max(0,Math.min(1,(window.innerHeight-r.top)/(r.height+window.innerHeight*.45)));}
+function onScroll(){const r=canvas.getBoundingClientRect();scroll=Math.max(0,Math.min(1,(-r.top)/(r.height*.72)));}
 function draw(){frame++;ctx.clearRect(0,0,w,h);pointer.x+=(target.x-pointer.x)*.035;pointer.y+=(target.y-pointer.y)*.035;const t=reduced?0:frame*.0031,rx=.18+pointer.y,ry=t+pointer.x,rz=-.12,cx=w*(w<700?.72:.735),cy=h*.49,scale=Math.min(w,h)*(w<700?.31:.36);
 const projected=points.map(p=>{let x=p.x*Math.cos(ry)-p.z*Math.sin(ry),z=p.x*Math.sin(ry)+p.z*Math.cos(ry),y=p.y*Math.cos(rx)-z*Math.sin(rx);z=p.y*Math.sin(rx)+z*Math.cos(rx);const xx=x*Math.cos(rz)-y*Math.sin(rz),yy=x*Math.sin(rz)+y*Math.cos(rz),perspective=3.2/(3.2+z*.72);return{x:cx+xx*scale*perspective,y:cy+yy*scale*perspective,z,scale:perspective};});
 ctx.save();ctx.globalAlpha=1-Math.max(0,Math.min(1,scroll*.92));
