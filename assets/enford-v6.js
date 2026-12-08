@@ -152,3 +152,38 @@ if(productSlug){
 }
 
 })();
+/* Liro-inspired scroll reveals and restrained card response. The original hero is excluded. */
+(()=>{
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const selectors=[
+  '.section-head:not(.home-hero .section-head)',
+  '.home-positioning-image',
+  '.home-positioning-copy',
+  '.home-industry-grid > a',
+  '.home-value-list > div',
+  '.home-division-card',
+  '.business-grid > *',
+  '.industry-grid > *',
+  '.service-grid > *',
+  '.steps > *',
+  '.application-grid > *',
+  '.consultancy-band > *',
+  '.faq-list > *',
+  '.location-grid > *',
+  '.catalogue-grid > *',
+  '.product-grid > *'
+ ];
+ const targets=[...new Set(selectors.flatMap(s=>Array.from(document.querySelectorAll(s))))].filter(el=>!el.closest('.hero')&&!el.classList.contains('reveal'));
+ targets.forEach((el,i)=>{
+  el.classList.add('motion-reveal');
+  if(el.matches('.home-division-card,.business-grid > *, .industry-grid > *, .service-grid > *, .steps > *, .home-industry-grid > a'))el.classList.add('motion-card');
+  el.style.transitionDelay=(Math.min(i%6,5)*65)+'ms';
+ });
+ if(reduced||!('IntersectionObserver'in window)){targets.forEach(el=>el.classList.add('motion-in'));return;}
+ const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+   if(entry.isIntersecting){entry.target.classList.add('motion-in');observer.unobserve(entry.target);}
+  });
+ },{threshold:.12,rootMargin:'0px 0px -45px 0px'});
+ targets.forEach(el=>observer.observe(el));
+})();
