@@ -1623,3 +1623,21 @@ header.nav button:focus-visible{
   padding:12px;
   background:#f4f6f8;
 }
+
+
+/* Final mobile usability and keyboard focus pass */
+header.nav .menu-toggle:focus-visible,
+header.nav .navlinks a:focus-visible,
+header.nav>.btn:focus-visible,
+.catalogue-filter-control select:focus-visible,
+.catalogue-search-input input:focus-visible,
+.catalogue-load-wrap button:focus-visible{
+  outline:3px solid #d98c11!important;
+  outline-offset:3px!important;
+}
+@media(max-width:380px){
+  .catalogue-product-card{grid-template-columns:96px minmax(0,1fr)}
+  .catalogue-product-body{padding:10px}
+  .catalogue-product-actions{flex-wrap:wrap;justify-content:flex-start;gap:8px}
+  .catalogue-product-body>p{overflow-wrap:anywhere}
+}
