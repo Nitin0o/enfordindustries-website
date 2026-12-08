@@ -1641,3 +1641,29 @@ header.nav>.btn:focus-visible,
   .catalogue-product-actions{flex-wrap:wrap;justify-content:flex-start;gap:8px}
   .catalogue-product-body>p{overflow-wrap:anywhere}
 }
+
+
+/* ENFORD cinematic molecular homepage — additive overrides; existing pages remain unchanged. */
+.home-hero{min-height:min(790px,calc(100svh - 82px));background:#061426;isolation:isolate;overflow:hidden}
+.home-hero:before{background-image:none!important;opacity:0!important;animation:none!important}
+.home-hero:after{z-index:0;background:radial-gradient(ellipse at 76% 48%,rgba(15,102,143,.18),transparent 42%),linear-gradient(90deg,rgba(3,14,30,.98) 0%,rgba(4,19,39,.94) 35%,rgba(4,19,39,.56) 62%,rgba(4,19,39,.20) 100%),linear-gradient(0deg,rgba(3,13,28,.72),transparent 38%)}
+.molecular-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;display:block;pointer-events:none}
+.molecular-vignette{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 73% 48%,transparent 0%,rgba(2,10,22,.12) 48%,rgba(2,10,22,.42) 100%)}
+.home-hero .wrap{position:relative;z-index:2;width:min(var(--max),calc(100% - 56px));padding-top:clamp(110px,15vh,170px);padding-bottom:145px}
+.home-hero-layout{display:block;max-width:var(--max)}
+.home-hero .hero-copy{max-width:690px}
+.home-hero .hero-copy>.eyebrow{color:#d7b778}
+.home-hero h1{font-size:clamp(46px,6.1vw,82px);line-height:.99;max-width:760px;letter-spacing:-.055em}
+.home-hero h1 span{color:#d8b875}
+.home-hero .lead{font-size:clamp(18px,1.7vw,22px);max-width:610px;color:#f1f4f8}
+.home-hero .hero-support{max-width:590px;color:#b9c8d9;font-size:14px}
+.home-hero .hero-copy .actions{margin-top:32px}
+.home-hero .btn-gold{background:#c9a765;color:#071426;border-color:#c9a765}
+.home-hero .btn-light{background:rgba(255,255,255,.055);border-color:rgba(255,255,255,.24)}
+.molecule-caption{position:absolute;z-index:2;right:max(5vw,calc((100vw - var(--max))/2));bottom:104px;display:grid;gap:7px;color:#d8c18f;font-size:9px;letter-spacing:.23em;font-weight:800}
+.molecule-caption-line{height:1px;width:58px;background:#d8b875}
+.molecule-caption small{color:#9aacc1;font-size:8px;letter-spacing:.16em;font-weight:600}
+.hero-bottom-line{z-index:2;background:rgba(2,10,22,.42);border-top-color:rgba(190,210,230,.12)}
+@media(max-width:850px){.home-hero{min-height:690px}.home-hero .wrap{padding-top:110px;padding-bottom:130px}.home-hero-layout{display:block}.home-hero .hero-copy{max-width:650px}.molecule-caption{right:28px;bottom:82px}.home-hero:after{background:linear-gradient(90deg,rgba(3,14,30,.97),rgba(4,19,39,.78) 72%,rgba(4,19,39,.56)),linear-gradient(0deg,rgba(3,13,28,.7),transparent 40%)}}
+@media(max-width:600px){.home-hero{min-height:690px}.home-hero .wrap{padding-top:106px;padding-bottom:125px}.home-hero h1{font-size:clamp(42px,11vw,58px);max-width:520px}.home-hero .lead{font-size:17px}.home-hero .hero-support{font-size:12px}.molecule-caption{right:18px;bottom:76px;font-size:8px}.molecule-caption small{font-size:7px}.hero-bottom-line{gap:8px;font-size:7px;letter-spacing:.09em}}
+@media(prefers-reduced-motion:reduce){.molecular-canvas{display:none}.home-hero{background:#061426 url('home-hero.svg') center/cover no-repeat}}
