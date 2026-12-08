@@ -1934,5 +1934,101 @@
     "category": "Cafe & Beverage Ingredients",
     "description": "Concentrated fruit squashes and cordials for dilution into beverages, mocktails and foodservice drinks.",
     "detailPath": "cafe-foodservice.html#flavoured-squashes-and-cordials"
+  },
+  {
+    "name": "Sodium Lauryl Sulphate (SLS) Powder",
+    "slug": "sodium-lauryl-sulphate-sls-powder",
+    "description": "Anionic surfactant supplied in powder or needle grades for detergent powders, cleaning bars and selected cleaning formulations; active matter and physical specification are confirmed by grade.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Sodium Dodecylbenzene Sulphonate (SDBS) Powder",
+    "slug": "sodium-dodecylbenzene-sulphonate-sdbs-powder",
+    "description": "Powdered anionic surfactant used in detergent powders and cleaning products; assay, moisture, solubility and particle profile are confirmed to the buyer's specification.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Zeolite 4A",
+    "slug": "zeolite-4a",
+    "description": "Detergent builder used in powder formulations to help manage calcium and magnesium hardness; exchange capacity, particle size and moisture are specified by grade.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Sodium Citrate",
+    "slug": "sodium-citrate-cleaning-grade",
+    "description": "Builder and chelating aid for liquid and powder cleaning formulations, selected to support water-hardness management and formulation stability.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Sodium Percarbonate (Coated)",
+    "slug": "sodium-percarbonate-coated",
+    "description": "Oxygen-bleach ingredient for laundry powder and stain-removal formulations; coated grades are selected to support storage stability and controlled dissolution.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Optical Brightener CBS-X",
+    "slug": "optical-brightener-cbs-x",
+    "description": "Fluorescent whitening agent used in suitable laundry detergent formulations to improve the visual whiteness of fabrics; grade and compatibility are confirmed for the application.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Laundry Enzyme Systems",
+    "slug": "laundry-enzyme-systems",
+    "description": "Detergent enzyme preparations such as protease, amylase, lipase and cellulase, selected by stain profile, wash conditions, compatibility and required activity.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Pine Oil",
+    "slug": "pine-oil-cleaning-grade",
+    "description": "Pine-oil ingredient for phenyl, floor-cleaner and selected hard-surface cleaner formulations; terpene profile, odour, colour and emulsification system are confirmed by grade.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Pine Oil Emulsifier",
+    "slug": "pine-oil-emulsifier",
+    "description": "Emulsifier system used to disperse pine oil in water-based phenyl and floor-cleaner products; compatibility and dilution behaviour are evaluated against the target formulation.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Benzalkonium Chloride (BKC)",
+    "slug": "benzalkonium-chloride-bkc",
+    "description": "Quaternary ammonium compound supplied in specified concentrations for selected hard-surface cleaner and sanitising formulations; intended use, regulatory requirements and label claims must be assessed separately.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Alkyl Polyglucoside (APG)",
+    "slug": "alkyl-polyglucoside-apg",
+    "description": "Non-ionic surfactant derived from sugar and fatty-alcohol feedstocks, used for wetting, detergency and grease removal in selected floor and multi-surface cleaners.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Acid Thickener",
+    "slug": "acid-thickener",
+    "description": "Acid-compatible rheology additive for thickened toilet-bowl and descaling cleaners; chemistry, viscosity response and compatibility are confirmed for the acid system.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Sulphamic Acid",
+    "slug": "sulphamic-acid-cleaning-grade",
+    "description": "Solid acid used in selected toilet, bathroom and descaling cleaner formulations for mineral-scale removal; grade, solubility and surface compatibility require assessment.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Lauryl Amine Oxide",
+    "slug": "lauryl-amine-oxide",
+    "description": "Amine-oxide surfactant used as a foam booster and cleaning aid in selected liquid detergent and hard-surface cleaner systems.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Sodium Xylene Sulphonate (SXS)",
+    "slug": "sodium-xylene-sulphonate-sxs",
+    "description": "Hydrotrope used to support clarity, solubility and formulation stability in selected liquid detergent and cleaning concentrates.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Cocamide DEA (CDEA)",
+    "slug": "cocamide-dea-cdea",
+    "description": "Foam booster and viscosity aid used in selected detergent and cleaning formulations; application-specific regulatory and formulation suitability should be confirmed.",
+    "category": "Home Care & Institutional Cleaning"
   }
 ]
