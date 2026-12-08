@@ -28,12 +28,12 @@ jobs:
             const image = images[product.slug];
             if (!fs.existsSync(file) || !image?.src) continue;
             let html = fs.readFileSync(file, 'utf8');
-            const url = 'https://www.enfordindustries.com/' + image.src.replace(/^\\/+/, '');
+            const url = 'https://www.enfordindustries.com/' + image.src.replace(/^\/+/, '');
             const alt = (image.alt || `ENFORD product illustration for ${product.name}`).replace(/"/g, '&quot;');
             const before = html;
-            html = html.replace(/(<meta\\s+property="og:image"\\s+content=")[^"]*(")/i, `$1${url}$2`);
-            html = html.replace(/(<meta\\s+property="og:image:alt"\\s+content=")[^"]*(")/i, `$1${alt}$2`);
-            html = html.replace(/(<meta\\s+name="twitter:image"\\s+content=")[^"]*(")/i, `$1${url}$2`);
+            html = html.replace(/(<meta\s+property="og:image"\s+content=")[^"]*(")/i, `$1${url}$2`);
+            html = html.replace(/(<meta\s+property="og:image:alt"\s+content=")[^"]*(")/i, `$1${alt}$2`);
+            html = html.replace(/(<meta\s+name="twitter:image"\s+content=")[^"]*(")/i, `$1${url}$2`);
             if (html !== before) { fs.writeFileSync(file, html); updated++; }
           }
           console.log(`Updated ${updated} product page preview records.`);
