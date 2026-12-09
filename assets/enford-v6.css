@@ -1725,3 +1725,25 @@ header.nav>.btn:focus-visible,
 .btn:hover{transform:translateY(-2px)}
 @media(max-width:760px){.motion-ribbon{padding:15px 0}.motion-ribbon-group{gap:20px;padding-right:20px}.motion-ribbon-group span{font-size:9px}.motion-ribbon:before,.motion-ribbon:after{width:32px}.motion-progress{height:2px}}
 @media(prefers-reduced-motion:reduce){.motion-ribbon-track{animation:none}.motion-page-intro,.motion-reveal{opacity:1;transform:none;filter:none;transition:none}.motion-card,.division-hub-card img,.application-image-card img,.application-service-image img,.application-service-card img,.photo-card img,.home-division-image img,.btn,.textlink{transition:none}.motion-card:hover,.btn:hover{transform:none}}
+
+
+/* Brand mark contrast: keep the navy ENFORD wordmark on a clean white tile. */
+.nav .brandlock{
+  flex:0 0 auto;
+  align-items:center;
+  justify-content:center;
+  padding:7px 11px;
+  border:1px solid #e7edf4;
+  border-radius:8px;
+  background:#fff;
+  box-shadow:0 2px 8px rgba(0,29,79,.06);
+}
+.nav .brandlock .logo{
+  display:block;
+}
+@media(max-width:600px){
+  .nav .brandlock{
+    padding:6px 9px;
+    border-radius:7px;
+  }
+}
