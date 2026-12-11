@@ -1793,3 +1793,25 @@ header.nav>.brandlock .logo,
   box-shadow:none!important;
   padding:0!important;
 }
+
+
+/* Footer branding: white wordmark and white footer copy on the dark footer. */
+.enford-footer{color:#fff!important}
+.enford-footer-brand .logo{
+  filter:brightness(0) invert(1)!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+}
+.enford-footer-brand p,
+.enford-footer-column a,
+.enford-footer-bottom,
+.enford-footer-bottom a,
+.enford-footer small,
+.enford-footer .footer-meta{color:#fff!important}
+.enford-footer-column strong{color:#fff!important}
+.enford-footer-column a:hover,
+.enford-footer-bottom a:hover{color:#edac43!important}
