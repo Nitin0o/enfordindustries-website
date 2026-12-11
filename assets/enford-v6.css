@@ -1747,3 +1747,13 @@ header.nav>.btn:focus-visible,
     border-radius:7px;
   }
 }
+
+/* Privacy notice and enquiry acknowledgement */
+.privacy-ack label{display:flex;align-items:flex-start;gap:10px;font-weight:500!important;line-height:1.55;color:var(--text,#33445c)}
+.privacy-ack input[type="checkbox"]{flex:0 0 17px;width:17px;height:17px;margin:2px 0 0;accent-color:#001d4f}
+.privacy-ack a{color:var(--navy,#001d4f);text-decoration:underline;text-underline-offset:2px}
+.privacy-ack label:focus-within{outline:2px solid #d98b00;outline-offset:3px;border-radius:3px}
+.product-detail h2{margin-top:34px;margin-bottom:12px}
+.product-detail ul{padding-left:22px;margin:10px 0 18px}
+.product-detail li{margin:7px 0;line-height:1.7}
+.product-detail p{line-height:1.75}

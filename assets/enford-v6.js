@@ -28,7 +28,7 @@ if(siteFooter){
    '<div class="enford-footer-column"><strong>Explore</strong><a href="'+basePath+'group.html">The Group</a><a href="'+basePath+'businesses.html">Business Divisions</a><a href="'+basePath+'catalogue.html">Product Catalogue</a><a href="'+basePath+'industries.html">Industries</a></div>'+
    '<div class="enford-footer-column"><strong>Services</strong><a href="'+basePath+'applications.html">Application Support</a><a href="'+basePath+'consultancy.html">Consultancy</a><a href="'+basePath+'locations.html">Locations</a><a href="'+basePath+'contact.html">Contact ENFORD</a></div>'+
    '<div class="enford-footer-column enford-footer-contact"><strong>Contact</strong><a href="tel:+917585870505">+91 75858 70505</a><a href="mailto:contact@enfordindustries.com">contact@enfordindustries.com</a><a href="https://wa.me/917585870505" target="_blank" rel="noopener">WhatsApp ENFORD</a></div>'+
-   '<div class="enford-footer-bottom"><span>© '+new Date().getFullYear()+' ENFORD Industries Private Limited. All rights reserved.</span><span><a href="'+basePath+'privacy.html">Privacy Notice</a><a href="'+basePath+'image-credits.html">Image Credits</a></span></div>'+
+   '<div class="enford-footer-bottom"><span>© '+new Date().getFullYear()+' ENFORD Industries Private Limited. All rights reserved.</span><span><a href="'+basePath+'privacy.html">Privacy &amp; Data Protection</a><a href="'+basePath+'privacy.html#rights">Privacy Rights</a><a href="'+basePath+'image-credits.html">Image Credits</a></span></div>'+
   '</div>';
 }
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
