@@ -28,3 +28,10 @@ The product master is an initial starter directory. Listing means the product is
 
 ## Enquiry channel
 WhatsApp: +91 75858 70505.
+
+
+## Privacy and security deployment note
+
+The repository includes a root `_headers` file with response-security policies and cache controls. These rules are applied by **Cloudflare Pages** (and some other static hosts that support a `_headers` file). **GitHub Pages does not apply this file**, so the security headers will not be active if the custom domain is served directly from GitHub Pages.
+
+For production security-header enforcement, deploy this static site through Cloudflare Pages with the repository root as the output directory, or keep GitHub Pages behind a Cloudflare proxy and configure equivalent response-header rules at the edge. After deployment, verify the live response headers for the homepage, privacy page, CSS and JavaScript assets. Do not treat the presence of `_headers` in the repository as proof that headers are live.
