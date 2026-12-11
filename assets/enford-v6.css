@@ -1769,3 +1769,27 @@ header.nav>.btn:focus-visible,
 
 /* Open Sauce is reserved for secondary brand labels and supporting UI accents. */
 .hero-note,.molecule-caption,.brandline,.capability-item strong,.home-value-list strong,.form-note,.form-hint{font-family:'Open Sauce Sans',Inter,ui-sans-serif,system-ui,sans-serif}
+
+
+/* ENFORD logo guardrail: keep supplied vector artwork unframed everywhere. */
+.brandlock,
+header.nav>.brandlock,
+.enford-footer-brand>a{
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+}
+.brandlock .logo,
+header.nav>.brandlock .logo,
+.enford-footer-brand .logo{
+  display:block;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+}
