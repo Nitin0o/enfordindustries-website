@@ -6,6 +6,7 @@
 @font-face{font-family:'Open Sauce Sans';src:url('https://cdn.jsdelivr.net/gh/marcologous/Open-Sauce-Fonts@master/fonts/ttf/OpenSauceSans-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:'Open Sauce Sans';src:url('https://cdn.jsdelivr.net/gh/marcologous/Open-Sauce-Fonts@master/fonts/ttf/OpenSauceSans-Medium.ttf') format('truetype');font-style:normal;font-weight:500;font-display:swap}
 @font-face{font-family:'Open Sauce Sans';src:url('https://cdn.jsdelivr.net/gh/marcologous/Open-Sauce-Fonts@master/fonts/ttf/OpenSauceSans-SemiBold.ttf') format('truetype');font-style:normal;font-weight:600;font-display:swap}
+@font-face{font-family:'Open Sauce Sans';src:url('https://cdn.jsdelivr.net/gh/marcologous/Open-Sauce-Fonts@master/fonts/ttf/OpenSauceSans-Bold.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
 :root{--navy:#001D4F;--navy-2:#082b62;--gold:#D98C11;--orange:#ed7d0b;--ink:#14243c;--muted:#627087;--line:#e2e8f0;--soft:#f5f7fa;--paper:#fff;--shadow:0 18px 55px rgba(0,29,79,.10);--radius:18px;--max:1280px;--golden:1.618}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;color:var(--ink);font:400 15px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;background:#fff;-webkit-font-smoothing:antialiased}body,button,input,select,textarea{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
 .topbar{background:var(--navy);color:#e4ebf6;font-size:11px;letter-spacing:.13em;text-transform:uppercase;padding:8px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:16px;align-items:center}
@@ -1765,3 +1766,6 @@ header.nav>.btn:focus-visible,
 .product-detail ul{padding-left:22px;margin:10px 0 18px}
 .product-detail li{margin:7px 0;line-height:1.7}
 .product-detail p{line-height:1.75}
+
+/* Open Sauce is reserved for secondary brand labels and supporting UI accents. */
+.hero-note,.molecule-caption,.brandline,.capability-item strong,.home-value-list strong,.form-note,.form-hint{font-family:'Open Sauce Sans',Inter,ui-sans-serif,system-ui,sans-serif}
