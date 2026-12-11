@@ -1815,3 +1815,22 @@ header.nav>.brandlock .logo,
 .enford-footer-column strong{color:#fff!important}
 .enford-footer-column a:hover,
 .enford-footer-bottom a:hover{color:#edac43!important}
+
+
+/* Just-in-time privacy notice beside the enquiry fields. */
+.privacy-inline-notice{
+  margin:0 0 20px;
+  padding:16px 18px;
+  border:1px solid #dce4ec;
+  border-left:3px solid #637b93;
+  border-radius:6px;
+  background:#f5f7f9;
+  color:#26384d;
+  font-size:12px;
+  line-height:1.65;
+}
+.privacy-inline-notice>strong{display:block;margin-bottom:6px;color:#102b49;font-size:13px}
+.privacy-inline-notice p{margin:0 0 8px}
+.privacy-inline-notice p:last-child{margin-bottom:0}
+.privacy-inline-notice a{color:#102b49;text-decoration:underline;text-underline-offset:2px;font-weight:600}
+.privacy-inline-notice a:focus-visible{outline:2px solid #637b93;outline-offset:3px}
