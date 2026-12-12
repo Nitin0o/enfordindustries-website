@@ -7,6 +7,7 @@ const output = path.join(root, "dist");
 
 const excluded = new Set([
   ".git",
+  ".nojekyll",
   ".github",
   ".wrangler",
   "node_modules",
@@ -14,6 +15,7 @@ const excluded = new Set([
   "cloudflare",
   "compliance",
   "README.md",
+  "_headers",
   "CNAME",
   "wrangler.jsonc",
   "package.json",
