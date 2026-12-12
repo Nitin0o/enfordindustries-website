@@ -1,0 +1,21 @@
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
+  "name": "enford-industries-site",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-12",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "www.enfordindustries.com/*",
+      "zone_name": "enfordindustries.com"
+    }
+  ],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "observability": {
+    "enabled": true
+  }
+}
