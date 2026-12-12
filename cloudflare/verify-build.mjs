@@ -46,12 +46,10 @@ async function walk(dir) {
 
 await walk(root);
 
+const publicRootEntries = new Set(await readdir(root));
 for (const forbidden of ["compliance", "_headers", "wrangler.jsonc", "CNAME"]) {
-  try {
-    await readFile(path.join(root, forbidden));
+  if (publicRootEntries.has(forbidden)) {
     errors.push(`Forbidden internal/deployment file is present in public output: ${forbidden}`);
-  } catch {
-    // Expected: the file is not in the public static build.
   }
 }
 
