@@ -22,6 +22,9 @@ jobs:
       - name: Build public website files
         run: node cloudflare/build.mjs
 
+      - name: Verify build against Content Security Policy
+        run: node cloudflare/verify-build.mjs
+
       - name: Deploy Worker and static assets
         run: npx --yes wrangler@latest deploy --config wrangler.jsonc
         env:
