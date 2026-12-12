@@ -14,14 +14,16 @@ Static corporate website intended for GitHub Pages.
 - `sitemap.xml` and `robots.txt`: search engine discovery
 
 ## Publishing
-1. Open repository **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Set branch to `main`, folder to `/(root)`, then save.
-4. Test the GitHub Pages URL before adding the custom domain.
-5. Add `www.enfordindustries.com` in GitHub Pages custom domain settings.
-6. Follow the exact DNS instructions GitHub shows in GoDaddy.
-7. Preserve existing Zoho MX, SPF, DKIM and DMARC records. Do not replace email DNS records while setting up the website.
-8. Enable HTTPS after GitHub verifies the domain.
+
+The production deployment is designed to run through a Cloudflare Worker with Static Assets. GitHub remains the source repository; the Worker serves the static files directly and applies response-security headers.
+
+1. In GitHub repository Settings → Secrets and variables → Actions, add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
+2. In Cloudflare, use a narrowly scoped API token with the permissions required to deploy the Worker and manage the www.enfordindustries.com route.
+3. Open the repository Actions tab and manually run **Deploy ENFORD website to Cloudflare Workers** on main.
+4. Verify the workflow succeeds, then check the live response headers and website flows before treating deployment as complete.
+5. Do not change DNS or email records as part of this deployment unless separately planned. Preserve Zoho MX, SPF, DKIM and DMARC records.
+
+See compliance/CLOUDFLARE_DEPLOYMENT.md for detailed deployment and verification steps. The internal compliance directory is excluded from the public website build, but is present in this source repository and must not contain secrets, customer data, credentials or live case records.
 
 ## Product data
 The product master is an initial starter directory. Listing means the product is open for a sourcing enquiry; it does not mean current stock, a confirmed supplier appointment, guaranteed availability or in-house manufacture. Confirm the exact grade, specification, documentation, compliance position, source and availability for each enquiry.
