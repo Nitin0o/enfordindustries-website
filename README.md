@@ -1,5 +1,5 @@
 # ENFORD Industries website
-Static corporate website intended for GitHub Pages.
+Static corporate website. The source of truth is this GitHub repository; production response security headers are configured for Cloudflare Workers Static Assets.
 
 ## Main areas
 - `index.html`: homepage
@@ -23,7 +23,7 @@ The production deployment is designed to run through a Cloudflare Worker with St
 4. Verify the workflow succeeds, then check the live response headers and website flows before treating deployment as complete.
 5. Do not change DNS or email records as part of this deployment unless separately planned. Preserve Zoho MX, SPF, DKIM and DMARC records.
 
-See compliance/CLOUDFLARE_DEPLOYMENT.md for detailed deployment and verification steps. The internal compliance directory is excluded from the public website build, but is present in this source repository and must not contain secrets, customer data, credentials or live case records.
+See the private ENFORD DPDP Readiness Pack delivered separately for detailed deployment instructions, processing registers and internal compliance SOPs. Do not commit internal privacy registers, case records, passwords or access tokens to this public source repository.
 
 ## Product data
 The product master is an initial starter directory. Listing means the product is open for a sourcing enquiry; it does not mean current stock, a confirmed supplier appointment, guaranteed availability or in-house manufacture. Confirm the exact grade, specification, documentation, compliance position, source and availability for each enquiry.
@@ -34,6 +34,4 @@ WhatsApp: +91 75858 70505.
 
 ## Privacy and security deployment note
 
-The repository includes a root `_headers` file with response-security policies and cache controls. These rules are applied by **Cloudflare Pages** (and some other static hosts that support a `_headers` file). **GitHub Pages does not apply this file**, so the security headers will not be active if the custom domain is served directly from GitHub Pages.
-
-For production security-header enforcement, deploy this static site through Cloudflare Pages with the repository root as the output directory, or keep GitHub Pages behind a Cloudflare proxy and configure equivalent response-header rules at the edge. After deployment, verify the live response headers for the homepage, privacy page, CSS and JavaScript assets. Do not treat the presence of `_headers` in the repository as proof that headers are live.
+The root `_headers` file is a fallback for static hosts that support that convention; GitHub Pages by itself does not apply it. The production path configured in this repository is the Cloudflare Worker deployment above. Do not treat the presence of `_headers` or Worker source code as proof of deployment. Confirm that the GitHub Actions deployment succeeded and that the live HTTP responses for HTML pages include the expected security headers.
