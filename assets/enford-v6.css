@@ -1834,3 +1834,5 @@ header.nav>.brandlock .logo,
 .privacy-inline-notice p:last-child{margin-bottom:0}
 .privacy-inline-notice a{color:#102b49;text-decoration:underline;text-underline-offset:2px;font-weight:600}
 .privacy-inline-notice a:focus-visible{outline:2px solid #637b93;outline-offset:3px}
+
+.catalogue-new-tag{display:inline-block;margin-left:6px;padding:2px 5px;border-radius:20px;background:#edf2f8;color:#234b70;font-size:8px;font-weight:800;letter-spacing:.06em;vertical-align:middle}

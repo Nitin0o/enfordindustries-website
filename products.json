@@ -1,369 +1,37 @@
 [
   {
-    "name": "Whey Protein Concentrate (WPC)",
-    "category": "Proteins & Dairy Ingredients",
-    "description": "Whey-derived protein ingredient supplied in different protein concentrations for food and nutrition applications.",
-    "slug": "whey-protein-concentrate-wpc"
+    "name": "Adhesive Resins & Tackifiers",
+    "category": "Adhesives & Sealants",
+    "description": "Resin and tackifier options sourced for bonding, tack and compatibility requirements.",
+    "slug": "adhesive-resins-and-tackifiers"
   },
   {
-    "name": "Whey Protein Isolate (WPI)",
-    "category": "Proteins & Dairy Ingredients",
-    "description": "High-protein whey ingredient for formulations requiring elevated protein content and controlled composition.",
-    "slug": "whey-protein-isolate-wpi"
+    "name": "Chelated Iron EDTA",
+    "slug": "chelated-iron-edta",
+    "category": "Agricultural & Fertilizer Inputs",
+    "description": "Chelated iron micronutrient source for suitable crop nutrition and fertiliser formulations.",
+    "detailPath": "products/chelated-iron-edta.html"
   },
   {
-    "name": "Milk Protein Concentrate (MPC)",
-    "category": "Proteins & Dairy Ingredients",
-    "description": "Milk-derived protein ingredient with casein and whey protein fractions.",
-    "slug": "milk-protein-concentrate-mpc"
+    "name": "Chelated Zinc EDTA",
+    "slug": "chelated-zinc-edta",
+    "category": "Agricultural & Fertilizer Inputs",
+    "description": "Chelated zinc micronutrient source for suitable crop nutrition and fertiliser formulations; assay and solubility are confirmed by grade.",
+    "detailPath": "products/chelated-zinc-edta.html"
   },
   {
-    "name": "Milk Protein Isolate (MPI)",
-    "category": "Proteins & Dairy Ingredients",
-    "description": "Concentrated milk protein ingredient for specialised dairy and nutrition formulations.",
-    "slug": "milk-protein-isolate-mpi"
+    "name": "Micronutrient Premix",
+    "slug": "agricultural-micronutrient-premix",
+    "category": "Agricultural & Fertilizer Inputs",
+    "description": "Customised blend of selected trace elements for crop nutrition programmes, subject to crop, application and local registration requirements.",
+    "detailPath": "products/agricultural-micronutrient-premix.html"
   },
   {
-    "name": "Sodium Caseinate",
-    "category": "Proteins & Dairy Ingredients",
-    "description": "Milk-protein ingredient valued for emulsification, water binding and protein enrichment.",
-    "slug": "sodium-caseinate"
-  },
-  {
-    "name": "Skimmed Milk Powder",
-    "category": "Proteins & Dairy Ingredients",
-    "description": "Dairy powder used to contribute milk solids, protein and dairy functionality.",
-    "slug": "skimmed-milk-powder"
-  },
-  {
-    "name": "Whole Milk Powder",
-    "category": "Proteins & Dairy Ingredients",
-    "description": "Full-fat dairy powder for food and beverage formulations.",
-    "slug": "whole-milk-powder"
-  },
-  {
-    "name": "Lactose",
-    "category": "Proteins & Dairy Ingredients",
-    "description": "Milk-derived carbohydrate supplied for food, nutrition and suitable industrial applications.",
-    "slug": "lactose"
-  },
-  {
-    "name": "Soy Protein Isolate",
-    "category": "Plant Proteins",
-    "description": "Concentrated plant protein ingredient for protein enrichment and functional food formulations.",
-    "slug": "soy-protein-isolate"
-  },
-  {
-    "name": "Pea Protein",
-    "category": "Plant Proteins",
-    "description": "Plant-based protein ingredient for vegetarian and vegan product development.",
-    "slug": "pea-protein"
-  },
-  {
-    "name": "Xanthan Gum",
-    "category": "Hydrocolloids & Stabilizers",
-    "description": "Microbial polysaccharide hydrocolloid used for thickening, suspension and rheology control.",
-    "slug": "xanthan-gum"
-  },
-  {
-    "name": "Guar Gum",
-    "category": "Hydrocolloids & Stabilizers",
-    "description": "Plant-derived galactomannan used as a thickener and stabilizer.",
-    "slug": "guar-gum"
-  },
-  {
-    "name": "Carrageenan",
-    "category": "Hydrocolloids & Stabilizers",
-    "description": "Seaweed-derived hydrocolloid used for gelation, thickening and stabilisation.",
-    "slug": "carrageenan"
-  },
-  {
-    "name": "Locust Bean Gum",
-    "category": "Hydrocolloids & Stabilizers",
-    "description": "Plant-derived hydrocolloid used to modify texture and support gel systems.",
-    "slug": "locust-bean-gum"
-  },
-  {
-    "name": "Gellan Gum",
-    "category": "Hydrocolloids & Stabilizers",
-    "description": "Fermentation-derived gelling and suspending agent for structured food systems.",
-    "slug": "gellan-gum"
-  },
-  {
-    "name": "Pectin",
-    "category": "Hydrocolloids & Stabilizers",
-    "description": "Fruit-derived hydrocolloid used for gel formation and texture control.",
-    "slug": "pectin"
-  },
-  {
-    "name": "Carboxymethyl Cellulose (CMC)",
-    "category": "Hydrocolloids & Stabilizers",
-    "description": "Cellulose-derived polymer used for viscosity control, stabilisation and water management.",
-    "slug": "carboxymethyl-cellulose-cmc"
-  },
-  {
-    "name": "Modified Starch",
-    "category": "Starches & Fibres",
-    "description": "Functionally modified starches designed for viscosity, texture and process stability.",
-    "slug": "modified-starch"
-  },
-  {
-    "name": "Native Tapioca Starch",
-    "category": "Starches & Fibres",
-    "description": "Cassava-derived starch for thickening and texture development.",
-    "slug": "native-tapioca-starch"
-  },
-  {
-    "name": "Maltodextrin",
-    "category": "Starches & Fibres",
-    "description": "Starch-derived carbohydrate used as a carrier, bulking agent and texture modifier.",
-    "slug": "maltodextrin"
-  },
-  {
-    "name": "Dextrose Monohydrate",
-    "category": "Sweeteners & Carbohydrates",
-    "description": "Glucose-based carbohydrate supplied for food and nutrition formulations.",
-    "slug": "dextrose-monohydrate"
-  },
-  {
-    "name": "Sorbitol",
-    "category": "Sweeteners & Carbohydrates",
-    "description": "Polyol used as a humectant, sweetener and formulation aid in suitable applications.",
-    "slug": "sorbitol"
-  },
-  {
-    "name": "Erythritol",
-    "category": "Sweeteners & Carbohydrates",
-    "description": "Polyol sweetener used in reduced-sugar and sugar-free formulations.",
-    "slug": "erythritol"
-  },
-  {
-    "name": "Stevia Extract",
-    "category": "Sweeteners & Carbohydrates",
-    "description": "Plant-derived high-intensity sweetener ingredient for sugar-reduction projects.",
-    "slug": "stevia-extract"
-  },
-  {
-    "name": "Citric Acid",
-    "category": "Food Acids, Salts & Preservatives",
-    "description": "Organic acid used for acidity regulation, flavour balance and processing functions.",
-    "slug": "citric-acid"
-  },
-  {
-    "name": "Lactic Acid",
-    "category": "Food Acids, Salts & Preservatives",
-    "description": "Organic acid supplied for pH adjustment and functional formulation requirements.",
-    "slug": "lactic-acid"
-  },
-  {
-    "name": "Sodium Benzoate",
-    "category": "Food Acids, Salts & Preservatives",
-    "description": "Preservative ingredient for suitable formulations where permitted by applicable regulations.",
-    "slug": "sodium-benzoate"
-  },
-  {
-    "name": "Potassium Sorbate",
-    "category": "Food Acids, Salts & Preservatives",
-    "description": "Preservative ingredient used to help control yeast and mould in permitted applications.",
-    "slug": "potassium-sorbate"
-  },
-  {
-    "name": "Lecithin",
-    "category": "Emulsifiers",
-    "description": "Phospholipid-based emulsifier available from suitable plant sources and grades.",
-    "slug": "lecithin"
-  },
-  {
-    "name": "Mono- and Diglycerides",
-    "category": "Emulsifiers",
-    "description": "Food emulsifiers used to support aeration, texture and emulsion stability.",
-    "slug": "mono-and-diglycerides"
-  },
-  {
-    "name": "DATEM",
-    "category": "Emulsifiers",
-    "description": "Dough-strengthening emulsifier used in bakery formulations where permitted.",
-    "slug": "datem"
-  },
-  {
-    "name": "Vitamin C (Ascorbic Acid)",
-    "category": "Vitamins & Minerals",
-    "description": "Vitamin ingredient supplied in suitable grades for food, nutrition and other approved applications.",
-    "slug": "vitamin-c-ascorbic-acid"
-  },
-  {
-    "name": "Vitamin A Palmitate",
-    "category": "Vitamins & Minerals",
-    "description": "Vitamin A source available in suitable powder or oil forms for fortification and premix use.",
-    "slug": "vitamin-a-palmitate"
-  },
-  {
-    "name": "Vitamin D3",
-    "category": "Vitamins & Minerals",
-    "description": "Vitamin D3 ingredient for fortification and nutrition formulations in appropriate grades.",
-    "slug": "vitamin-d3"
-  },
-  {
-    "name": "Vitamin E",
-    "category": "Vitamins & Minerals",
-    "description": "Vitamin E ingredient supplied in suitable forms for nutrition and fortification applications.",
-    "slug": "vitamin-e"
-  },
-  {
-    "name": "Zinc Sulphate",
-    "category": "Vitamins & Minerals",
-    "description": "Zinc mineral source for suitable fortification and industrial applications by grade.",
-    "slug": "zinc-sulphate"
-  },
-  {
-    "name": "Ferrous Sulphate",
-    "category": "Vitamins & Minerals",
-    "description": "Iron mineral source for suitable food, feed and industrial formulations by grade.",
-    "slug": "ferrous-sulphate"
-  },
-  {
-    "name": "Custom Vitamin & Mineral Premix",
-    "category": "Premixes & Nutraceutical Ingredients",
-    "description": "Customer-specific vitamin and mineral premix sourcing and development coordination based on formulation brief.",
-    "slug": "custom-vitamin-and-mineral-premix"
-  },
-  {
-    "name": "Coenzyme Q10",
-    "category": "Premixes & Nutraceutical Ingredients",
-    "description": "Nutraceutical ingredient for suitable supplement and functional nutrition formulations.",
-    "slug": "coenzyme-q10"
-  },
-  {
-    "name": "Collagen Peptides",
-    "category": "Premixes & Nutraceutical Ingredients",
-    "description": "Hydrolysed collagen ingredient for protein and beauty-from-within product concepts.",
-    "slug": "collagen-peptides"
-  },
-  {
-    "name": "Amino Acids",
-    "category": "Premixes & Nutraceutical Ingredients",
-    "description": "Amino acid ingredients sourced to defined specification and intended application.",
-    "slug": "amino-acids"
-  },
-  {
-    "name": "Botanical Extracts",
-    "category": "Premixes & Nutraceutical Ingredients",
-    "description": "Plant-derived extracts sourced against botanical identity, active marker and quality requirements.",
-    "slug": "botanical-extracts"
-  },
-  {
-    "name": "Food Enzymes",
-    "category": "Enzymes & Processing Aids",
-    "description": "Enzyme preparations sourced for specific food processing functions and process conditions.",
-    "slug": "food-enzymes"
-  },
-  {
-    "name": "Bread Improvers",
-    "category": "Bakery & Food Processing",
-    "description": "Bakery improver systems sourced or developed to meet dough handling and finished-product requirements.",
-    "slug": "bread-improvers"
-  },
-  {
-    "name": "Cake Gel & Cake Improvers",
-    "category": "Bakery & Food Processing",
-    "description": "Ingredients and systems used to support cake batter aeration, volume and texture.",
-    "slug": "cake-gel-and-cake-improvers"
-  },
-  {
-    "name": "Bakery Shortening",
-    "category": "Oils, Fats & Bakery",
-    "description": "Specialty fat ingredient sourced for defined bakery performance and application needs.",
-    "slug": "bakery-shortening"
-  },
-  {
-    "name": "Vegetable Oils & Fats",
-    "category": "Oils, Fats & Bakery",
-    "description": "Edible oils and fat systems sourced to customer specifications and application requirements.",
-    "slug": "vegetable-oils-and-fats"
-  },
-  {
-    "name": "Glucose Syrup",
-    "category": "Sweeteners & Carbohydrates",
-    "description": "Starch-derived syrup used for sweetness, solids and texture control.",
-    "slug": "glucose-syrup"
-  },
-  {
-    "name": "Sodium Hydroxide (Caustic Soda)",
-    "category": "Industrial Chemicals",
-    "description": "Alkali supplied against defined concentration, grade, packaging and safety requirements.",
-    "slug": "sodium-hydroxide-caustic-soda"
-  },
-  {
-    "name": "Hydrochloric Acid",
-    "category": "Industrial Chemicals",
-    "description": "Inorganic acid sourced to agreed concentration and industrial specification.",
-    "slug": "hydrochloric-acid"
-  },
-  {
-    "name": "Sulphuric Acid",
-    "category": "Industrial Chemicals",
-    "description": "Industrial acid sourced subject to intended use, concentration, transport and safety requirements.",
-    "slug": "sulphuric-acid"
-  },
-  {
-    "name": "Sodium Hypochlorite",
-    "category": "Water & Wastewater Treatment",
-    "description": "Oxidising and disinfecting chemical supplied in suitable concentration and packaging.",
-    "slug": "sodium-hypochlorite"
-  },
-  {
-    "name": "PAC (Polyaluminium Chloride)",
-    "category": "Water & Wastewater Treatment",
-    "description": "Coagulant used in water and wastewater clarification processes.",
-    "slug": "pac-polyaluminium-chloride"
-  },
-  {
-    "name": "Polyacrylamide (PAM)",
-    "category": "Water & Wastewater Treatment",
-    "description": "Polymer flocculant sourced in appropriate ionic form and molecular-weight range.",
-    "slug": "polyacrylamide-pam"
-  },
-  {
-    "name": "Antiscalants",
-    "category": "Water & Wastewater Treatment",
-    "description": "Treatment chemicals selected to help manage scale formation in membrane and process systems.",
-    "slug": "antiscalants"
-  },
-  {
-    "name": "Biocides for Water Treatment",
-    "category": "Water & Wastewater Treatment",
-    "description": "Water-treatment biocide options sourced according to system compatibility and regulatory requirements.",
-    "slug": "biocides-for-water-treatment"
-  },
-  {
-    "name": "Ion Exchange Resins",
-    "category": "Water & Wastewater Treatment",
-    "description": "Functional polymer resins for water purification and separation applications.",
-    "slug": "ion-exchange-resins"
-  },
-  {
-    "name": "Industrial Degreasers",
-    "category": "Metal Treatment & Surface Finishing",
-    "description": "Cleaning chemistry sourced for removal of oils, greases and process soils from compatible surfaces.",
-    "slug": "industrial-degreasers"
-  },
-  {
-    "name": "Pickling Chemicals",
-    "category": "Metal Treatment & Surface Finishing",
-    "description": "Acid-based or formulated products for controlled removal of scale and oxides from metal surfaces.",
-    "slug": "pickling-chemicals"
-  },
-  {
-    "name": "Phosphating Chemicals",
-    "category": "Metal Treatment & Surface Finishing",
-    "description": "Surface-treatment chemicals for conversion coating and corrosion-protection preparation.",
-    "slug": "phosphating-chemicals"
-  },
-  {
-    "name": "Passivation Chemicals",
-    "category": "Metal Treatment & Surface Finishing",
-    "description": "Surface-treatment products selected for compatible metals and required finish specifications.",
-    "slug": "passivation-chemicals"
+    "name": "Water-Soluble NPK Blend",
+    "slug": "water-soluble-npk-blend",
+    "category": "Agricultural & Fertilizer Inputs",
+    "description": "Water-soluble NPK fertiliser blend for fertigation and foliar nutrition; nutrient ratio and regulatory requirements are defined per application.",
+    "detailPath": "products/water-soluble-npk-blend.html"
   },
   {
     "name": "Aluminium Foundry Fluxes",
@@ -384,872 +52,6 @@
     "slug": "foundry-additives"
   },
   {
-    "name": "Epoxy Resins",
-    "category": "Polymers, Resins & Plastics",
-    "description": "Thermosetting resin systems sourced to application, viscosity and curing requirements.",
-    "slug": "epoxy-resins"
-  },
-  {
-    "name": "Polyurethane Systems",
-    "category": "Polymers, Resins & Plastics",
-    "description": "Polyurethane raw materials and systems sourced for defined processing and performance needs.",
-    "slug": "polyurethane-systems"
-  },
-  {
-    "name": "Plasticisers",
-    "category": "Polymers, Resins & Plastics",
-    "description": "Additives used to modify flexibility and processing behaviour of compatible polymer systems.",
-    "slug": "plasticisers"
-  },
-  {
-    "name": "Polymer Processing Aids",
-    "category": "Polymers, Resins & Plastics",
-    "description": "Additives sourced to support polymer processing, surface quality and production consistency.",
-    "slug": "polymer-processing-aids"
-  },
-  {
-    "name": "PVC Stabilizers",
-    "category": "Polymers, Resins & Plastics",
-    "description": "Heat-stabilising additive systems sourced for PVC formulation and processing requirements.",
-    "slug": "pvc-stabilizers"
-  },
-  {
-    "name": "Titanium Dioxide",
-    "category": "Paints, Coatings & Construction",
-    "description": "White pigment sourced in grades suited to opacity, brightness and processing requirements.",
-    "slug": "titanium-dioxide"
-  },
-  {
-    "name": "Dispersing Agents",
-    "category": "Paints, Coatings & Construction",
-    "description": "Additives selected to support pigment and filler dispersion in compatible formulations.",
-    "slug": "dispersing-agents"
-  },
-  {
-    "name": "Defoamers",
-    "category": "Paints, Coatings & Construction",
-    "description": "Foam-control additives sourced for process compatibility and performance requirements.",
-    "slug": "defoamers"
-  },
-  {
-    "name": "Acrylic Resins",
-    "category": "Paints, Coatings & Construction",
-    "description": "Film-forming resin materials sourced for coating and adhesive formulation needs.",
-    "slug": "acrylic-resins"
-  },
-  {
-    "name": "Concrete Admixtures",
-    "category": "Paints, Coatings & Construction",
-    "description": "Construction chemical ingredients and admixture components sourced to project and performance specifications.",
-    "slug": "concrete-admixtures"
-  },
-  {
-    "name": "Tile Adhesive Additives",
-    "category": "Paints, Coatings & Construction",
-    "description": "Polymer and functional additives for tile adhesive and dry-mix mortar formulations.",
-    "slug": "tile-adhesive-additives"
-  },
-  {
-    "name": "Surfactants",
-    "category": "Home Care & Institutional Cleaning",
-    "description": "Surface-active ingredients sourced by ionic type, active matter and end-use requirements.",
-    "slug": "surfactants"
-  },
-  {
-    "name": "Chelating Agents",
-    "category": "Home Care & Institutional Cleaning",
-    "description": "Complexing agents used to manage metal ions and support formulation performance.",
-    "slug": "chelating-agents"
-  },
-  {
-    "name": "Detergent Builders",
-    "category": "Home Care & Institutional Cleaning",
-    "description": "Builder ingredients sourced for cleaning performance, water hardness management and formulation design.",
-    "slug": "detergent-builders"
-  },
-  {
-    "name": "Fragrance Compounds",
-    "category": "Home Care & Institutional Cleaning",
-    "description": "Fragrance ingredients and compounds sourced for compatible home and institutional care products.",
-    "slug": "fragrance-compounds"
-  },
-  {
-    "name": "Textile Wetting Agents",
-    "category": "Textile & Leather Chemicals",
-    "description": "Auxiliary chemicals sourced to support wetting and process control in textile operations.",
-    "slug": "textile-wetting-agents"
-  },
-  {
-    "name": "Textile Softeners",
-    "category": "Textile & Leather Chemicals",
-    "description": "Finishing agents sourced for hand feel, softness and fabric performance requirements.",
-    "slug": "textile-softeners"
-  },
-  {
-    "name": "Leather Fatliquors",
-    "category": "Textile & Leather Chemicals",
-    "description": "Leather-processing auxiliaries sourced for lubrication and softness requirements.",
-    "slug": "leather-fatliquors"
-  },
-  {
-    "name": "Paper Retention Aids",
-    "category": "Paper, Pulp & Process Chemicals",
-    "description": "Process polymers sourced to support retention and drainage in papermaking.",
-    "slug": "paper-retention-aids"
-  },
-  {
-    "name": "Paper Sizing Agents",
-    "category": "Paper, Pulp & Process Chemicals",
-    "description": "Sizing chemistry sourced for paper water-resistance and surface-performance requirements.",
-    "slug": "paper-sizing-agents"
-  },
-  {
-    "name": "Rubber Accelerators",
-    "category": "Rubber & Elastomer Chemicals",
-    "description": "Vulcanisation accelerators sourced to rubber compound and processing specifications.",
-    "slug": "rubber-accelerators"
-  },
-  {
-    "name": "Rubber Antioxidants",
-    "category": "Rubber & Elastomer Chemicals",
-    "description": "Protective additives sourced to help manage oxidative ageing in rubber compounds.",
-    "slug": "rubber-antioxidants"
-  },
-  {
-    "name": "Lubricant Additives",
-    "category": "Lubricants & Metalworking Fluids",
-    "description": "Performance additive components sourced for lubricant formulation requirements.",
-    "slug": "lubricant-additives"
-  },
-  {
-    "name": "Metalworking Fluids",
-    "category": "Lubricants & Metalworking Fluids",
-    "description": "Metalworking fluid concentrates and components sourced for machining and forming operations.",
-    "slug": "metalworking-fluids"
-  },
-  {
-    "name": "Flotation Reagents",
-    "category": "Mining & Mineral Processing",
-    "description": "Mineral-processing reagents sourced according to ore type and process conditions.",
-    "slug": "flotation-reagents"
-  },
-  {
-    "name": "Filtration Aids",
-    "category": "Mining & Mineral Processing",
-    "description": "Process aids sourced to improve filtration and separation performance.",
-    "slug": "filtration-aids"
-  },
-  {
-    "name": "Sodium Silicate",
-    "category": "Industrial Chemicals",
-    "description": "Inorganic silicate supplied in liquid or solid forms to specification.",
-    "slug": "sodium-silicate"
-  },
-  {
-    "name": "Hydrogen Peroxide",
-    "category": "Industrial Chemicals",
-    "description": "Oxidising chemical sourced to concentration, grade and handling requirements.",
-    "slug": "hydrogen-peroxide"
-  },
-  {
-    "name": "Calcium Carbonate",
-    "category": "Minerals, Fillers & Extenders",
-    "description": "Mineral filler sourced in grades selected for particle size, coating and end-use requirements.",
-    "slug": "calcium-carbonate"
-  },
-  {
-    "name": "Talc Powder",
-    "category": "Minerals, Fillers & Extenders",
-    "description": "Mineral filler sourced to particle size, brightness and application specifications.",
-    "slug": "talc-powder"
-  },
-  {
-    "name": "Bentonite",
-    "category": "Minerals, Fillers & Extenders",
-    "description": "Clay mineral supplied in suitable grades for binding, rheology and absorbency functions.",
-    "slug": "bentonite"
-  },
-  {
-    "name": "Activated Carbon",
-    "category": "Water & Wastewater Treatment",
-    "description": "Adsorbent material sourced in suitable form and specification for purification duties.",
-    "slug": "activated-carbon"
-  },
-  {
-    "name": "Sodium Bicarbonate",
-    "category": "Food Acids, Salts & Preservatives",
-    "description": "Alkaline salt supplied in appropriate grades for food and industrial use.",
-    "slug": "sodium-bicarbonate"
-  },
-  {
-    "name": "Calcium Chloride",
-    "category": "Industrial Chemicals",
-    "description": "Inorganic salt supplied in flakes, pellets or solution as specified.",
-    "slug": "calcium-chloride"
-  },
-  {
-    "name": "Magnesium Sulphate",
-    "category": "Vitamins & Minerals",
-    "description": "Magnesium salt sourced to specification for agricultural, feed, food or industrial use.",
-    "slug": "magnesium-sulphate"
-  },
-  {
-    "name": "Glycerine",
-    "category": "Personal Care & Cosmetic Ingredients",
-    "description": "Humectant and solvent ingredient supplied in suitable grades and specifications.",
-    "slug": "glycerine"
-  },
-  {
-    "name": "Propylene Glycol",
-    "category": "Personal Care & Cosmetic Ingredients",
-    "description": "Glycol ingredient sourced in appropriate grades for solvent and humectant functions.",
-    "slug": "propylene-glycol"
-  },
-  {
-    "name": "Carbomer",
-    "category": "Personal Care & Cosmetic Ingredients",
-    "description": "Acrylic polymer thickener sourced for viscosity and gel formation in compatible formulations.",
-    "slug": "carbomer"
-  },
-  {
-    "name": "HPMC",
-    "category": "Construction & Industrial Additives",
-    "description": "Cellulose ether sourced for water retention, thickening and workability control.",
-    "slug": "hpmc"
-  },
-  {
-    "name": "Redispersible Polymer Powder (RDP)",
-    "category": "Construction & Industrial Additives",
-    "description": "Polymer powder additive used to improve adhesion and flexibility in dry-mix formulations.",
-    "slug": "redispersible-polymer-powder-rdp"
-  },
-  {
-    "name": "Drilling Fluid Chemicals",
-    "category": "Oilfield & Drilling Chemicals",
-    "description": "Drilling-fluid additives sourced to well conditions, fluid system and technical specifications.",
-    "slug": "drilling-fluid-chemicals"
-  },
-  {
-    "name": "Oilfield Polymers",
-    "category": "Oilfield & Drilling Chemicals",
-    "description": "Polymeric additives sourced for viscosity, filtration and fluid-loss control requirements.",
-    "slug": "oilfield-polymers"
-  },
-  {
-    "name": "Industrial Solvents",
-    "category": "Industrial Chemicals",
-    "description": "Solvents sourced to purity, flash point, packaging and intended process requirements.",
-    "slug": "industrial-solvents"
-  },
-  {
-    "name": "Adhesive Resins & Tackifiers",
-    "category": "Adhesives & Sealants",
-    "description": "Resin and tackifier options sourced for bonding, tack and compatibility requirements.",
-    "slug": "adhesive-resins-and-tackifiers"
-  },
-  {
-    "name": "Silicone Emulsions",
-    "category": "Polymers, Resins & Plastics",
-    "description": "Silicone-based emulsion products sourced for surface, release and conditioning functions.",
-    "slug": "silicone-emulsions"
-  },
-  {
-    "name": "Natural Colours",
-    "category": "Colours, Flavours & Extracts",
-    "description": "Natural colour ingredients sourced according to shade, application, stability and regulatory needs.",
-    "slug": "natural-colours"
-  },
-  {
-    "name": "Food Flavours",
-    "category": "Colours, Flavours & Extracts",
-    "description": "Flavour systems sourced or developed against product profile, application and regulatory brief.",
-    "slug": "food-flavours"
-  },
-  {
-    "name": "Spice Extracts & Oleoresins",
-    "category": "Colours, Flavours & Extracts",
-    "description": "Concentrated spice extracts sourced for defined flavour, colour and active specifications.",
-    "slug": "spice-extracts-and-oleoresins"
-  },
-  {
-    "name": "Custom Food Stabilizer Systems",
-    "category": "Customized Solutions",
-    "description": "Functional hydrocolloid and stabiliser systems for food manufacturers seeking control over texture, viscosity, hydration, gel structure and processing performance.",
-    "slug": "custom-food-stabilizer-systems"
-  },
-  {
-    "name": "Custom Industrial Chemical Blends",
-    "category": "Customized Solutions",
-    "description": "Sourcing and development coordination for customer-specific industrial blends, subject to technical and regulatory feasibility.",
-    "slug": "custom-industrial-chemical-blends"
-  },
-  {
-    "name": "Contract Manufacturing & Private Label Sourcing",
-    "category": "Customized Solutions",
-    "description": "Supplier identification and coordination for suitable third-party manufacturing and private-label projects.",
-    "slug": "contract-manufacturing-and-private-label-sourcing"
-  },
-  {
-    "name": "Anhydrous Milk Fat (AMF)",
-    "slug": "anhydrous-milk-fat-amf",
-    "category": "Proteins & Dairy Ingredients",
-    "description": "Concentrated milk fat ingredient for dairy, confectionery and bakery formulations; final grade and fat profile are confirmed per requirement.",
-    "detailPath": "products/anhydrous-milk-fat-amf.html"
-  },
-  {
-    "name": "Buttermilk Powder",
-    "slug": "buttermilk-powder",
-    "category": "Proteins & Dairy Ingredients",
-    "description": "Dried buttermilk ingredient used to contribute dairy solids, flavour and functionality in bakery and food formulations.",
-    "detailPath": "products/buttermilk-powder.html"
-  },
-  {
-    "name": "Whey Permeate Powder",
-    "slug": "whey-permeate-powder",
-    "category": "Proteins & Dairy Ingredients",
-    "description": "Whey-derived permeate powder supplied for food, beverage and feed applications subject to grade and specification.",
-    "detailPath": "products/whey-permeate-powder.html"
-  },
-  {
-    "name": "Milk Permeate Powder",
-    "slug": "milk-permeate-powder",
-    "category": "Proteins & Dairy Ingredients",
-    "description": "Milk-derived permeate powder for dairy, bakery and food applications requiring milk solids and lactose.",
-    "detailPath": "products/milk-permeate-powder.html"
-  },
-  {
-    "name": "Casein",
-    "slug": "casein",
-    "category": "Proteins & Dairy Ingredients",
-    "description": "Milk protein ingredient supplied in suitable acid or rennet casein grades for food and industrial formulation enquiries.",
-    "detailPath": "products/casein.html"
-  },
-  {
-    "name": "Rennet Enzyme",
-    "slug": "rennet-enzyme",
-    "category": "Enzymes & Processing Aids",
-    "description": "Milk-coagulating enzyme preparation for cheese manufacture; activity, source and application suitability are confirmed per brief.",
-    "detailPath": "products/rennet-enzyme.html"
-  },
-  {
-    "name": "Cheese Starter Cultures",
-    "slug": "cheese-starter-cultures",
-    "category": "Enzymes & Processing Aids",
-    "description": "Selected dairy starter cultures for acidification and flavour development in cheese-making applications.",
-    "detailPath": "products/cheese-starter-cultures.html"
-  },
-  {
-    "name": "Vital Wheat Gluten",
-    "slug": "vital-wheat-gluten",
-    "category": "Bakery & Food Processing",
-    "description": "Wheat-derived protein ingredient used to improve dough strength, elasticity and structure in bakery formulations.",
-    "detailPath": "products/vital-wheat-gluten.html"
-  },
-  {
-    "name": "Instant Dry Yeast",
-    "slug": "instant-dry-yeast",
-    "category": "Bakery & Food Processing",
-    "description": "Dried yeast preparation for bakery fermentation; strain, activity and pack specification are confirmed per requirement.",
-    "detailPath": "products/instant-dry-yeast.html"
-  },
-  {
-    "name": "Cocoa Powder",
-    "slug": "cocoa-powder",
-    "category": "Bakery & Food Processing",
-    "description": "Cocoa ingredient for bakery, confectionery, beverage and food formulations with alkalisation and fat specifications confirmed per enquiry.",
-    "detailPath": "products/cocoa-powder.html"
-  },
-  {
-    "name": "Potato Starch",
-    "slug": "potato-starch",
-    "category": "Starches & Fibres",
-    "description": "Potato-derived starch for thickening, binding and texture control in food and industrial applications.",
-    "detailPath": "products/potato-starch.html"
-  },
-  {
-    "name": "Pea Starch",
-    "slug": "pea-starch",
-    "category": "Starches & Fibres",
-    "description": "Pulse-derived starch ingredient for texture, viscosity and formulation requirements in food applications.",
-    "detailPath": "products/pea-starch.html"
-  },
-  {
-    "name": "Rice Protein Concentrate",
-    "slug": "rice-protein-concentrate",
-    "category": "Plant Proteins",
-    "description": "Rice-derived protein ingredient for plant-based and protein-fortification formulations; protein content and solubility are confirmed by grade.",
-    "detailPath": "products/rice-protein-concentrate.html"
-  },
-  {
-    "name": "Calcium Propionate",
-    "slug": "calcium-propionate",
-    "category": "Food Acids, Salts & Preservatives",
-    "description": "Preservative ingredient used in permitted bakery and food applications subject to applicable regulations and formulation limits.",
-    "detailPath": "products/calcium-propionate.html"
-  },
-  {
-    "name": "Sodium Citrate",
-    "slug": "sodium-citrate",
-    "category": "Food Acids, Salts & Preservatives",
-    "description": "Citrate salt used as an acidity regulator, buffering agent and sequestrant in suitable food formulations.",
-    "detailPath": "products/sodium-citrate.html"
-  },
-  {
-    "name": "Glucono Delta Lactone (GDL)",
-    "slug": "glucono-delta-lactone-gdl",
-    "category": "Food Acids, Salts & Preservatives",
-    "description": "Slow-release acidulant for controlled pH reduction and texture development in suitable food systems.",
-    "detailPath": "products/glucono-delta-lactone-gdl.html"
-  },
-  {
-    "name": "Ascorbyl Palmitate",
-    "slug": "ascorbyl-palmitate",
-    "category": "Food Acids, Salts & Preservatives",
-    "description": "Oil-dispersible antioxidant ingredient for suitable food and fat-based formulations.",
-    "detailPath": "products/ascorbyl-palmitate.html"
-  },
-  {
-    "name": "Inulin",
-    "slug": "inulin",
-    "category": "Premixes & Nutraceutical Ingredients",
-    "description": "Soluble prebiotic dietary fibre used for fibre enrichment, bulking and texture modification in food and nutrition products.",
-    "detailPath": "products/inulin.html"
-  },
-  {
-    "name": "Fructooligosaccharides (FOS)",
-    "slug": "fructooligosaccharides-fos",
-    "category": "Premixes & Nutraceutical Ingredients",
-    "description": "Prebiotic carbohydrate ingredient for selected nutrition, dairy and functional food formulations.",
-    "detailPath": "products/fructooligosaccharides-fos.html"
-  },
-  {
-    "name": "Probiotic Premix",
-    "slug": "probiotic-premix",
-    "category": "Premixes & Nutraceutical Ingredients",
-    "description": "Blend of selected probiotic cultures for nutrition and functional food formulations; strains, counts and stability specifications are defined per brief.",
-    "detailPath": "products/probiotic-premix.html"
-  },
-  {
-    "name": "Electrolyte Premix",
-    "slug": "electrolyte-premix",
-    "category": "Premixes & Nutraceutical Ingredients",
-    "description": "Customised blend of selected electrolyte salts for beverage, nutrition and hydration formulations.",
-    "detailPath": "products/electrolyte-premix.html"
-  },
-  {
-    "name": "Taurine",
-    "slug": "taurine",
-    "category": "Premixes & Nutraceutical Ingredients",
-    "description": "Amino sulfonic acid ingredient for selected nutrition, beverage and supplement formulations, subject to intended-use compliance.",
-    "detailPath": "products/taurine.html"
-  },
-  {
-    "name": "L-Carnitine",
-    "slug": "l-carnitine",
-    "category": "Premixes & Nutraceutical Ingredients",
-    "description": "Nutritional ingredient supplied to a defined assay and form for suitable supplement and nutrition applications.",
-    "detailPath": "products/l-carnitine.html"
-  },
-  {
-    "name": "BCAA Blend",
-    "slug": "bcaa-blend",
-    "category": "Premixes & Nutraceutical Ingredients",
-    "description": "Blend of branched-chain amino acids for sports nutrition and protein formulation enquiries.",
-    "detailPath": "products/bcaa-blend.html"
-  },
-  {
-    "name": "Pharmaceutical Grade Lactose",
-    "slug": "pharmaceutical-grade-lactose",
-    "category": "Pharmaceutical Excipients",
-    "description": "Lactose excipient for pharmaceutical applications; compendial grade, particle size and documentation are confirmed per specification.",
-    "detailPath": "products/pharmaceutical-grade-lactose.html"
-  },
-  {
-    "name": "Microcrystalline Cellulose (MCC)",
-    "slug": "microcrystalline-cellulose-mcc",
-    "category": "Pharmaceutical Excipients",
-    "description": "Cellulose-based pharmaceutical excipient used as a binder, diluent and stabilising aid in suitable dosage forms.",
-    "detailPath": "products/microcrystalline-cellulose-mcc.html"
-  },
-  {
-    "name": "Povidone K30",
-    "slug": "povidone-k30",
-    "category": "Pharmaceutical Excipients",
-    "description": "Polyvinylpyrrolidone excipient for selected pharmaceutical formulation functions; grade and compendial documents are confirmed per enquiry.",
-    "detailPath": "products/povidone-k30.html"
-  },
-  {
-    "name": "Magnesium Stearate (Pharma Grade)",
-    "slug": "magnesium-stearate-pharma-grade",
-    "category": "Pharmaceutical Excipients",
-    "description": "Lubricant excipient for pharmaceutical formulations; particle characteristics and applicable compendial requirements are confirmed per grade.",
-    "detailPath": "products/magnesium-stearate-pharma-grade.html"
-  },
-  {
-    "name": "Croscarmellose Sodium",
-    "slug": "croscarmellose-sodium",
-    "category": "Pharmaceutical Excipients",
-    "description": "Cross-linked cellulose disintegrant excipient for suitable solid dosage formulations.",
-    "detailPath": "products/croscarmellose-sodium.html"
-  },
-  {
-    "name": "Sodium Starch Glycolate",
-    "slug": "sodium-starch-glycolate",
-    "category": "Pharmaceutical Excipients",
-    "description": "Modified starch disintegrant excipient for pharmaceutical formulations requiring rapid tablet breakup.",
-    "detailPath": "products/sodium-starch-glycolate.html"
-  },
-  {
-    "name": "Crospovidone",
-    "slug": "crospovidone",
-    "category": "Pharmaceutical Excipients",
-    "description": "Cross-linked povidone disintegrant excipient for suitable pharmaceutical solid dosage formulations.",
-    "detailPath": "products/crospovidone.html"
-  },
-  {
-    "name": "Colloidal Silicon Dioxide",
-    "slug": "colloidal-silicon-dioxide",
-    "category": "Pharmaceutical Excipients",
-    "description": "Fine silica excipient used as a glidant and flow aid in suitable pharmaceutical and nutrition formulations.",
-    "detailPath": "products/colloidal-silicon-dioxide.html"
-  },
-  {
-    "name": "Sodium Lauryl Ether Sulphate (SLES 70%)",
-    "slug": "sodium-lauryl-ether-sulphate-sles-70",
-    "category": "Home Care & Institutional Cleaning",
-    "description": "Anionic surfactant concentrate used in suitable liquid cleaning and personal-care formulations; active matter and salt profile are specified by grade.",
-    "detailPath": "products/sodium-lauryl-ether-sulphate-sles-70.html"
-  },
-  {
-    "name": "Linear Alkylbenzene Sulphonic Acid (LABSA)",
-    "slug": "linear-alkylbenzene-sulphonic-acid-labsa",
-    "category": "Home Care & Institutional Cleaning",
-    "description": "Anionic surfactant acid for detergent and cleaning formulations; active matter and neutralisation requirements are confirmed per specification.",
-    "detailPath": "products/linear-alkylbenzene-sulphonic-acid-labsa.html"
-  },
-  {
-    "name": "Cocamidopropyl Betaine (CAPB)",
-    "slug": "cocamidopropyl-betaine-capb",
-    "category": "Home Care & Institutional Cleaning",
-    "description": "Amphoteric surfactant used in selected household, institutional and personal-care cleansing formulations.",
-    "detailPath": "products/cocamidopropyl-betaine-capb.html"
-  },
-  {
-    "name": "Alpha Olefin Sulphonate (AOS)",
-    "slug": "alpha-olefin-sulphonate-aos",
-    "category": "Home Care & Institutional Cleaning",
-    "description": "Anionic surfactant supplied for suitable detergent and cleaning formulations.",
-    "detailPath": "products/alpha-olefin-sulphonate-aos.html"
-  },
-  {
-    "name": "Alcohol Ethoxylates",
-    "slug": "alcohol-ethoxylates",
-    "category": "Home Care & Institutional Cleaning",
-    "description": "Nonionic surfactant family for cleaning, wetting and emulsification applications; chain length and ethoxylation level are defined per brief.",
-    "detailPath": "products/alcohol-ethoxylates.html"
-  },
-  {
-    "name": "Sodium Metasilicate",
-    "slug": "sodium-metasilicate",
-    "category": "Home Care & Institutional Cleaning",
-    "description": "Alkaline builder and cleaning ingredient for suitable industrial and institutional cleaning formulations.",
-    "detailPath": "products/sodium-metasilicate.html"
-  },
-  {
-    "name": "Sodium Tripolyphosphate (STPP)",
-    "slug": "sodium-tripolyphosphate-stpp",
-    "category": "Home Care & Institutional Cleaning",
-    "description": "Builder and sequestrant ingredient used in suitable detergent and industrial formulations where permitted.",
-    "detailPath": "products/sodium-tripolyphosphate-stpp.html"
-  },
-  {
-    "name": "Soda Ash Light",
-    "slug": "soda-ash-light",
-    "category": "Home Care & Institutional Cleaning",
-    "description": "Light sodium carbonate grade for alkalinity adjustment and detergent-builder applications.",
-    "detailPath": "products/soda-ash-light.html"
-  },
-  {
-    "name": "Ferric Chloride",
-    "slug": "ferric-chloride",
-    "category": "Water & Wastewater Treatment",
-    "description": "Inorganic coagulant for industrial and municipal water or wastewater treatment; concentration and application suitability are confirmed per brief.",
-    "detailPath": "products/ferric-chloride.html"
-  },
-  {
-    "name": "Aluminium Sulphate (Alum)",
-    "slug": "aluminium-sulphate-alum",
-    "category": "Water & Wastewater Treatment",
-    "description": "Inorganic coagulant used in water clarification and wastewater treatment applications.",
-    "detailPath": "products/aluminium-sulphate-alum.html"
-  },
-  {
-    "name": "Polyamine Coagulant",
-    "slug": "polyamine-coagulant",
-    "category": "Water & Wastewater Treatment",
-    "description": "Organic coagulant for suspended-solids removal and clarification in suitable water and effluent systems.",
-    "detailPath": "products/polyamine-coagulant.html"
-  },
-  {
-    "name": "PolyDADMAC",
-    "slug": "polydadmac",
-    "category": "Water & Wastewater Treatment",
-    "description": "Cationic polymer coagulant for clarification, solids separation and selected process-water applications.",
-    "detailPath": "products/polydadmac.html"
-  },
-  {
-    "name": "Sodium Aluminate",
-    "slug": "sodium-aluminate",
-    "category": "Water & Wastewater Treatment",
-    "description": "Alkaline aluminium salt used in selected water treatment and industrial process applications.",
-    "detailPath": "products/sodium-aluminate.html"
-  },
-  {
-    "name": "Wastewater Defoamer",
-    "slug": "wastewater-defoamer",
-    "category": "Water & Wastewater Treatment",
-    "description": "Foam-control formulation for selected effluent and wastewater operations; compatibility and dosage are confirmed by application.",
-    "detailPath": "products/wastewater-defoamer.html"
-  },
-  {
-    "name": "Bacterial Nutrient Blend for Effluent",
-    "slug": "bacterial-nutrient-blend-effluent",
-    "category": "Water & Wastewater Treatment",
-    "description": "Nutrient blend for supporting biological wastewater treatment processes, selected according to influent and process conditions.",
-    "detailPath": "products/bacterial-nutrient-blend-effluent.html"
-  },
-  {
-    "name": "Polyethylene Wax",
-    "slug": "polyethylene-wax",
-    "category": "Polymers, Resins & Plastics",
-    "description": "Polyethylene wax additive for selected plastics, masterbatch, coating and processing applications.",
-    "detailPath": "products/polyethylene-wax.html"
-  },
-  {
-    "name": "Silicone Oil",
-    "slug": "silicone-oil",
-    "category": "Polymers, Resins & Plastics",
-    "description": "Silicone fluid supplied in defined viscosity grades for industrial, polymer, release and formulation applications.",
-    "detailPath": "products/silicone-oil.html"
-  },
-  {
-    "name": "PVC Processing Aid",
-    "slug": "pvc-processing-aid",
-    "category": "Polymers, Resins & Plastics",
-    "description": "Processing additive for PVC compounding and extrusion applications; compatibility and performance requirements are confirmed per formulation.",
-    "detailPath": "products/pvc-processing-aid.html"
-  },
-  {
-    "name": "Organic Peroxides",
-    "slug": "organic-peroxides",
-    "category": "Polymers, Resins & Plastics",
-    "description": "Initiator and crosslinking chemical family for selected polymerisation and polymer-processing applications; handling and transport controls apply.",
-    "detailPath": "products/organic-peroxides.html"
-  },
-  {
-    "name": "Polycarboxylate Ether (PCE) Superplasticizer",
-    "slug": "polycarboxylate-ether-pce-superplasticizer",
-    "category": "Construction & Industrial Additives",
-    "description": "High-range water-reducing admixture chemistry for suitable concrete formulations; solids content and performance are specified by grade.",
-    "detailPath": "products/polycarboxylate-ether-pce-superplasticizer.html"
-  },
-  {
-    "name": "Calcium Formate",
-    "slug": "calcium-formate",
-    "category": "Construction & Industrial Additives",
-    "description": "Calcium salt used in selected construction, dry-mix and process applications.",
-    "detailPath": "products/calcium-formate.html"
-  },
-  {
-    "name": "Palm Olein",
-    "slug": "palm-olein",
-    "category": "Oils, Fats & Bakery",
-    "description": "Refined palm oil fraction for food manufacturing and frying applications; quality parameters and packaging are confirmed per requirement.",
-    "detailPath": "products/palm-olein.html"
-  },
-  {
-    "name": "Palm Stearin",
-    "slug": "palm-stearin",
-    "category": "Oils, Fats & Bakery",
-    "description": "Higher-melting palm fraction for selected bakery, confectionery and fat-blend applications.",
-    "detailPath": "products/palm-stearin.html"
-  },
-  {
-    "name": "Bakery Margarine",
-    "slug": "bakery-margarine",
-    "category": "Oils, Fats & Bakery",
-    "description": "Specialty bakery fat system for lamination, pastry and dough applications; plasticity and performance requirements are confirmed per brief.",
-    "detailPath": "products/bakery-margarine.html"
-  },
-  {
-    "name": "Cocoa Butter Equivalent (CBE)",
-    "slug": "cocoa-butter-equivalent-cbe",
-    "category": "Oils, Fats & Bakery",
-    "description": "Specialty confectionery fat for selected chocolate and compound-coating applications; compatibility and regulatory requirements are confirmed per formulation.",
-    "detailPath": "products/cocoa-butter-equivalent-cbe.html"
-  },
-  {
-    "name": "MBTS Rubber Accelerator",
-    "slug": "mbts-rubber-accelerator",
-    "category": "Rubber & Elastomer Chemicals",
-    "description": "Thiazole-based rubber accelerator for suitable vulcanisation systems; grade and cure profile are confirmed per formulation.",
-    "detailPath": "products/mbts-rubber-accelerator.html"
-  },
-  {
-    "name": "CBS Rubber Accelerator",
-    "slug": "cbs-rubber-accelerator",
-    "category": "Rubber & Elastomer Chemicals",
-    "description": "Delayed-action sulfenamide accelerator for rubber compounding applications.",
-    "detailPath": "products/cbs-rubber-accelerator.html"
-  },
-  {
-    "name": "TMTD Rubber Accelerator",
-    "slug": "tmtd-rubber-accelerator",
-    "category": "Rubber & Elastomer Chemicals",
-    "description": "Thiuram accelerator for selected rubber vulcanisation systems; usage is determined by compound design and applicable safety requirements.",
-    "detailPath": "products/tmtd-rubber-accelerator.html"
-  },
-  {
-    "name": "6PPD Rubber Antioxidant",
-    "slug": "6ppd-rubber-antioxidant",
-    "category": "Rubber & Elastomer Chemicals",
-    "description": "Rubber antioxidant and antiozonant for selected elastomer formulations; regulatory and environmental suitability should be assessed.",
-    "detailPath": "products/6ppd-rubber-antioxidant.html"
-  },
-  {
-    "name": "TMQ Rubber Antioxidant",
-    "slug": "tmq-rubber-antioxidant",
-    "category": "Rubber & Elastomer Chemicals",
-    "description": "Polymerised quinoline antioxidant for selected rubber and elastomer compounds.",
-    "detailPath": "products/tmq-rubber-antioxidant.html"
-  },
-  {
-    "name": "Zinc Oxide (Rubber Grade)",
-    "slug": "zinc-oxide-rubber-grade",
-    "category": "Rubber & Elastomer Chemicals",
-    "description": "Zinc oxide grade used as an activator in suitable rubber compounding and vulcanisation formulations.",
-    "detailPath": "products/zinc-oxide-rubber-grade.html"
-  },
-  {
-    "name": "Potassium Amyl Xanthate (PAX)",
-    "slug": "potassium-amyl-xanthate-pax",
-    "category": "Mining & Mineral Processing",
-    "description": "Collector reagent for selected sulphide mineral flotation systems; dosage and suitability depend on ore and process conditions.",
-    "detailPath": "products/potassium-amyl-xanthate-pax.html"
-  },
-  {
-    "name": "Sodium Isopropyl Xanthate (SIPX)",
-    "slug": "sodium-isopropyl-xanthate-sipx",
-    "category": "Mining & Mineral Processing",
-    "description": "Xanthate collector for selected mineral flotation applications; product handling and process controls are required.",
-    "detailPath": "products/sodium-isopropyl-xanthate-sipx.html"
-  },
-  {
-    "name": "MIBC Frother",
-    "slug": "mibc-frother",
-    "category": "Mining & Mineral Processing",
-    "description": "Frother used in selected mineral flotation circuits; performance depends on ore characteristics and operating conditions.",
-    "detailPath": "products/mibc-frother.html"
-  },
-  {
-    "name": "Drilling Grade Barite",
-    "slug": "drilling-grade-barite",
-    "category": "Oilfield & Drilling Chemicals",
-    "description": "Weighting mineral for drilling fluid formulations; specific gravity, particle size and impurity limits are confirmed per requirement.",
-    "detailPath": "products/drilling-grade-barite.html"
-  },
-  {
-    "name": "PAC-LV",
-    "slug": "pac-lv",
-    "category": "Oilfield & Drilling Chemicals",
-    "description": "Low-viscosity polyanionic cellulose for selected water-based drilling fluid applications.",
-    "detailPath": "products/pac-lv.html"
-  },
-  {
-    "name": "Oilfield Corrosion Inhibitor",
-    "slug": "oilfield-corrosion-inhibitor",
-    "category": "Oilfield & Drilling Chemicals",
-    "description": "Corrosion inhibitor chemistry for selected oilfield production and process systems; compatibility and field conditions determine product selection.",
-    "detailPath": "products/oilfield-corrosion-inhibitor.html"
-  },
-  {
-    "name": "Oilfield Demulsifier",
-    "slug": "oilfield-demulsifier",
-    "category": "Oilfield & Drilling Chemicals",
-    "description": "Demulsifier formulation for separation of water-in-oil or oil-in-water emulsions in selected oilfield operations.",
-    "detailPath": "products/oilfield-demulsifier.html"
-  },
-  {
-    "name": "Textile Levelling Agent",
-    "slug": "textile-levelling-agent",
-    "category": "Textile & Leather Chemicals",
-    "description": "Dye-bath additive used to support even dye distribution in selected textile processing applications.",
-    "detailPath": "products/textile-levelling-agent.html"
-  },
-  {
-    "name": "Dye Fixing Agent",
-    "slug": "dye-fixing-agent",
-    "category": "Textile & Leather Chemicals",
-    "description": "Fixing agent for improving wet fastness in suitable textile dyeing processes.",
-    "detailPath": "products/dye-fixing-agent.html"
-  },
-  {
-    "name": "Paper Defoamer",
-    "slug": "paper-defoamer",
-    "category": "Paper, Pulp & Process Chemicals",
-    "description": "Foam-control additive for selected pulp, paper and paperboard process stages.",
-    "detailPath": "products/paper-defoamer.html"
-  },
-  {
-    "name": "Paper Biocide",
-    "slug": "paper-biocide",
-    "category": "Paper, Pulp & Process Chemicals",
-    "description": "Microbiological control chemistry for selected paper mill process-water and stock systems, subject to applicable regulations.",
-    "detailPath": "products/paper-biocide.html"
-  },
-  {
-    "name": "Chelated Zinc EDTA",
-    "slug": "chelated-zinc-edta",
-    "category": "Agricultural & Fertilizer Inputs",
-    "description": "Chelated zinc micronutrient source for suitable crop nutrition and fertiliser formulations; assay and solubility are confirmed by grade.",
-    "detailPath": "products/chelated-zinc-edta.html"
-  },
-  {
-    "name": "Chelated Iron EDTA",
-    "slug": "chelated-iron-edta",
-    "category": "Agricultural & Fertilizer Inputs",
-    "description": "Chelated iron micronutrient source for suitable crop nutrition and fertiliser formulations.",
-    "detailPath": "products/chelated-iron-edta.html"
-  },
-  {
-    "name": "Micronutrient Premix",
-    "slug": "agricultural-micronutrient-premix",
-    "category": "Agricultural & Fertilizer Inputs",
-    "description": "Customised blend of selected trace elements for crop nutrition programmes, subject to crop, application and local registration requirements.",
-    "detailPath": "products/agricultural-micronutrient-premix.html"
-  },
-  {
-    "name": "Water-Soluble NPK Blend",
-    "slug": "water-soluble-npk-blend",
-    "category": "Agricultural & Fertilizer Inputs",
-    "description": "Water-soluble NPK fertiliser blend for fertigation and foliar nutrition; nutrient ratio and regulatory requirements are defined per application.",
-    "detailPath": "products/water-soluble-npk-blend.html"
-  },
-  {
-    "name": "Acid Pickling Inhibitor",
-    "slug": "acid-pickling-inhibitor",
-    "category": "Metal Treatment & Surface Finishing",
-    "description": "Inhibitor additive for selected metal pickling baths to manage base-metal attack and process performance.",
-    "detailPath": "products/acid-pickling-inhibitor.html"
-  },
-  {
-    "name": "Rust Preventive Chemicals",
-    "slug": "rust-preventive-chemicals",
-    "category": "Metal Treatment & Surface Finishing",
-    "description": "Temporary corrosion-protection formulations for metal parts during storage, handling and transit; film type and removal method are specified per application.",
-    "detailPath": "products/rust-preventive-chemicals.html"
-  },
-  {
     "name": "Choline Chloride",
     "slug": "choline-chloride",
     "category": "Animal Nutrition",
@@ -1257,11 +59,25 @@
     "detailPath": "products/choline-chloride.html"
   },
   {
+    "name": "Dicalcium Phosphate (DCP)",
+    "slug": "dicalcium-phosphate-dcp",
+    "category": "Animal Nutrition",
+    "description": "Phosphate and calcium source for animal feed formulations; phosphorus, calcium and fluorine specifications are confirmed by grade.",
+    "detailPath": "products/dicalcium-phosphate-dcp.html"
+  },
+  {
     "name": "DL-Methionine",
     "slug": "dl-methionine",
     "category": "Animal Nutrition",
     "description": "Essential amino acid ingredient for feed formulation; assay, physical form and intended species/application are confirmed per enquiry.",
     "detailPath": "products/dl-methionine.html"
+  },
+  {
+    "name": "Feed Vitamin & Mineral Premix",
+    "slug": "feed-vitamin-mineral-premix",
+    "category": "Animal Nutrition",
+    "description": "Customised vitamin and trace-mineral blend for livestock, poultry or aquaculture feed, based on species, life stage and formulation brief.",
+    "detailPath": "products/feed-vitamin-mineral-premix.html"
   },
   {
     "name": "L-Lysine HCl",
@@ -1278,193 +94,459 @@
     "detailPath": "products/l-threonine.html"
   },
   {
-    "name": "Feed Vitamin & Mineral Premix",
-    "slug": "feed-vitamin-mineral-premix",
-    "category": "Animal Nutrition",
-    "description": "Customised vitamin and trace-mineral blend for livestock, poultry or aquaculture feed, based on species, life stage and formulation brief.",
-    "detailPath": "products/feed-vitamin-mineral-premix.html"
+    "name": "Bread Improvers",
+    "category": "Bakery & Food Processing",
+    "description": "Bakery improver systems sourced or developed to meet dough handling and finished-product requirements.",
+    "slug": "bread-improvers"
   },
   {
-    "name": "Dicalcium Phosphate (DCP)",
-    "slug": "dicalcium-phosphate-dcp",
-    "category": "Animal Nutrition",
-    "description": "Phosphate and calcium source for animal feed formulations; phosphorus, calcium and fluorine specifications are confirmed by grade.",
-    "detailPath": "products/dicalcium-phosphate-dcp.html"
+    "name": "Cake Gel & Cake Improvers",
+    "category": "Bakery & Food Processing",
+    "description": "Ingredients and systems used to support cake batter aeration, volume and texture.",
+    "slug": "cake-gel-and-cake-improvers"
   },
   {
-    "name": "Sodium Sulphate Anhydrous",
-    "slug": "sodium-sulphate-anhydrous",
-    "category": "Glass & Ceramics",
-    "description": "Industrial inorganic salt used in selected glass, detergent and chemical process applications.",
-    "detailPath": "products/sodium-sulphate-anhydrous.html"
+    "name": "Cocoa Powder",
+    "slug": "cocoa-powder",
+    "category": "Bakery & Food Processing",
+    "description": "Cocoa ingredient for bakery, confectionery, beverage and food formulations with alkalisation and fat specifications confirmed per enquiry.",
+    "detailPath": "products/cocoa-powder.html"
   },
   {
-    "name": "Borax Pentahydrate",
-    "slug": "borax-pentahydrate",
-    "category": "Glass & Ceramics",
-    "description": "Boron compound used as a flux and functional raw material in selected glass, ceramic and industrial formulations.",
-    "detailPath": "products/borax-pentahydrate.html"
+    "name": "Instant Dry Yeast",
+    "slug": "instant-dry-yeast",
+    "category": "Bakery & Food Processing",
+    "description": "Dried yeast preparation for bakery fermentation; strain, activity and pack specification are confirmed per requirement.",
+    "detailPath": "products/instant-dry-yeast.html"
   },
   {
-    "name": "Feldspar Powder",
-    "slug": "feldspar-powder",
-    "category": "Glass & Ceramics",
-    "description": "Aluminosilicate mineral used as a fluxing raw material in glass, ceramic and tile manufacturing.",
-    "detailPath": "products/feldspar-powder.html"
+    "name": "Vital Wheat Gluten",
+    "slug": "vital-wheat-gluten",
+    "category": "Bakery & Food Processing",
+    "description": "Wheat-derived protein ingredient used to improve dough strength, elasticity and structure in bakery formulations.",
+    "detailPath": "products/vital-wheat-gluten.html"
   },
   {
-    "name": "Kaolin (China Clay)",
-    "slug": "kaolin-china-clay",
-    "category": "Glass & Ceramics",
-    "description": "Refined clay mineral for ceramic, paper, paint, rubber and filler applications; brightness, particle size and purity are specified by grade.",
-    "detailPath": "products/kaolin-china-clay.html"
+    "name": "Bubble Tea & Milk Tea Premixes",
+    "slug": "bubble-tea-and-milk-tea-premixes",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Flavoured premixes for bubble tea, milk tea, fruit tea and specialty cafe drinks.",
+    "detailPath": "cafe-foodservice.html#bubble-tea-and-milk-tea-premixes"
   },
   {
-    "name": "Zirconium Silicate",
-    "slug": "zirconium-silicate",
-    "category": "Glass & Ceramics",
-    "description": "Mineral opacifier and functional raw material for selected ceramic glaze and surface-finish applications.",
-    "detailPath": "products/zirconium-silicate.html"
+    "name": "Cafe Fruit Purees",
+    "slug": "cafe-fruit-purees",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Ready-to-use fruit puree formats for cafe smoothies, frappes, lemonades, mocktails, milkshakes and dessert drinks.",
+    "detailPath": "cafe-foodservice.html#cafe-fruit-purees"
   },
   {
-    "name": "Soda Ash Dense",
-    "slug": "soda-ash-dense",
-    "category": "Glass & Ceramics",
-    "description": "Dense sodium carbonate grade used in glass manufacturing and selected industrial processes.",
-    "detailPath": "products/soda-ash-dense.html"
+    "name": "Caramel & Chocolate Toppings",
+    "slug": "caramel-and-chocolate-toppings",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Caramel, chocolate and butterscotch toppings for beverages, desserts, ice cream and bakery.",
+    "detailPath": "cafe-foodservice.html#caramel-and-chocolate-toppings"
   },
   {
-    "name": "Stearic Acid",
-    "slug": "stearic-acid",
-    "category": "Soap & Oleochemicals",
-    "description": "Fatty acid raw material for soaps, rubber, candles, plastics and other oleochemical formulations; grade and origin are confirmed per enquiry.",
-    "detailPath": "products/stearic-acid.html"
+    "name": "Coffee & Cafe Sauces",
+    "slug": "coffee-and-cafe-sauces",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Chocolate, caramel, butterscotch and other dessert sauces for coffee, frappe, milkshake and topping applications.",
+    "detailPath": "cafe-foodservice.html#coffee-and-cafe-sauces"
   },
   {
-    "name": "Coconut Fatty Acid",
-    "slug": "coconut-fatty-acid",
-    "category": "Soap & Oleochemicals",
-    "description": "Coconut-derived fatty acid blend for soap, surfactant and oleochemical manufacturing applications.",
-    "detailPath": "products/coconut-fatty-acid.html"
+    "name": "Dessert Toppings & Fruit Fillings",
+    "slug": "dessert-toppings-and-fruit-fillings",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Fruit toppings, dessert fillings and variegates for waffles, pancakes, bakery, ice cream and plated desserts.",
+    "detailPath": "cafe-foodservice.html#dessert-toppings-and-fruit-fillings"
   },
   {
-    "name": "Palm Fatty Acid Distillate (PFAD)",
-    "slug": "palm-fatty-acid-distillate-pfad",
-    "category": "Soap & Oleochemicals",
-    "description": "Palm-oil refining by-product used as a feedstock in selected oleochemical, soap and industrial applications.",
-    "detailPath": "products/palm-fatty-acid-distillate-pfad.html"
+    "name": "Flavoured Beverage Syrups",
+    "slug": "flavoured-beverage-syrups",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Liquid flavour syrups for coffee, tea, frappes, milkshakes, sodas, mocktails and dessert beverages.",
+    "detailPath": "cafe-foodservice.html#flavoured-beverage-syrups"
   },
   {
-    "name": "Soap Noodles",
-    "slug": "soap-noodles",
-    "category": "Soap & Oleochemicals",
-    "description": "Saponified fatty-acid base material for toilet and laundry soap manufacturing; total fatty matter and formulation characteristics are confirmed per grade.",
-    "detailPath": "products/soap-noodles.html"
+    "name": "Flavoured Squashes & Cordials",
+    "slug": "flavoured-squashes-and-cordials",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Concentrated fruit squashes and cordials for dilution into beverages, mocktails and foodservice drinks.",
+    "detailPath": "cafe-foodservice.html#flavoured-squashes-and-cordials"
   },
   {
-    "name": "Fatty Alcohols",
-    "slug": "fatty-alcohols",
-    "category": "Soap & Oleochemicals",
-    "description": "Fatty alcohol raw materials for surfactants, emulsifiers, personal-care and industrial formulation applications.",
-    "detailPath": "products/fatty-alcohols.html"
+    "name": "Frappe & Beverage Base Powders",
+    "slug": "frappe-and-beverage-base-powders",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Base powders for frappes, blended iced drinks, smoothies and cafe beverage consistency.",
+    "detailPath": "cafe-foodservice.html#frappe-and-beverage-base-powders"
   },
   {
-    "name": "Methyl Ester Sulphonate (MES)",
-    "slug": "methyl-ester-sulphonate-mes",
-    "category": "Soap & Oleochemicals",
-    "description": "Anionic surfactant derived from fatty acid methyl esters for suitable detergent and cleaning formulations.",
-    "detailPath": "products/methyl-ester-sulphonate-mes.html"
+    "name": "Fruit Crushes & Cocktail Mixers",
+    "slug": "fruit-crushes-and-cocktail-mixers",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Fruit crushes and cocktail-style mixers for mocktails, lemonades, sodas, iced teas and cafe beverage menus.",
+    "detailPath": "cafe-foodservice.html#fruit-crushes-and-cocktail-mixers"
   },
   {
-    "name": "Alphonso Mango Pulp",
-    "slug": "alphonso-mango-pulp",
-    "category": "Fruit Pulp & Purees",
-    "description": "Smooth mango pulp made from Alphonso mangoes for beverages, dairy products, desserts, ice cream and fruit preparations.",
-    "detailPath": "fruit-pulp-purees.html#alphonso-mango-pulp"
+    "name": "Fruit Jellies & Beverage Inclusions",
+    "slug": "fruit-jellies-and-beverage-inclusions",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Fruit jellies and inclusions for bubble tea, smoothies, desserts, ice cream and specialty drinks.",
+    "detailPath": "cafe-foodservice.html#fruit-jellies-and-beverage-inclusions"
   },
   {
-    "name": "Totapuri Mango Pulp",
-    "slug": "totapuri-mango-pulp",
-    "category": "Fruit Pulp & Purees",
-    "description": "Mango pulp made from Totapuri mangoes for beverages, nectars, dairy products, sauces and fruit preparations.",
-    "detailPath": "fruit-pulp-purees.html#totapuri-mango-pulp"
+    "name": "Hot Chocolate & Mocha Premixes",
+    "slug": "hot-chocolate-and-mocha-premixes",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Powdered bases for hot chocolate, mocha, chocolate beverages and cafe menus.",
+    "detailPath": "cafe-foodservice.html#hot-chocolate-and-mocha-premixes"
   },
   {
-    "name": "Kesar Mango Pulp",
-    "slug": "kesar-mango-pulp",
-    "category": "Fruit Pulp & Purees",
-    "description": "Mango pulp for beverage, dairy, dessert and confectionery applications; variety and process format are confirmed per enquiry.",
-    "detailPath": "fruit-pulp-purees.html#kesar-mango-pulp"
+    "name": "Iced Tea & Lemonade Premixes",
+    "slug": "iced-tea-and-lemonade-premixes",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Instant premixes and concentrates for iced tea, lemonades, refreshers and foodservice beverages.",
+    "detailPath": "cafe-foodservice.html#iced-tea-and-lemonade-premixes"
   },
   {
-    "name": "Pink Guava Pulp",
-    "slug": "pink-guava-pulp",
-    "category": "Fruit Pulp & Purees",
-    "description": "Pink guava pulp for juices, nectars, dairy products, desserts and fruit-based preparations.",
-    "detailPath": "fruit-pulp-purees.html#pink-guava-pulp"
+    "name": "Konjac Jelly Pearls",
+    "slug": "konjac-jelly-pearls",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Konjac-based jelly pearls for bubble tea, fruit tea, desserts and beverage toppings.",
+    "detailPath": "cafe-foodservice.html#konjac-jelly-pearls"
   },
   {
-    "name": "White Guava Pulp",
-    "slug": "white-guava-pulp",
-    "category": "Fruit Pulp & Purees",
-    "description": "White guava pulp for beverages, nectars, dairy products and food manufacturing applications.",
-    "detailPath": "fruit-pulp-purees.html#white-guava-pulp"
+    "name": "Matcha & Flavoured Latte Premixes",
+    "slug": "matcha-and-flavoured-latte-premixes",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Matcha, chai and flavoured latte premixes for hot and iced cafe beverages.",
+    "detailPath": "cafe-foodservice.html#matcha-and-flavoured-latte-premixes"
   },
   {
-    "name": "Papaya Pulp",
-    "slug": "papaya-pulp",
-    "category": "Fruit Pulp & Purees",
-    "description": "Papaya pulp for beverage, bakery, dairy, confectionery and fruit preparation applications.",
-    "detailPath": "fruit-pulp-purees.html#papaya-pulp"
+    "name": "Milkshake Premixes",
+    "slug": "milkshake-premixes",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Flavoured milkshake premixes for cafe, QSR, foodservice and beverage applications.",
+    "detailPath": "cafe-foodservice.html#milkshake-premixes"
   },
   {
-    "name": "Pineapple Pulp",
-    "slug": "pineapple-pulp",
-    "category": "Fruit Pulp & Purees",
-    "description": "Pineapple pulp for juices, beverages, dairy products, desserts and foodservice preparations.",
-    "detailPath": "fruit-pulp-purees.html#pineapple-pulp"
+    "name": "Nata de Coco",
+    "slug": "nata-de-coco",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Coconut gel cubes for fruit drinks, bubble tea, desserts and beverage inclusions.",
+    "detailPath": "cafe-foodservice.html#nata-de-coco"
   },
   {
-    "name": "Banana Puree",
-    "slug": "banana-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Banana puree for smoothies, beverages, bakery, dairy, baby-food and dessert formulations.",
-    "detailPath": "fruit-pulp-purees.html#banana-puree"
+    "name": "Popping Boba",
+    "slug": "popping-boba",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Fruit-flavoured popping boba toppings for bubble tea, fruit tea, frozen desserts and beverage applications.",
+    "detailPath": "cafe-foodservice.html#popping-boba"
   },
   {
-    "name": "Mango Powder",
-    "slug": "mango-powder",
-    "category": "Fruit Powders",
-    "description": "Dried mango powder for beverage mixes, bakery, confectionery, seasonings and instant food formulations.",
-    "detailPath": "fruit-powders.html#mango-powder"
+    "name": "Smoothie & Slush Bases",
+    "slug": "smoothie-and-slush-bases",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Fruit and flavour bases for smoothies, slush beverages, frozen drinks and cafe menus.",
+    "detailPath": "cafe-foodservice.html#smoothie-and-slush-bases"
   },
   {
-    "name": "Banana Powder",
-    "slug": "banana-powder",
-    "category": "Fruit Powders",
-    "description": "Banana powder for bakery, beverage mixes, nutrition blends, desserts and dry food formulations.",
-    "detailPath": "fruit-powders.html#banana-powder"
+    "name": "Tapioca Pearls",
+    "slug": "tapioca-pearls",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Tapioca pearls for bubble tea, milk tea and specialty beverage menus.",
+    "detailPath": "cafe-foodservice.html#tapioca-pearls"
   },
   {
-    "name": "Guava Powder",
-    "slug": "guava-powder",
-    "category": "Fruit Powders",
-    "description": "Guava powder for beverage mixes, confectionery, bakery and fruit-flavoured dry formulations.",
-    "detailPath": "fruit-powders.html#guava-powder"
+    "name": "Tea & Coffee Concentrates",
+    "slug": "tea-and-coffee-concentrates",
+    "category": "Cafe & Beverage Ingredients",
+    "description": "Liquid tea and coffee concentrates for iced beverages, cafe service and foodservice applications.",
+    "detailPath": "cafe-foodservice.html#tea-and-coffee-concentrates"
   },
   {
-    "name": "Papaya Powder",
-    "slug": "papaya-powder",
-    "category": "Fruit Powders",
-    "description": "Papaya powder for beverage blends, bakery, nutrition mixes and food processing applications.",
-    "detailPath": "fruit-powders.html#papaya-powder"
+    "name": "Food Flavours",
+    "category": "Colours, Flavours & Extracts",
+    "description": "Flavour systems sourced or developed against product profile, application and regulatory brief.",
+    "slug": "food-flavours"
   },
   {
-    "name": "Pineapple Powder",
-    "slug": "pineapple-powder",
-    "category": "Fruit Powders",
-    "description": "Pineapple powder for instant beverages, confectionery, bakery, dessert mixes and dry food formulations.",
-    "detailPath": "fruit-powders.html#pineapple-powder"
+    "name": "Natural Colours",
+    "category": "Colours, Flavours & Extracts",
+    "description": "Natural colour ingredients sourced according to shade, application, stability and regulatory needs.",
+    "slug": "natural-colours"
+  },
+  {
+    "name": "Spice Extracts & Oleoresins",
+    "category": "Colours, Flavours & Extracts",
+    "description": "Concentrated spice extracts sourced for defined flavour, colour and active specifications.",
+    "slug": "spice-extracts-and-oleoresins"
+  },
+  {
+    "name": "Calcium Formate",
+    "slug": "calcium-formate",
+    "category": "Construction & Industrial Additives",
+    "description": "Calcium salt used in selected construction, dry-mix and process applications.",
+    "detailPath": "products/calcium-formate.html"
+  },
+  {
+    "name": "HPMC",
+    "category": "Construction & Industrial Additives",
+    "description": "Cellulose ether sourced for water retention, thickening and workability control.",
+    "slug": "hpmc"
+  },
+  {
+    "name": "Polycarboxylate Ether (PCE) Superplasticizer",
+    "slug": "polycarboxylate-ether-pce-superplasticizer",
+    "category": "Construction & Industrial Additives",
+    "description": "High-range water-reducing admixture chemistry for suitable concrete formulations; solids content and performance are specified by grade.",
+    "detailPath": "products/polycarboxylate-ether-pce-superplasticizer.html"
+  },
+  {
+    "name": "Redispersible Polymer Powder (RDP)",
+    "category": "Construction & Industrial Additives",
+    "description": "Polymer powder additive used to improve adhesion and flexibility in dry-mix formulations.",
+    "slug": "redispersible-polymer-powder-rdp"
+  },
+  {
+    "name": "Contract Manufacturing & Private Label Sourcing",
+    "category": "Customized Solutions",
+    "description": "Supplier identification and coordination for suitable third-party manufacturing and private-label projects.",
+    "slug": "contract-manufacturing-and-private-label-sourcing"
+  },
+  {
+    "name": "Custom Food Stabilizer Systems",
+    "category": "Customized Solutions",
+    "description": "Functional hydrocolloid and stabiliser systems for food manufacturers seeking control over texture, viscosity, hydration, gel structure and processing performance.",
+    "slug": "custom-food-stabilizer-systems"
+  },
+  {
+    "name": "Custom Industrial Chemical Blends",
+    "category": "Customized Solutions",
+    "description": "Sourcing and development coordination for customer-specific industrial blends, subject to technical and regulatory feasibility.",
+    "slug": "custom-industrial-chemical-blends"
+  },
+  {
+    "name": "DATEM",
+    "category": "Emulsifiers",
+    "description": "Dough-strengthening emulsifier used in bakery formulations where permitted.",
+    "slug": "datem"
+  },
+  {
+    "name": "Lecithin",
+    "category": "Emulsifiers",
+    "description": "Phospholipid-based emulsifier available from suitable plant sources and grades.",
+    "slug": "lecithin"
+  },
+  {
+    "name": "Mono- and Diglycerides",
+    "category": "Emulsifiers",
+    "description": "Food emulsifiers used to support aeration, texture and emulsion stability.",
+    "slug": "mono-and-diglycerides"
+  },
+  {
+    "name": "Sodium Stearoyl Lactylate (SSL)",
+    "category": "Emulsifiers",
+    "slug": "sodium-stearoyl-lactylate-ssl",
+    "description": "Food emulsifier for selected bakery and dry-mix applications, subject to the permitted food category, use level and formulation requirements.",
+    "applications": [
+      "Bread, buns, rolls and industrial bakery systems",
+      "Bakery premixes and dough-conditioning blends",
+      "Selected emulsified food systems where permitted"
+    ],
+    "specifications": [
+      "Food-grade identity and INS 481(i) declaration",
+      "Acid value, ester value and total lactic acid",
+      "Sodium content, moisture and particle form",
+      "Vegetable-oil source, allergen statement and food-category regulatory review"
+    ],
+    "newAddition": true
+  },
+  {
+    "name": "Cheese Starter Cultures",
+    "slug": "cheese-starter-cultures",
+    "category": "Enzymes & Processing Aids",
+    "description": "Selected dairy starter cultures for acidification and flavour development in cheese-making applications.",
+    "detailPath": "products/cheese-starter-cultures.html"
+  },
+  {
+    "name": "Food Enzymes",
+    "category": "Enzymes & Processing Aids",
+    "description": "Enzyme preparations sourced for specific food processing functions and process conditions.",
+    "slug": "food-enzymes"
+  },
+  {
+    "name": "Rennet Enzyme",
+    "slug": "rennet-enzyme",
+    "category": "Enzymes & Processing Aids",
+    "description": "Milk-coagulating enzyme preparation for cheese manufacture; activity, source and application suitability are confirmed per brief.",
+    "detailPath": "products/rennet-enzyme.html"
+  },
+  {
+    "name": "Ascorbyl Palmitate",
+    "slug": "ascorbyl-palmitate",
+    "category": "Food Acids, Salts & Preservatives",
+    "description": "Oil-dispersible antioxidant ingredient for suitable food and fat-based formulations.",
+    "detailPath": "products/ascorbyl-palmitate.html"
+  },
+  {
+    "name": "Calcium Propionate",
+    "slug": "calcium-propionate",
+    "category": "Food Acids, Salts & Preservatives",
+    "description": "Preservative ingredient used in permitted bakery and food applications subject to applicable regulations and formulation limits.",
+    "detailPath": "products/calcium-propionate.html"
+  },
+  {
+    "name": "Citric Acid",
+    "category": "Food Acids, Salts & Preservatives",
+    "description": "Organic acid used for acidity regulation, flavour balance and processing functions.",
+    "slug": "citric-acid"
+  },
+  {
+    "name": "Glucono Delta Lactone (GDL)",
+    "slug": "glucono-delta-lactone-gdl",
+    "category": "Food Acids, Salts & Preservatives",
+    "description": "Slow-release acidulant for controlled pH reduction and texture development in suitable food systems.",
+    "detailPath": "products/glucono-delta-lactone-gdl.html"
+  },
+  {
+    "name": "Lactic Acid",
+    "category": "Food Acids, Salts & Preservatives",
+    "description": "Organic acid supplied for pH adjustment and functional formulation requirements.",
+    "slug": "lactic-acid"
+  },
+  {
+    "name": "Malic Acid",
+    "category": "Food Acids, Salts & Preservatives",
+    "slug": "malic-acid",
+    "description": "Food acidulant used for tartness and pH adjustment in selected beverages, confectionery, fruit preparations and bakery fillings.",
+    "applications": [
+      "Carbonated and non-carbonated beverages",
+      "Fruit drinks, squashes, confectionery and chewing gum",
+      "Jams, fruit preparations, dessert toppings and bakery fillings"
+    ],
+    "specifications": [
+      "DL-malic acid or L-malic acid form",
+      "Assay, moisture, residue on ignition and insolubles",
+      "Food Chemical Codex or other agreed grade specification",
+      "Food category permissions and use conditions under current FSSAI rules"
+    ],
+    "newAddition": true
+  },
+  {
+    "name": "Potassium Sorbate",
+    "category": "Food Acids, Salts & Preservatives",
+    "description": "Preservative ingredient used to help control yeast and mould in permitted applications.",
+    "slug": "potassium-sorbate"
+  },
+  {
+    "name": "Sodium Benzoate",
+    "category": "Food Acids, Salts & Preservatives",
+    "description": "Preservative ingredient for suitable formulations where permitted by applicable regulations.",
+    "slug": "sodium-benzoate"
+  },
+  {
+    "name": "Sodium Bicarbonate",
+    "category": "Food Acids, Salts & Preservatives",
+    "description": "Alkaline salt supplied in appropriate grades for food and industrial use.",
+    "slug": "sodium-bicarbonate"
+  },
+  {
+    "name": "Sodium Citrate",
+    "slug": "sodium-citrate",
+    "category": "Food Acids, Salts & Preservatives",
+    "description": "Citrate salt used as an acidity regulator, buffering agent and sequestrant in suitable food formulations.",
+    "detailPath": "products/sodium-citrate.html"
+  },
+  {
+    "name": "Tripotassium Citrate",
+    "category": "Food Acids, Salts & Preservatives",
+    "slug": "tripotassium-citrate",
+    "description": "Potassium citrate used as an acidity regulator, buffer and sequestrant in food and beverage applications where permitted.",
+    "applications": [
+      "Beverage and powdered drink systems",
+      "Acidity and buffering control in selected food formulations",
+      "Mineral and electrolyte formulation projects"
+    ],
+    "specifications": [
+      "Anhydrous or hydrated form",
+      "Assay, pH, moisture and water-insoluble matter",
+      "Potassium and citrate content",
+      "Food-category permissions, specifications and use conditions under current FSSAI rules"
+    ],
+    "newAddition": true
+  },
+  {
+    "name": "Apple Juice Concentrate",
+    "slug": "apple-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Apple juice concentrate for beverages, blends, nectars and food manufacturing.",
+    "detailPath": "fruit-concentrates.html#apple-juice-concentrate"
+  },
+  {
+    "name": "Grape Juice Concentrate",
+    "slug": "grape-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Grape juice concentrate for beverages, fruit blends and food manufacturing.",
+    "detailPath": "fruit-concentrates.html#grape-juice-concentrate"
+  },
+  {
+    "name": "Guava Juice Concentrate",
+    "slug": "guava-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Guava juice concentrate for nectars, beverages and fruit-based formulations.",
+    "detailPath": "fruit-concentrates.html#guava-juice-concentrate"
+  },
+  {
+    "name": "Lemon Juice Concentrate",
+    "slug": "lemon-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Lemon juice concentrate for beverages, cordials, culinary products and foodservice.",
+    "detailPath": "fruit-concentrates.html#lemon-juice-concentrate"
+  },
+  {
+    "name": "Lime Juice Concentrate",
+    "slug": "lime-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Lime juice concentrate for lemonades, mocktails, cordials and beverage manufacturing.",
+    "detailPath": "fruit-concentrates.html#lime-juice-concentrate"
+  },
+  {
+    "name": "Mango Juice Concentrate",
+    "slug": "mango-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Mango juice concentrate for beverages, nectars, dairy drinks and industrial beverage formulations.",
+    "detailPath": "fruit-concentrates.html#mango-juice-concentrate"
+  },
+  {
+    "name": "Orange Juice Concentrate",
+    "slug": "orange-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Orange juice concentrate for juice drinks, beverage blends and food processing.",
+    "detailPath": "fruit-concentrates.html#orange-juice-concentrate"
+  },
+  {
+    "name": "Passion Fruit Juice Concentrate",
+    "slug": "passion-fruit-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Passion fruit concentrate for tropical beverages, nectars, mocktails and fruit blends.",
+    "detailPath": "fruit-concentrates.html#passion-fruit-juice-concentrate"
+  },
+  {
+    "name": "Pineapple Juice Concentrate",
+    "slug": "pineapple-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Pineapple juice concentrate for beverages, dairy drinks, confectionery and fruit blends.",
+    "detailPath": "fruit-concentrates.html#pineapple-juice-concentrate"
+  },
+  {
+    "name": "Pomegranate Juice Concentrate",
+    "slug": "pomegranate-juice-concentrate",
+    "category": "Fruit Concentrates",
+    "description": "Pomegranate juice concentrate for beverages, blends and fruit-based formulations.",
+    "detailPath": "fruit-concentrates.html#pomegranate-juice-concentrate"
   },
   {
     "name": "Amla Powder",
@@ -1474,81 +556,144 @@
     "detailPath": "fruit-powders.html#amla-powder"
   },
   {
+    "name": "Apple Juice Powder",
+    "slug": "apple-juice-powder",
+    "category": "Fruit Powders",
+    "description": "Apple juice powder for instant beverages, bakery, confectionery and dry food blends.",
+    "detailPath": "fruit-powders.html#apple-juice-powder"
+  },
+  {
+    "name": "Banana Powder",
+    "slug": "banana-powder",
+    "category": "Fruit Powders",
+    "description": "Banana powder for bakery, beverage mixes, nutrition blends, desserts and dry food formulations.",
+    "detailPath": "fruit-powders.html#banana-powder"
+  },
+  {
+    "name": "Blackcurrant Powder",
+    "slug": "blackcurrant-powder",
+    "category": "Fruit Powders",
+    "description": "Blackcurrant powder for beverage blends, confectionery and nutrition applications.",
+    "detailPath": "fruit-powders.html#blackcurrant-powder"
+  },
+  {
+    "name": "Blueberry Powder",
+    "slug": "blueberry-powder",
+    "category": "Fruit Powders",
+    "description": "Blueberry powder for smoothie blends, beverage mixes, bakery and nutrition formulations.",
+    "detailPath": "fruit-powders.html#blueberry-powder"
+  },
+  {
+    "name": "Coconut Water Powder",
+    "slug": "coconut-water-powder",
+    "category": "Fruit Powders",
+    "description": "Coconut water powder for instant hydration drinks, beverage mixes and food formulations.",
+    "detailPath": "fruit-powders.html#coconut-water-powder"
+  },
+  {
+    "name": "Cranberry Powder",
+    "slug": "cranberry-powder",
+    "category": "Fruit Powders",
+    "description": "Cranberry powder for beverage mixes, bakery, nutrition blends and food applications.",
+    "detailPath": "fruit-powders.html#cranberry-powder"
+  },
+  {
+    "name": "Dragon Fruit Powder",
+    "slug": "dragon-fruit-powder",
+    "category": "Fruit Powders",
+    "description": "Dragon fruit powder for smoothie blends, beverage mixes, bakery and dessert applications.",
+    "detailPath": "fruit-powders.html#dragon-fruit-powder"
+  },
+  {
+    "name": "Guava Powder",
+    "slug": "guava-powder",
+    "category": "Fruit Powders",
+    "description": "Guava powder for beverage mixes, confectionery, bakery and fruit-flavoured dry formulations.",
+    "detailPath": "fruit-powders.html#guava-powder"
+  },
+  {
+    "name": "Jackfruit Powder",
+    "slug": "jackfruit-powder",
+    "category": "Fruit Powders",
+    "description": "Jackfruit powder for bakery, snack, beverage and dry food formulations.",
+    "detailPath": "fruit-powders.html#jackfruit-powder"
+  },
+  {
+    "name": "Mango Powder",
+    "slug": "mango-powder",
+    "category": "Fruit Powders",
+    "description": "Dried mango powder for beverage mixes, bakery, confectionery, seasonings and instant food formulations.",
+    "detailPath": "fruit-powders.html#mango-powder"
+  },
+  {
+    "name": "Papaya Powder",
+    "slug": "papaya-powder",
+    "category": "Fruit Powders",
+    "description": "Papaya powder for beverage blends, bakery, nutrition mixes and food processing applications.",
+    "detailPath": "fruit-powders.html#papaya-powder"
+  },
+  {
+    "name": "Passion Fruit Powder",
+    "slug": "passion-fruit-powder",
+    "category": "Fruit Powders",
+    "description": "Passion fruit powder for instant beverages, smoothie blends and confectionery applications.",
+    "detailPath": "fruit-powders.html#passion-fruit-powder"
+  },
+  {
+    "name": "Pineapple Juice Powder",
+    "slug": "pineapple-juice-powder",
+    "category": "Fruit Powders",
+    "description": "Pineapple powder for instant drinks, confectionery, bakery and dessert mixes.",
+    "detailPath": "fruit-powders.html#pineapple-juice-powder"
+  },
+  {
+    "name": "Pineapple Powder",
+    "slug": "pineapple-powder",
+    "category": "Fruit Powders",
+    "description": "Pineapple powder for instant beverages, confectionery, bakery, dessert mixes and dry food formulations.",
+    "detailPath": "fruit-powders.html#pineapple-powder"
+  },
+  {
+    "name": "Pomegranate Powder",
+    "slug": "pomegranate-powder",
+    "category": "Fruit Powders",
+    "description": "Pomegranate powder for beverage mixes, nutrition blends, confectionery and food applications.",
+    "detailPath": "fruit-powders.html#pomegranate-powder"
+  },
+  {
+    "name": "Raspberry Powder",
+    "slug": "raspberry-powder",
+    "category": "Fruit Powders",
+    "description": "Raspberry powder for beverages, bakery, confectionery, dessert and nutrition blends.",
+    "detailPath": "fruit-powders.html#raspberry-powder"
+  },
+  {
+    "name": "Strawberry Powder",
+    "slug": "strawberry-powder",
+    "category": "Fruit Powders",
+    "description": "Strawberry powder for beverage mixes, milkshakes, bakery, confectionery and dessert blends.",
+    "detailPath": "fruit-powders.html#strawberry-powder"
+  },
+  {
+    "name": "Alphonso Mango Pulp",
+    "slug": "alphonso-mango-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Smooth mango pulp made from Alphonso mangoes for beverages, dairy products, desserts, ice cream and fruit preparations.",
+    "detailPath": "fruit-pulp-purees.html#alphonso-mango-pulp"
+  },
+  {
+    "name": "Amla Pulp",
+    "slug": "amla-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Amla pulp for juice, beverage, nutrition and fruit preparation applications.",
+    "detailPath": "fruit-pulp-purees.html#amla-pulp"
+  },
+  {
     "name": "Apple Puree",
     "slug": "apple-puree",
     "category": "Fruit Pulp & Purees",
     "description": "Apple puree for bakery, dairy, desserts, baby-food and fruit preparations.",
     "detailPath": "fruit-pulp-purees.html#apple-puree"
-  },
-  {
-    "name": "Pear Puree",
-    "slug": "pear-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Pear puree for beverages, dairy, desserts and fruit-based food formulations.",
-    "detailPath": "fruit-pulp-purees.html#pear-puree"
-  },
-  {
-    "name": "Lychee Puree",
-    "slug": "lychee-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Lychee puree for beverages, dairy, desserts and tropical fruit preparations.",
-    "detailPath": "fruit-pulp-purees.html#lychee-puree"
-  },
-  {
-    "name": "Passion Fruit Puree",
-    "slug": "passion-fruit-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Passion fruit puree for smoothies, beverages, desserts, dairy and confectionery.",
-    "detailPath": "fruit-pulp-purees.html#passion-fruit-puree"
-  },
-  {
-    "name": "Strawberry Puree",
-    "slug": "strawberry-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Strawberry puree for milkshakes, smoothies, desserts, dairy and beverage applications.",
-    "detailPath": "fruit-pulp-purees.html#strawberry-puree"
-  },
-  {
-    "name": "Raspberry Puree",
-    "slug": "raspberry-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Raspberry puree for beverages, dairy, bakery fillings, desserts and fruit preparations.",
-    "detailPath": "fruit-pulp-purees.html#raspberry-puree"
-  },
-  {
-    "name": "Blueberry Puree",
-    "slug": "blueberry-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Blueberry puree for smoothies, beverages, dairy, desserts and bakery applications.",
-    "detailPath": "fruit-pulp-purees.html#blueberry-puree"
-  },
-  {
-    "name": "Blackberry Puree",
-    "slug": "blackberry-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Blackberry puree for beverages, desserts, dairy and fruit-based formulations.",
-    "detailPath": "fruit-pulp-purees.html#blackberry-puree"
-  },
-  {
-    "name": "Cherry Puree",
-    "slug": "cherry-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Cherry puree for beverages, bakery, dairy, confectionery and dessert applications.",
-    "detailPath": "fruit-pulp-purees.html#cherry-puree"
-  },
-  {
-    "name": "Peach Puree",
-    "slug": "peach-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Peach puree for smoothies, beverages, dairy, desserts and fruit preparations.",
-    "detailPath": "fruit-pulp-purees.html#peach-puree"
-  },
-  {
-    "name": "Plum Puree",
-    "slug": "plum-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Plum puree for beverages, fruit preparations, bakery, sauces and desserts.",
-    "detailPath": "fruit-pulp-purees.html#plum-puree"
   },
   {
     "name": "Apricot Puree",
@@ -1558,27 +703,6 @@
     "detailPath": "fruit-pulp-purees.html#apricot-puree"
   },
   {
-    "name": "Watermelon Puree",
-    "slug": "watermelon-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Watermelon puree for beverages, smoothies, slushes and frozen dessert applications.",
-    "detailPath": "fruit-pulp-purees.html#watermelon-puree"
-  },
-  {
-    "name": "Muskmelon Puree",
-    "slug": "muskmelon-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Muskmelon puree for beverages, smoothies, dairy and dessert formulations.",
-    "detailPath": "fruit-pulp-purees.html#muskmelon-puree"
-  },
-  {
-    "name": "Kiwi Puree",
-    "slug": "kiwi-puree",
-    "category": "Fruit Pulp & Purees",
-    "description": "Kiwi puree for smoothies, beverages, fruit preparations and dessert applications.",
-    "detailPath": "fruit-pulp-purees.html#kiwi-puree"
-  },
-  {
     "name": "Avocado Puree",
     "slug": "avocado-puree",
     "category": "Fruit Pulp & Purees",
@@ -1586,18 +710,32 @@
     "detailPath": "fruit-pulp-purees.html#avocado-puree"
   },
   {
-    "name": "Pomegranate Preparation",
-    "slug": "pomegranate-preparation",
+    "name": "Banana Puree",
+    "slug": "banana-puree",
     "category": "Fruit Pulp & Purees",
-    "description": "Pomegranate aril and juice preparations for beverages, desserts and food manufacturing.",
-    "detailPath": "fruit-pulp-purees.html#pomegranate-preparation"
+    "description": "Banana puree for smoothies, beverages, bakery, dairy, baby-food and dessert formulations.",
+    "detailPath": "fruit-pulp-purees.html#banana-puree"
   },
   {
-    "name": "Jamun Pulp",
-    "slug": "jamun-pulp",
+    "name": "Blackberry Puree",
+    "slug": "blackberry-puree",
     "category": "Fruit Pulp & Purees",
-    "description": "Jamun pulp for regional beverages, sherbets, concentrates and fruit preparations.",
-    "detailPath": "fruit-pulp-purees.html#jamun-pulp"
+    "description": "Blackberry puree for beverages, desserts, dairy and fruit-based formulations.",
+    "detailPath": "fruit-pulp-purees.html#blackberry-puree"
+  },
+  {
+    "name": "Blueberry Puree",
+    "slug": "blueberry-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Blueberry puree for smoothies, beverages, dairy, desserts and bakery applications.",
+    "detailPath": "fruit-pulp-purees.html#blueberry-puree"
+  },
+  {
+    "name": "Cherry Puree",
+    "slug": "cherry-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Cherry puree for beverages, bakery, dairy, confectionery and dessert applications.",
+    "detailPath": "fruit-pulp-purees.html#cherry-puree"
   },
   {
     "name": "Chikoo (Sapota) Pulp",
@@ -1621,18 +759,116 @@
     "detailPath": "fruit-pulp-purees.html#jackfruit-pulp"
   },
   {
+    "name": "Jamun Pulp",
+    "slug": "jamun-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Jamun pulp for regional beverages, sherbets, concentrates and fruit preparations.",
+    "detailPath": "fruit-pulp-purees.html#jamun-pulp"
+  },
+  {
+    "name": "Kesar Mango Pulp",
+    "slug": "kesar-mango-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Mango pulp for beverage, dairy, dessert and confectionery applications; variety and process format are confirmed per enquiry.",
+    "detailPath": "fruit-pulp-purees.html#kesar-mango-pulp"
+  },
+  {
+    "name": "Kiwi Puree",
+    "slug": "kiwi-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Kiwi puree for smoothies, beverages, fruit preparations and dessert applications.",
+    "detailPath": "fruit-pulp-purees.html#kiwi-puree"
+  },
+  {
+    "name": "Lychee Puree",
+    "slug": "lychee-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Lychee puree for beverages, dairy, desserts and tropical fruit preparations.",
+    "detailPath": "fruit-pulp-purees.html#lychee-puree"
+  },
+  {
+    "name": "Muskmelon Puree",
+    "slug": "muskmelon-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Muskmelon puree for beverages, smoothies, dairy and dessert formulations.",
+    "detailPath": "fruit-pulp-purees.html#muskmelon-puree"
+  },
+  {
+    "name": "Papaya Pulp",
+    "slug": "papaya-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Papaya pulp for beverage, bakery, dairy, confectionery and fruit preparation applications.",
+    "detailPath": "fruit-pulp-purees.html#papaya-pulp"
+  },
+  {
+    "name": "Passion Fruit Puree",
+    "slug": "passion-fruit-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Passion fruit puree for smoothies, beverages, desserts, dairy and confectionery.",
+    "detailPath": "fruit-pulp-purees.html#passion-fruit-puree"
+  },
+  {
+    "name": "Peach Puree",
+    "slug": "peach-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Peach puree for smoothies, beverages, dairy, desserts and fruit preparations.",
+    "detailPath": "fruit-pulp-purees.html#peach-puree"
+  },
+  {
+    "name": "Pear Puree",
+    "slug": "pear-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Pear puree for beverages, dairy, desserts and fruit-based food formulations.",
+    "detailPath": "fruit-pulp-purees.html#pear-puree"
+  },
+  {
+    "name": "Pineapple Pulp",
+    "slug": "pineapple-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Pineapple pulp for juices, beverages, dairy products, desserts and foodservice preparations.",
+    "detailPath": "fruit-pulp-purees.html#pineapple-pulp"
+  },
+  {
+    "name": "Pink Guava Pulp",
+    "slug": "pink-guava-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Pink guava pulp for juices, nectars, dairy products, desserts and fruit-based preparations.",
+    "detailPath": "fruit-pulp-purees.html#pink-guava-pulp"
+  },
+  {
+    "name": "Plum Puree",
+    "slug": "plum-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Plum puree for beverages, fruit preparations, bakery, sauces and desserts.",
+    "detailPath": "fruit-pulp-purees.html#plum-puree"
+  },
+  {
+    "name": "Pomegranate Preparation",
+    "slug": "pomegranate-preparation",
+    "category": "Fruit Pulp & Purees",
+    "description": "Pomegranate aril and juice preparations for beverages, desserts and food manufacturing.",
+    "detailPath": "fruit-pulp-purees.html#pomegranate-preparation"
+  },
+  {
+    "name": "Raspberry Puree",
+    "slug": "raspberry-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Raspberry puree for beverages, dairy, bakery fillings, desserts and fruit preparations.",
+    "detailPath": "fruit-pulp-purees.html#raspberry-puree"
+  },
+  {
+    "name": "Strawberry Puree",
+    "slug": "strawberry-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Strawberry puree for milkshakes, smoothies, desserts, dairy and beverage applications.",
+    "detailPath": "fruit-pulp-purees.html#strawberry-puree"
+  },
+  {
     "name": "Tamarind Paste",
     "slug": "tamarind-paste",
     "category": "Fruit Pulp & Purees",
     "description": "Tamarind paste for beverages, sauces, chutneys, culinary and foodservice applications.",
     "detailPath": "fruit-pulp-purees.html#tamarind-paste"
-  },
-  {
-    "name": "Amla Pulp",
-    "slug": "amla-pulp",
-    "category": "Fruit Pulp & Purees",
-    "description": "Amla pulp for juice, beverage, nutrition and fruit preparation applications.",
-    "detailPath": "fruit-pulp-purees.html#amla-pulp"
   },
   {
     "name": "Tomato Paste",
@@ -1642,339 +878,154 @@
     "detailPath": "fruit-pulp-purees.html#tomato-paste"
   },
   {
-    "name": "Mango Juice Concentrate",
-    "slug": "mango-juice-concentrate",
-    "category": "Fruit Concentrates",
-    "description": "Mango juice concentrate for beverages, nectars, dairy drinks and industrial beverage formulations.",
-    "detailPath": "fruit-concentrates.html#mango-juice-concentrate"
+    "name": "Totapuri Mango Pulp",
+    "slug": "totapuri-mango-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "Mango pulp made from Totapuri mangoes for beverages, nectars, dairy products, sauces and fruit preparations.",
+    "detailPath": "fruit-pulp-purees.html#totapuri-mango-pulp"
   },
   {
-    "name": "Apple Juice Concentrate",
-    "slug": "apple-juice-concentrate",
-    "category": "Fruit Concentrates",
-    "description": "Apple juice concentrate for beverages, blends, nectars and food manufacturing.",
-    "detailPath": "fruit-concentrates.html#apple-juice-concentrate"
+    "name": "Watermelon Puree",
+    "slug": "watermelon-puree",
+    "category": "Fruit Pulp & Purees",
+    "description": "Watermelon puree for beverages, smoothies, slushes and frozen dessert applications.",
+    "detailPath": "fruit-pulp-purees.html#watermelon-puree"
   },
   {
-    "name": "Pineapple Juice Concentrate",
-    "slug": "pineapple-juice-concentrate",
-    "category": "Fruit Concentrates",
-    "description": "Pineapple juice concentrate for beverages, dairy drinks, confectionery and fruit blends.",
-    "detailPath": "fruit-concentrates.html#pineapple-juice-concentrate"
+    "name": "White Guava Pulp",
+    "slug": "white-guava-pulp",
+    "category": "Fruit Pulp & Purees",
+    "description": "White guava pulp for beverages, nectars, dairy products and food manufacturing applications.",
+    "detailPath": "fruit-pulp-purees.html#white-guava-pulp"
   },
   {
-    "name": "Guava Juice Concentrate",
-    "slug": "guava-juice-concentrate",
-    "category": "Fruit Concentrates",
-    "description": "Guava juice concentrate for nectars, beverages and fruit-based formulations.",
-    "detailPath": "fruit-concentrates.html#guava-juice-concentrate"
+    "name": "Borax Pentahydrate",
+    "slug": "borax-pentahydrate",
+    "category": "Glass & Ceramics",
+    "description": "Boron compound used as a flux and functional raw material in selected glass, ceramic and industrial formulations.",
+    "detailPath": "products/borax-pentahydrate.html"
   },
   {
-    "name": "Orange Juice Concentrate",
-    "slug": "orange-juice-concentrate",
-    "category": "Fruit Concentrates",
-    "description": "Orange juice concentrate for juice drinks, beverage blends and food processing.",
-    "detailPath": "fruit-concentrates.html#orange-juice-concentrate"
+    "name": "Feldspar Powder",
+    "slug": "feldspar-powder",
+    "category": "Glass & Ceramics",
+    "description": "Aluminosilicate mineral used as a fluxing raw material in glass, ceramic and tile manufacturing.",
+    "detailPath": "products/feldspar-powder.html"
   },
   {
-    "name": "Lemon Juice Concentrate",
-    "slug": "lemon-juice-concentrate",
-    "category": "Fruit Concentrates",
-    "description": "Lemon juice concentrate for beverages, cordials, culinary products and foodservice.",
-    "detailPath": "fruit-concentrates.html#lemon-juice-concentrate"
+    "name": "Kaolin (China Clay)",
+    "slug": "kaolin-china-clay",
+    "category": "Glass & Ceramics",
+    "description": "Refined clay mineral for ceramic, paper, paint, rubber and filler applications; brightness, particle size and purity are specified by grade.",
+    "detailPath": "products/kaolin-china-clay.html"
   },
   {
-    "name": "Pomegranate Juice Concentrate",
-    "slug": "pomegranate-juice-concentrate",
-    "category": "Fruit Concentrates",
-    "description": "Pomegranate juice concentrate for beverages, blends and fruit-based formulations.",
-    "detailPath": "fruit-concentrates.html#pomegranate-juice-concentrate"
+    "name": "Soda Ash Dense",
+    "slug": "soda-ash-dense",
+    "category": "Glass & Ceramics",
+    "description": "Dense sodium carbonate grade used in glass manufacturing and selected industrial processes.",
+    "detailPath": "products/soda-ash-dense.html"
   },
   {
-    "name": "Grape Juice Concentrate",
-    "slug": "grape-juice-concentrate",
-    "category": "Fruit Concentrates",
-    "description": "Grape juice concentrate for beverages, fruit blends and food manufacturing.",
-    "detailPath": "fruit-concentrates.html#grape-juice-concentrate"
+    "name": "Sodium Sulphate Anhydrous",
+    "slug": "sodium-sulphate-anhydrous",
+    "category": "Glass & Ceramics",
+    "description": "Industrial inorganic salt used in selected glass, detergent and chemical process applications.",
+    "detailPath": "products/sodium-sulphate-anhydrous.html"
   },
   {
-    "name": "Passion Fruit Juice Concentrate",
-    "slug": "passion-fruit-juice-concentrate",
-    "category": "Fruit Concentrates",
-    "description": "Passion fruit concentrate for tropical beverages, nectars, mocktails and fruit blends.",
-    "detailPath": "fruit-concentrates.html#passion-fruit-juice-concentrate"
+    "name": "Zirconium Silicate",
+    "slug": "zirconium-silicate",
+    "category": "Glass & Ceramics",
+    "description": "Mineral opacifier and functional raw material for selected ceramic glaze and surface-finish applications.",
+    "detailPath": "products/zirconium-silicate.html"
   },
   {
-    "name": "Lime Juice Concentrate",
-    "slug": "lime-juice-concentrate",
-    "category": "Fruit Concentrates",
-    "description": "Lime juice concentrate for lemonades, mocktails, cordials and beverage manufacturing.",
-    "detailPath": "fruit-concentrates.html#lime-juice-concentrate"
-  },
-  {
-    "name": "Strawberry Powder",
-    "slug": "strawberry-powder",
-    "category": "Fruit Powders",
-    "description": "Strawberry powder for beverage mixes, milkshakes, bakery, confectionery and dessert blends.",
-    "detailPath": "fruit-powders.html#strawberry-powder"
-  },
-  {
-    "name": "Blueberry Powder",
-    "slug": "blueberry-powder",
-    "category": "Fruit Powders",
-    "description": "Blueberry powder for smoothie blends, beverage mixes, bakery and nutrition formulations.",
-    "detailPath": "fruit-powders.html#blueberry-powder"
-  },
-  {
-    "name": "Raspberry Powder",
-    "slug": "raspberry-powder",
-    "category": "Fruit Powders",
-    "description": "Raspberry powder for beverages, bakery, confectionery, dessert and nutrition blends.",
-    "detailPath": "fruit-powders.html#raspberry-powder"
-  },
-  {
-    "name": "Pomegranate Powder",
-    "slug": "pomegranate-powder",
-    "category": "Fruit Powders",
-    "description": "Pomegranate powder for beverage mixes, nutrition blends, confectionery and food applications.",
-    "detailPath": "fruit-powders.html#pomegranate-powder"
-  },
-  {
-    "name": "Apple Juice Powder",
-    "slug": "apple-juice-powder",
-    "category": "Fruit Powders",
-    "description": "Apple juice powder for instant beverages, bakery, confectionery and dry food blends.",
-    "detailPath": "fruit-powders.html#apple-juice-powder"
-  },
-  {
-    "name": "Pineapple Juice Powder",
-    "slug": "pineapple-juice-powder",
-    "category": "Fruit Powders",
-    "description": "Pineapple powder for instant drinks, confectionery, bakery and dessert mixes.",
-    "detailPath": "fruit-powders.html#pineapple-juice-powder"
-  },
-  {
-    "name": "Passion Fruit Powder",
-    "slug": "passion-fruit-powder",
-    "category": "Fruit Powders",
-    "description": "Passion fruit powder for instant beverages, smoothie blends and confectionery applications.",
-    "detailPath": "fruit-powders.html#passion-fruit-powder"
-  },
-  {
-    "name": "Dragon Fruit Powder",
-    "slug": "dragon-fruit-powder",
-    "category": "Fruit Powders",
-    "description": "Dragon fruit powder for smoothie blends, beverage mixes, bakery and dessert applications.",
-    "detailPath": "fruit-powders.html#dragon-fruit-powder"
-  },
-  {
-    "name": "Blackcurrant Powder",
-    "slug": "blackcurrant-powder",
-    "category": "Fruit Powders",
-    "description": "Blackcurrant powder for beverage blends, confectionery and nutrition applications.",
-    "detailPath": "fruit-powders.html#blackcurrant-powder"
-  },
-  {
-    "name": "Cranberry Powder",
-    "slug": "cranberry-powder",
-    "category": "Fruit Powders",
-    "description": "Cranberry powder for beverage mixes, bakery, nutrition blends and food applications.",
-    "detailPath": "fruit-powders.html#cranberry-powder"
-  },
-  {
-    "name": "Jackfruit Powder",
-    "slug": "jackfruit-powder",
-    "category": "Fruit Powders",
-    "description": "Jackfruit powder for bakery, snack, beverage and dry food formulations.",
-    "detailPath": "fruit-powders.html#jackfruit-powder"
-  },
-  {
-    "name": "Coconut Water Powder",
-    "slug": "coconut-water-powder",
-    "category": "Fruit Powders",
-    "description": "Coconut water powder for instant hydration drinks, beverage mixes and food formulations.",
-    "detailPath": "fruit-powders.html#coconut-water-powder"
-  },
-  {
-    "name": "Cafe Fruit Purees",
-    "slug": "cafe-fruit-purees",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Ready-to-use fruit puree formats for cafe smoothies, frappes, lemonades, mocktails, milkshakes and dessert drinks.",
-    "detailPath": "cafe-foodservice.html#cafe-fruit-purees"
-  },
-  {
-    "name": "Fruit Crushes & Cocktail Mixers",
-    "slug": "fruit-crushes-and-cocktail-mixers",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Fruit crushes and cocktail-style mixers for mocktails, lemonades, sodas, iced teas and cafe beverage menus.",
-    "detailPath": "cafe-foodservice.html#fruit-crushes-and-cocktail-mixers"
-  },
-  {
-    "name": "Flavoured Beverage Syrups",
-    "slug": "flavoured-beverage-syrups",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Liquid flavour syrups for coffee, tea, frappes, milkshakes, sodas, mocktails and dessert beverages.",
-    "detailPath": "cafe-foodservice.html#flavoured-beverage-syrups"
-  },
-  {
-    "name": "Coffee & Cafe Sauces",
-    "slug": "coffee-and-cafe-sauces",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Chocolate, caramel, butterscotch and other dessert sauces for coffee, frappe, milkshake and topping applications.",
-    "detailPath": "cafe-foodservice.html#coffee-and-cafe-sauces"
-  },
-  {
-    "name": "Frappe & Beverage Base Powders",
-    "slug": "frappe-and-beverage-base-powders",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Base powders for frappes, blended iced drinks, smoothies and cafe beverage consistency.",
-    "detailPath": "cafe-foodservice.html#frappe-and-beverage-base-powders"
-  },
-  {
-    "name": "Milkshake Premixes",
-    "slug": "milkshake-premixes",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Flavoured milkshake premixes for cafe, QSR, foodservice and beverage applications.",
-    "detailPath": "cafe-foodservice.html#milkshake-premixes"
-  },
-  {
-    "name": "Bubble Tea & Milk Tea Premixes",
-    "slug": "bubble-tea-and-milk-tea-premixes",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Flavoured premixes for bubble tea, milk tea, fruit tea and specialty cafe drinks.",
-    "detailPath": "cafe-foodservice.html#bubble-tea-and-milk-tea-premixes"
-  },
-  {
-    "name": "Popping Boba",
-    "slug": "popping-boba",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Fruit-flavoured popping boba toppings for bubble tea, fruit tea, frozen desserts and beverage applications.",
-    "detailPath": "cafe-foodservice.html#popping-boba"
-  },
-  {
-    "name": "Tapioca Pearls",
-    "slug": "tapioca-pearls",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Tapioca pearls for bubble tea, milk tea and specialty beverage menus.",
-    "detailPath": "cafe-foodservice.html#tapioca-pearls"
-  },
-  {
-    "name": "Nata de Coco",
-    "slug": "nata-de-coco",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Coconut gel cubes for fruit drinks, bubble tea, desserts and beverage inclusions.",
-    "detailPath": "cafe-foodservice.html#nata-de-coco"
-  },
-  {
-    "name": "Konjac Jelly Pearls",
-    "slug": "konjac-jelly-pearls",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Konjac-based jelly pearls for bubble tea, fruit tea, desserts and beverage toppings.",
-    "detailPath": "cafe-foodservice.html#konjac-jelly-pearls"
-  },
-  {
-    "name": "Fruit Jellies & Beverage Inclusions",
-    "slug": "fruit-jellies-and-beverage-inclusions",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Fruit jellies and inclusions for bubble tea, smoothies, desserts, ice cream and specialty drinks.",
-    "detailPath": "cafe-foodservice.html#fruit-jellies-and-beverage-inclusions"
-  },
-  {
-    "name": "Smoothie & Slush Bases",
-    "slug": "smoothie-and-slush-bases",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Fruit and flavour bases for smoothies, slush beverages, frozen drinks and cafe menus.",
-    "detailPath": "cafe-foodservice.html#smoothie-and-slush-bases"
-  },
-  {
-    "name": "Iced Tea & Lemonade Premixes",
-    "slug": "iced-tea-and-lemonade-premixes",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Instant premixes and concentrates for iced tea, lemonades, refreshers and foodservice beverages.",
-    "detailPath": "cafe-foodservice.html#iced-tea-and-lemonade-premixes"
-  },
-  {
-    "name": "Tea & Coffee Concentrates",
-    "slug": "tea-and-coffee-concentrates",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Liquid tea and coffee concentrates for iced beverages, cafe service and foodservice applications.",
-    "detailPath": "cafe-foodservice.html#tea-and-coffee-concentrates"
-  },
-  {
-    "name": "Hot Chocolate & Mocha Premixes",
-    "slug": "hot-chocolate-and-mocha-premixes",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Powdered bases for hot chocolate, mocha, chocolate beverages and cafe menus.",
-    "detailPath": "cafe-foodservice.html#hot-chocolate-and-mocha-premixes"
-  },
-  {
-    "name": "Matcha & Flavoured Latte Premixes",
-    "slug": "matcha-and-flavoured-latte-premixes",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Matcha, chai and flavoured latte premixes for hot and iced cafe beverages.",
-    "detailPath": "cafe-foodservice.html#matcha-and-flavoured-latte-premixes"
-  },
-  {
-    "name": "Dessert Toppings & Fruit Fillings",
-    "slug": "dessert-toppings-and-fruit-fillings",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Fruit toppings, dessert fillings and variegates for waffles, pancakes, bakery, ice cream and plated desserts.",
-    "detailPath": "cafe-foodservice.html#dessert-toppings-and-fruit-fillings"
-  },
-  {
-    "name": "Caramel & Chocolate Toppings",
-    "slug": "caramel-and-chocolate-toppings",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Caramel, chocolate and butterscotch toppings for beverages, desserts, ice cream and bakery.",
-    "detailPath": "cafe-foodservice.html#caramel-and-chocolate-toppings"
-  },
-  {
-    "name": "Flavoured Squashes & Cordials",
-    "slug": "flavoured-squashes-and-cordials",
-    "category": "Cafe & Beverage Ingredients",
-    "description": "Concentrated fruit squashes and cordials for dilution into beverages, mocktails and foodservice drinks.",
-    "detailPath": "cafe-foodservice.html#flavoured-squashes-and-cordials"
-  },
-  {
-    "name": "Sodium Lauryl Sulphate (SLS) Powder",
-    "slug": "sodium-lauryl-sulphate-sls-powder",
-    "description": "Anionic surfactant supplied in powder or needle grades for detergent powders, cleaning bars and selected cleaning formulations; active matter and physical specification are confirmed by grade.",
+    "name": "Acid Thickener",
+    "slug": "acid-thickener",
+    "description": "Acid-compatible rheology additive for thickened toilet-bowl and descaling cleaners; chemistry, viscosity response and compatibility are confirmed for the acid system.",
     "category": "Home Care & Institutional Cleaning"
   },
   {
-    "name": "Sodium Dodecylbenzene Sulphonate (SDBS) Powder",
-    "slug": "sodium-dodecylbenzene-sulphonate-sdbs-powder",
-    "description": "Powdered anionic surfactant used in detergent powders and cleaning products; assay, moisture, solubility and particle profile are confirmed to the buyer's specification.",
+    "name": "Alcohol Ethoxylates",
+    "slug": "alcohol-ethoxylates",
+    "category": "Home Care & Institutional Cleaning",
+    "description": "Nonionic surfactant family for cleaning, wetting and emulsification applications; chain length and ethoxylation level are defined per brief.",
+    "detailPath": "products/alcohol-ethoxylates.html"
+  },
+  {
+    "name": "Alkyl Polyglucoside (APG)",
+    "slug": "alkyl-polyglucoside-apg",
+    "description": "Non-ionic surfactant derived from sugar and fatty-alcohol feedstocks, used for wetting, detergency and grease removal in selected floor and multi-surface cleaners.",
     "category": "Home Care & Institutional Cleaning"
   },
   {
-    "name": "Zeolite 4A",
-    "slug": "zeolite-4a",
-    "description": "Detergent builder used in powder formulations to help manage calcium and magnesium hardness; exchange capacity, particle size and moisture are specified by grade.",
+    "name": "Alpha Olefin Sulphonate (AOS)",
+    "slug": "alpha-olefin-sulphonate-aos",
+    "category": "Home Care & Institutional Cleaning",
+    "description": "Anionic surfactant supplied for suitable detergent and cleaning formulations.",
+    "detailPath": "products/alpha-olefin-sulphonate-aos.html"
+  },
+  {
+    "name": "Benzalkonium Chloride (BKC)",
+    "slug": "benzalkonium-chloride-bkc",
+    "description": "Quaternary ammonium compound supplied in specified concentrations for selected hard-surface cleaner and sanitising formulations; intended use, regulatory requirements and label claims must be assessed separately.",
     "category": "Home Care & Institutional Cleaning"
   },
   {
-    "name": "Sodium Citrate",
-    "slug": "sodium-citrate-cleaning-grade",
-    "description": "Builder and chelating aid for liquid and powder cleaning formulations, selected to support water-hardness management and formulation stability.",
+    "name": "Chelating Agents",
+    "category": "Home Care & Institutional Cleaning",
+    "description": "Complexing agents used to manage metal ions and support formulation performance.",
+    "slug": "chelating-agents"
+  },
+  {
+    "name": "Cocamide DEA (CDEA)",
+    "slug": "cocamide-dea-cdea",
+    "description": "Foam booster and viscosity aid used in selected detergent and cleaning formulations; application-specific regulatory and formulation suitability should be confirmed.",
     "category": "Home Care & Institutional Cleaning"
   },
   {
-    "name": "Sodium Percarbonate (Coated)",
-    "slug": "sodium-percarbonate-coated",
-    "description": "Oxygen-bleach ingredient for laundry powder and stain-removal formulations; coated grades are selected to support storage stability and controlled dissolution.",
-    "category": "Home Care & Institutional Cleaning"
+    "name": "Cocamidopropyl Betaine (CAPB)",
+    "slug": "cocamidopropyl-betaine-capb",
+    "category": "Home Care & Institutional Cleaning",
+    "description": "Amphoteric surfactant used in selected household, institutional and personal-care cleansing formulations.",
+    "detailPath": "products/cocamidopropyl-betaine-capb.html"
   },
   {
-    "name": "Optical Brightener CBS-X",
-    "slug": "optical-brightener-cbs-x",
-    "description": "Fluorescent whitening agent used in suitable laundry detergent formulations to improve the visual whiteness of fabrics; grade and compatibility are confirmed for the application.",
-    "category": "Home Care & Institutional Cleaning"
+    "name": "Detergent Builders",
+    "category": "Home Care & Institutional Cleaning",
+    "description": "Builder ingredients sourced for cleaning performance, water hardness management and formulation design.",
+    "slug": "detergent-builders"
+  },
+  {
+    "name": "Fragrance Compounds",
+    "category": "Home Care & Institutional Cleaning",
+    "description": "Fragrance ingredients and compounds sourced for compatible home and institutional care products.",
+    "slug": "fragrance-compounds"
   },
   {
     "name": "Laundry Enzyme Systems",
     "slug": "laundry-enzyme-systems",
     "description": "Detergent enzyme preparations such as protease, amylase, lipase and cellulase, selected by stain profile, wash conditions, compatibility and required activity.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Lauryl Amine Oxide",
+    "slug": "lauryl-amine-oxide",
+    "description": "Amine-oxide surfactant used as a foam booster and cleaning aid in selected liquid detergent and hard-surface cleaner systems.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Linear Alkylbenzene Sulphonic Acid (LABSA)",
+    "slug": "linear-alkylbenzene-sulphonic-acid-labsa",
+    "category": "Home Care & Institutional Cleaning",
+    "description": "Anionic surfactant acid for detergent and cleaning formulations; active matter and neutralisation requirements are confirmed per specification.",
+    "detailPath": "products/linear-alkylbenzene-sulphonic-acid-labsa.html"
+  },
+  {
+    "name": "Optical Brightener CBS-X",
+    "slug": "optical-brightener-cbs-x",
+    "description": "Fluorescent whitening agent used in suitable laundry detergent formulations to improve the visual whiteness of fabrics; grade and compatibility are confirmed for the application.",
     "category": "Home Care & Institutional Cleaning"
   },
   {
@@ -1990,21 +1041,61 @@
     "category": "Home Care & Institutional Cleaning"
   },
   {
-    "name": "Benzalkonium Chloride (BKC)",
-    "slug": "benzalkonium-chloride-bkc",
-    "description": "Quaternary ammonium compound supplied in specified concentrations for selected hard-surface cleaner and sanitising formulations; intended use, regulatory requirements and label claims must be assessed separately.",
+    "name": "Soda Ash Light",
+    "slug": "soda-ash-light",
+    "category": "Home Care & Institutional Cleaning",
+    "description": "Light sodium carbonate grade for alkalinity adjustment and detergent-builder applications.",
+    "detailPath": "products/soda-ash-light.html"
+  },
+  {
+    "name": "Sodium Citrate",
+    "slug": "sodium-citrate-cleaning-grade",
+    "description": "Builder and chelating aid for liquid and powder cleaning formulations, selected to support water-hardness management and formulation stability.",
     "category": "Home Care & Institutional Cleaning"
   },
   {
-    "name": "Alkyl Polyglucoside (APG)",
-    "slug": "alkyl-polyglucoside-apg",
-    "description": "Non-ionic surfactant derived from sugar and fatty-alcohol feedstocks, used for wetting, detergency and grease removal in selected floor and multi-surface cleaners.",
+    "name": "Sodium Dodecylbenzene Sulphonate (SDBS) Powder",
+    "slug": "sodium-dodecylbenzene-sulphonate-sdbs-powder",
+    "description": "Powdered anionic surfactant used in detergent powders and cleaning products; assay, moisture, solubility and particle profile are confirmed to the buyer's specification.",
     "category": "Home Care & Institutional Cleaning"
   },
   {
-    "name": "Acid Thickener",
-    "slug": "acid-thickener",
-    "description": "Acid-compatible rheology additive for thickened toilet-bowl and descaling cleaners; chemistry, viscosity response and compatibility are confirmed for the acid system.",
+    "name": "Sodium Lauryl Ether Sulphate (SLES 70%)",
+    "slug": "sodium-lauryl-ether-sulphate-sles-70",
+    "category": "Home Care & Institutional Cleaning",
+    "description": "Anionic surfactant concentrate used in suitable liquid cleaning and personal-care formulations; active matter and salt profile are specified by grade.",
+    "detailPath": "products/sodium-lauryl-ether-sulphate-sles-70.html"
+  },
+  {
+    "name": "Sodium Lauryl Sulphate (SLS) Powder",
+    "slug": "sodium-lauryl-sulphate-sls-powder",
+    "description": "Anionic surfactant supplied in powder or needle grades for detergent powders, cleaning bars and selected cleaning formulations; active matter and physical specification are confirmed by grade.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Sodium Metasilicate",
+    "slug": "sodium-metasilicate",
+    "category": "Home Care & Institutional Cleaning",
+    "description": "Alkaline builder and cleaning ingredient for suitable industrial and institutional cleaning formulations.",
+    "detailPath": "products/sodium-metasilicate.html"
+  },
+  {
+    "name": "Sodium Percarbonate (Coated)",
+    "slug": "sodium-percarbonate-coated",
+    "description": "Oxygen-bleach ingredient for laundry powder and stain-removal formulations; coated grades are selected to support storage stability and controlled dissolution.",
+    "category": "Home Care & Institutional Cleaning"
+  },
+  {
+    "name": "Sodium Tripolyphosphate (STPP)",
+    "slug": "sodium-tripolyphosphate-stpp",
+    "category": "Home Care & Institutional Cleaning",
+    "description": "Builder and sequestrant ingredient used in suitable detergent and industrial formulations where permitted.",
+    "detailPath": "products/sodium-tripolyphosphate-stpp.html"
+  },
+  {
+    "name": "Sodium Xylene Sulphonate (SXS)",
+    "slug": "sodium-xylene-sulphonate-sxs",
+    "description": "Hydrotrope used to support clarity, solubility and formulation stability in selected liquid detergent and cleaning concentrates.",
     "category": "Home Care & Institutional Cleaning"
   },
   {
@@ -2014,21 +1105,1164 @@
     "category": "Home Care & Institutional Cleaning"
   },
   {
-    "name": "Lauryl Amine Oxide",
-    "slug": "lauryl-amine-oxide",
-    "description": "Amine-oxide surfactant used as a foam booster and cleaning aid in selected liquid detergent and hard-surface cleaner systems.",
+    "name": "Surfactants",
+    "category": "Home Care & Institutional Cleaning",
+    "description": "Surface-active ingredients sourced by ionic type, active matter and end-use requirements.",
+    "slug": "surfactants"
+  },
+  {
+    "name": "Zeolite 4A",
+    "slug": "zeolite-4a",
+    "description": "Detergent builder used in powder formulations to help manage calcium and magnesium hardness; exchange capacity, particle size and moisture are specified by grade.",
     "category": "Home Care & Institutional Cleaning"
   },
   {
-    "name": "Sodium Xylene Sulphonate (SXS)",
-    "slug": "sodium-xylene-sulphonate-sxs",
-    "description": "Hydrotrope used to support clarity, solubility and formulation stability in selected liquid detergent and cleaning concentrates.",
-    "category": "Home Care & Institutional Cleaning"
+    "name": "Agar Agar",
+    "category": "Hydrocolloids & Stabilizers",
+    "slug": "agar-agar",
+    "description": "Red-seaweed-derived gelling hydrocolloid for confectionery, fruit preparations, dairy desserts and other suitable food applications.",
+    "applications": [
+      "Fruit jellies, gummies, confectionery and bakery fillings",
+      "Yogurt, dairy desserts and chilled set products",
+      "Jams, fruit preparations and plant-based desserts"
+    ],
+    "specifications": [
+      "Gel strength and supplier test method",
+      "Setting and melting profile",
+      "Particle size, viscosity and colour",
+      "Moisture, ash, microbiological quality and heavy-metal limits"
+    ],
+    "newAddition": true
   },
   {
-    "name": "Cocamide DEA (CDEA)",
-    "slug": "cocamide-dea-cdea",
-    "description": "Foam booster and viscosity aid used in selected detergent and cleaning formulations; application-specific regulatory and formulation suitability should be confirmed.",
-    "category": "Home Care & Institutional Cleaning"
+    "name": "Carboxymethyl Cellulose (CMC)",
+    "category": "Hydrocolloids & Stabilizers",
+    "description": "Cellulose-derived polymer used for viscosity control, stabilisation and water management.",
+    "slug": "carboxymethyl-cellulose-cmc"
+  },
+  {
+    "name": "Carrageenan",
+    "category": "Hydrocolloids & Stabilizers",
+    "description": "Seaweed-derived hydrocolloid used for gelation, thickening and stabilisation.",
+    "slug": "carrageenan"
+  },
+  {
+    "name": "Gelatin",
+    "category": "Hydrocolloids & Stabilizers",
+    "slug": "gelatin",
+    "description": "Collagen-derived gelling and texturising ingredient for confectionery, desserts and selected food applications; source and functional grade must be declared.",
+    "applications": [
+      "Gummies, jellies and confectionery",
+      "Marshmallows, aerated desserts and dessert mixes",
+      "Dairy desserts and selected food texturising systems"
+    ],
+    "specifications": [
+      "Animal source and country of origin (for example bovine or fish)",
+      "Bloom strength, viscosity and gel setting profile",
+      "Particle size, moisture, ash and pH",
+      "Microbiological, allergen, traceability and source declarations"
+    ],
+    "newAddition": true
+  },
+  {
+    "name": "Gellan Gum",
+    "category": "Hydrocolloids & Stabilizers",
+    "description": "Fermentation-derived gelling and suspending agent for structured food systems.",
+    "slug": "gellan-gum"
+  },
+  {
+    "name": "Guar Gum",
+    "category": "Hydrocolloids & Stabilizers",
+    "description": "Plant-derived galactomannan used as a thickener and stabilizer.",
+    "slug": "guar-gum"
+  },
+  {
+    "name": "Gum Arabic (Acacia Gum)",
+    "category": "Hydrocolloids & Stabilizers",
+    "slug": "gum-arabic-acacia-gum",
+    "description": "Natural soluble gum used as an emulsifier, stabiliser, encapsulation carrier and texture aid in suitable beverage, flavour and confectionery systems.",
+    "applications": [
+      "Beverage emulsions and flavour stabilisation",
+      "Spray-dried flavour and ingredient encapsulation",
+      "Confectionery, coatings and powdered beverage systems"
+    ],
+    "specifications": [
+      "Botanical source and origin (Acacia species)",
+      "Spray-dried or other supplied form, mesh and solubility",
+      "Viscosity, colour, ash and pH",
+      "Microbiological, sulphite and contaminant documentation as applicable"
+    ],
+    "newAddition": true
+  },
+  {
+    "name": "Locust Bean Gum",
+    "category": "Hydrocolloids & Stabilizers",
+    "description": "Plant-derived hydrocolloid used to modify texture and support gel systems.",
+    "slug": "locust-bean-gum"
+  },
+  {
+    "name": "Pectin",
+    "category": "Hydrocolloids & Stabilizers",
+    "description": "Fruit-derived hydrocolloid used for gel formation and texture control.",
+    "slug": "pectin"
+  },
+  {
+    "name": "Sodium Alginate",
+    "category": "Hydrocolloids & Stabilizers",
+    "slug": "sodium-alginate",
+    "description": "Seaweed-derived hydrocolloid used for viscosity control, suspension, film formation and gel systems in suitable food and technical applications.",
+    "applications": [
+      "Sauces, dressings and prepared fruit systems",
+      "Structured gels, restructured foods and encapsulation applications",
+      "Selected dairy, beverage and bakery formulations"
+    ],
+    "specifications": [
+      "Viscosity grade and test method",
+      "Mannuronic-to-guluronic acid (M/G) profile where specified",
+      "Particle size, moisture, insolubles and ash",
+      "Food-grade purity and contaminant profile, including lead and arsenic where applicable"
+    ],
+    "newAddition": true
+  },
+  {
+    "name": "Xanthan Gum",
+    "category": "Hydrocolloids & Stabilizers",
+    "description": "Microbial polysaccharide hydrocolloid used for thickening, suspension and rheology control.",
+    "slug": "xanthan-gum"
+  },
+  {
+    "name": "Calcium Chloride",
+    "category": "Industrial Chemicals",
+    "description": "Inorganic salt supplied in flakes, pellets or solution as specified.",
+    "slug": "calcium-chloride"
+  },
+  {
+    "name": "Hydrochloric Acid",
+    "category": "Industrial Chemicals",
+    "description": "Inorganic acid sourced to agreed concentration and industrial specification.",
+    "slug": "hydrochloric-acid"
+  },
+  {
+    "name": "Hydrogen Peroxide",
+    "category": "Industrial Chemicals",
+    "description": "Oxidising chemical sourced to concentration, grade and handling requirements.",
+    "slug": "hydrogen-peroxide"
+  },
+  {
+    "name": "Industrial Solvents",
+    "category": "Industrial Chemicals",
+    "description": "Solvents sourced to purity, flash point, packaging and intended process requirements.",
+    "slug": "industrial-solvents"
+  },
+  {
+    "name": "Sodium Gluconate",
+    "category": "Industrial Chemicals",
+    "slug": "sodium-gluconate",
+    "description": "Chelating and sequestrating agent for industrial cleaning, textile processing and construction formulations; grade and form must match the intended process.",
+    "applications": [
+      "Concrete and mortar admixture systems",
+      "Industrial cleaners and hard-water sequestration",
+      "Textile and selected surface-treatment processes"
+    ],
+    "specifications": [
+      "Technical or other application-specific grade",
+      "Assay, reducing substances, moisture and pH",
+      "Chloride, sulphate, iron and other impurity limits",
+      "Powder or liquid derivative identity and current supplier SDS/TDS"
+    ],
+    "newAddition": true
+  },
+  {
+    "name": "Sodium Hydroxide (Caustic Soda)",
+    "category": "Industrial Chemicals",
+    "description": "Alkali supplied against defined concentration, grade, packaging and safety requirements.",
+    "slug": "sodium-hydroxide-caustic-soda"
+  },
+  {
+    "name": "Sodium Silicate",
+    "category": "Industrial Chemicals",
+    "description": "Inorganic silicate supplied in liquid or solid forms to specification.",
+    "slug": "sodium-silicate"
+  },
+  {
+    "name": "Sulphuric Acid",
+    "category": "Industrial Chemicals",
+    "description": "Industrial acid sourced subject to intended use, concentration, transport and safety requirements.",
+    "slug": "sulphuric-acid"
+  },
+  {
+    "name": "Lubricant Additives",
+    "category": "Lubricants & Metalworking Fluids",
+    "description": "Performance additive components sourced for lubricant formulation requirements.",
+    "slug": "lubricant-additives"
+  },
+  {
+    "name": "Metalworking Fluids",
+    "category": "Lubricants & Metalworking Fluids",
+    "description": "Metalworking fluid concentrates and components sourced for machining and forming operations.",
+    "slug": "metalworking-fluids"
+  },
+  {
+    "name": "Acid Pickling Inhibitor",
+    "slug": "acid-pickling-inhibitor",
+    "category": "Metal Treatment & Surface Finishing",
+    "description": "Inhibitor additive for selected metal pickling baths to manage base-metal attack and process performance.",
+    "detailPath": "products/acid-pickling-inhibitor.html"
+  },
+  {
+    "name": "Industrial Degreasers",
+    "category": "Metal Treatment & Surface Finishing",
+    "description": "Cleaning chemistry sourced for removal of oils, greases and process soils from compatible surfaces.",
+    "slug": "industrial-degreasers"
+  },
+  {
+    "name": "Passivation Chemicals",
+    "category": "Metal Treatment & Surface Finishing",
+    "description": "Surface-treatment products selected for compatible metals and required finish specifications.",
+    "slug": "passivation-chemicals"
+  },
+  {
+    "name": "Phosphating Chemicals",
+    "category": "Metal Treatment & Surface Finishing",
+    "description": "Surface-treatment chemicals for conversion coating and corrosion-protection preparation.",
+    "slug": "phosphating-chemicals"
+  },
+  {
+    "name": "Pickling Chemicals",
+    "category": "Metal Treatment & Surface Finishing",
+    "description": "Acid-based or formulated products for controlled removal of scale and oxides from metal surfaces.",
+    "slug": "pickling-chemicals"
+  },
+  {
+    "name": "Rust Preventive Chemicals",
+    "slug": "rust-preventive-chemicals",
+    "category": "Metal Treatment & Surface Finishing",
+    "description": "Temporary corrosion-protection formulations for metal parts during storage, handling and transit; film type and removal method are specified per application.",
+    "detailPath": "products/rust-preventive-chemicals.html"
+  },
+  {
+    "name": "Bentonite",
+    "category": "Minerals, Fillers & Extenders",
+    "description": "Clay mineral supplied in suitable grades for binding, rheology and absorbency functions.",
+    "slug": "bentonite"
+  },
+  {
+    "name": "Calcium Carbonate",
+    "category": "Minerals, Fillers & Extenders",
+    "description": "Mineral filler sourced in grades selected for particle size, coating and end-use requirements.",
+    "slug": "calcium-carbonate"
+  },
+  {
+    "name": "Talc Powder",
+    "category": "Minerals, Fillers & Extenders",
+    "description": "Mineral filler sourced to particle size, brightness and application specifications.",
+    "slug": "talc-powder"
+  },
+  {
+    "name": "Filtration Aids",
+    "category": "Mining & Mineral Processing",
+    "description": "Process aids sourced to improve filtration and separation performance.",
+    "slug": "filtration-aids"
+  },
+  {
+    "name": "Flotation Reagents",
+    "category": "Mining & Mineral Processing",
+    "description": "Mineral-processing reagents sourced according to ore type and process conditions.",
+    "slug": "flotation-reagents"
+  },
+  {
+    "name": "MIBC Frother",
+    "slug": "mibc-frother",
+    "category": "Mining & Mineral Processing",
+    "description": "Frother used in selected mineral flotation circuits; performance depends on ore characteristics and operating conditions.",
+    "detailPath": "products/mibc-frother.html"
+  },
+  {
+    "name": "Potassium Amyl Xanthate (PAX)",
+    "slug": "potassium-amyl-xanthate-pax",
+    "category": "Mining & Mineral Processing",
+    "description": "Collector reagent for selected sulphide mineral flotation systems; dosage and suitability depend on ore and process conditions.",
+    "detailPath": "products/potassium-amyl-xanthate-pax.html"
+  },
+  {
+    "name": "Sodium Isopropyl Xanthate (SIPX)",
+    "slug": "sodium-isopropyl-xanthate-sipx",
+    "category": "Mining & Mineral Processing",
+    "description": "Xanthate collector for selected mineral flotation applications; product handling and process controls are required.",
+    "detailPath": "products/sodium-isopropyl-xanthate-sipx.html"
+  },
+  {
+    "name": "Drilling Fluid Chemicals",
+    "category": "Oilfield & Drilling Chemicals",
+    "description": "Drilling-fluid additives sourced to well conditions, fluid system and technical specifications.",
+    "slug": "drilling-fluid-chemicals"
+  },
+  {
+    "name": "Drilling Grade Barite",
+    "slug": "drilling-grade-barite",
+    "category": "Oilfield & Drilling Chemicals",
+    "description": "Weighting mineral for drilling fluid formulations; specific gravity, particle size and impurity limits are confirmed per requirement.",
+    "detailPath": "products/drilling-grade-barite.html"
+  },
+  {
+    "name": "Oilfield Corrosion Inhibitor",
+    "slug": "oilfield-corrosion-inhibitor",
+    "category": "Oilfield & Drilling Chemicals",
+    "description": "Corrosion inhibitor chemistry for selected oilfield production and process systems; compatibility and field conditions determine product selection.",
+    "detailPath": "products/oilfield-corrosion-inhibitor.html"
+  },
+  {
+    "name": "Oilfield Demulsifier",
+    "slug": "oilfield-demulsifier",
+    "category": "Oilfield & Drilling Chemicals",
+    "description": "Demulsifier formulation for separation of water-in-oil or oil-in-water emulsions in selected oilfield operations.",
+    "detailPath": "products/oilfield-demulsifier.html"
+  },
+  {
+    "name": "Oilfield Polymers",
+    "category": "Oilfield & Drilling Chemicals",
+    "description": "Polymeric additives sourced for viscosity, filtration and fluid-loss control requirements.",
+    "slug": "oilfield-polymers"
+  },
+  {
+    "name": "PAC-LV",
+    "slug": "pac-lv",
+    "category": "Oilfield & Drilling Chemicals",
+    "description": "Low-viscosity polyanionic cellulose for selected water-based drilling fluid applications.",
+    "detailPath": "products/pac-lv.html"
+  },
+  {
+    "name": "Bakery Margarine",
+    "slug": "bakery-margarine",
+    "category": "Oils, Fats & Bakery",
+    "description": "Specialty bakery fat system for lamination, pastry and dough applications; plasticity and performance requirements are confirmed per brief.",
+    "detailPath": "products/bakery-margarine.html"
+  },
+  {
+    "name": "Bakery Shortening",
+    "category": "Oils, Fats & Bakery",
+    "description": "Specialty fat ingredient sourced for defined bakery performance and application needs.",
+    "slug": "bakery-shortening"
+  },
+  {
+    "name": "Cocoa Butter Equivalent (CBE)",
+    "slug": "cocoa-butter-equivalent-cbe",
+    "category": "Oils, Fats & Bakery",
+    "description": "Specialty confectionery fat for selected chocolate and compound-coating applications; compatibility and regulatory requirements are confirmed per formulation.",
+    "detailPath": "products/cocoa-butter-equivalent-cbe.html"
+  },
+  {
+    "name": "Palm Olein",
+    "slug": "palm-olein",
+    "category": "Oils, Fats & Bakery",
+    "description": "Refined palm oil fraction for food manufacturing and frying applications; quality parameters and packaging are confirmed per requirement.",
+    "detailPath": "products/palm-olein.html"
+  },
+  {
+    "name": "Palm Stearin",
+    "slug": "palm-stearin",
+    "category": "Oils, Fats & Bakery",
+    "description": "Higher-melting palm fraction for selected bakery, confectionery and fat-blend applications.",
+    "detailPath": "products/palm-stearin.html"
+  },
+  {
+    "name": "Vegetable Oils & Fats",
+    "category": "Oils, Fats & Bakery",
+    "description": "Edible oils and fat systems sourced to customer specifications and application requirements.",
+    "slug": "vegetable-oils-and-fats"
+  },
+  {
+    "name": "Acrylic Resins",
+    "category": "Paints, Coatings & Construction",
+    "description": "Film-forming resin materials sourced for coating and adhesive formulation needs.",
+    "slug": "acrylic-resins"
+  },
+  {
+    "name": "Concrete Admixtures",
+    "category": "Paints, Coatings & Construction",
+    "description": "Construction chemical ingredients and admixture components sourced to project and performance specifications.",
+    "slug": "concrete-admixtures"
+  },
+  {
+    "name": "Defoamers",
+    "category": "Paints, Coatings & Construction",
+    "description": "Foam-control additives sourced for process compatibility and performance requirements.",
+    "slug": "defoamers"
+  },
+  {
+    "name": "Dispersing Agents",
+    "category": "Paints, Coatings & Construction",
+    "description": "Additives selected to support pigment and filler dispersion in compatible formulations.",
+    "slug": "dispersing-agents"
+  },
+  {
+    "name": "Hydroxyethyl Cellulose (HEC)",
+    "category": "Paints, Coatings & Construction",
+    "slug": "hydroxyethyl-cellulose-hec",
+    "description": "Non-ionic cellulose ether used to modify rheology, control water retention and support dispersion in waterborne coatings, construction mixes and selected industrial formulations.",
+    "applications": [
+      "Waterborne architectural and industrial coatings",
+      "Tile adhesives, joint compounds and cementitious mixes",
+      "Adhesives, cleaners and selected aqueous formulations"
+    ],
+    "specifications": [
+      "Viscosity grade and measurement conditions",
+      "Hydration profile and surface treatment (including delayed-hydration grades)",
+      "Particle size, moisture and ash",
+      "Compatibility with formulation pH, surfactants, salts and other polymers"
+    ],
+    "newAddition": true
+  },
+  {
+    "name": "Tile Adhesive Additives",
+    "category": "Paints, Coatings & Construction",
+    "description": "Polymer and functional additives for tile adhesive and dry-mix mortar formulations.",
+    "slug": "tile-adhesive-additives"
+  },
+  {
+    "name": "Titanium Dioxide",
+    "category": "Paints, Coatings & Construction",
+    "description": "White pigment sourced in grades suited to opacity, brightness and processing requirements.",
+    "slug": "titanium-dioxide"
+  },
+  {
+    "name": "Cationic Starch",
+    "category": "Paper, Pulp & Process Chemicals",
+    "slug": "cationic-starch",
+    "description": "Modified starch for papermaking wet-end systems, supporting retention of fibre and fillers and paper dry-strength performance.",
+    "applications": [
+      "Paper and paperboard wet-end operations",
+      "Fibre and filler retention programmes",
+      "Corrugated board, recycled furnish and selected specialty papers"
+    ],
+    "specifications": [
+      "Cationic charge or degree of substitution",
+      "Viscosity and slurry preparation conditions",
+      "Moisture, pH, ash and brightness where relevant",
+      "Compatibility with furnish, retention aids, sizing agents and machine conditions"
+    ],
+    "newAddition": true
+  },
+  {
+    "name": "Paper Biocide",
+    "slug": "paper-biocide",
+    "category": "Paper, Pulp & Process Chemicals",
+    "description": "Microbiological control chemistry for selected paper mill process-water and stock systems, subject to applicable regulations.",
+    "detailPath": "products/paper-biocide.html"
+  },
+  {
+    "name": "Paper Defoamer",
+    "slug": "paper-defoamer",
+    "category": "Paper, Pulp & Process Chemicals",
+    "description": "Foam-control additive for selected pulp, paper and paperboard process stages.",
+    "detailPath": "products/paper-defoamer.html"
+  },
+  {
+    "name": "Paper Retention Aids",
+    "category": "Paper, Pulp & Process Chemicals",
+    "description": "Process polymers sourced to support retention and drainage in papermaking.",
+    "slug": "paper-retention-aids"
+  },
+  {
+    "name": "Paper Sizing Agents",
+    "category": "Paper, Pulp & Process Chemicals",
+    "description": "Sizing chemistry sourced for paper water-resistance and surface-performance requirements.",
+    "slug": "paper-sizing-agents"
+  },
+  {
+    "name": "Carbomer",
+    "category": "Personal Care & Cosmetic Ingredients",
+    "description": "Acrylic polymer thickener sourced for viscosity and gel formation in compatible formulations.",
+    "slug": "carbomer"
+  },
+  {
+    "name": "Glycerine",
+    "category": "Personal Care & Cosmetic Ingredients",
+    "description": "Humectant and solvent ingredient supplied in suitable grades and specifications.",
+    "slug": "glycerine"
+  },
+  {
+    "name": "Propylene Glycol",
+    "category": "Personal Care & Cosmetic Ingredients",
+    "description": "Glycol ingredient sourced in appropriate grades for solvent and humectant functions.",
+    "slug": "propylene-glycol"
+  },
+  {
+    "name": "Colloidal Silicon Dioxide",
+    "slug": "colloidal-silicon-dioxide",
+    "category": "Pharmaceutical Excipients",
+    "description": "Fine silica excipient used as a glidant and flow aid in suitable pharmaceutical and nutrition formulations.",
+    "detailPath": "products/colloidal-silicon-dioxide.html"
+  },
+  {
+    "name": "Croscarmellose Sodium",
+    "slug": "croscarmellose-sodium",
+    "category": "Pharmaceutical Excipients",
+    "description": "Cross-linked cellulose disintegrant excipient for suitable solid dosage formulations.",
+    "detailPath": "products/croscarmellose-sodium.html"
+  },
+  {
+    "name": "Crospovidone",
+    "slug": "crospovidone",
+    "category": "Pharmaceutical Excipients",
+    "description": "Cross-linked povidone disintegrant excipient for suitable pharmaceutical solid dosage formulations.",
+    "detailPath": "products/crospovidone.html"
+  },
+  {
+    "name": "Magnesium Stearate (Pharma Grade)",
+    "slug": "magnesium-stearate-pharma-grade",
+    "category": "Pharmaceutical Excipients",
+    "description": "Lubricant excipient for pharmaceutical formulations; particle characteristics and applicable compendial requirements are confirmed per grade.",
+    "detailPath": "products/magnesium-stearate-pharma-grade.html"
+  },
+  {
+    "name": "Microcrystalline Cellulose (MCC)",
+    "slug": "microcrystalline-cellulose-mcc",
+    "category": "Pharmaceutical Excipients",
+    "description": "Cellulose-based pharmaceutical excipient used as a binder, diluent and stabilising aid in suitable dosage forms.",
+    "detailPath": "products/microcrystalline-cellulose-mcc.html"
+  },
+  {
+    "name": "Pharmaceutical Grade Lactose",
+    "slug": "pharmaceutical-grade-lactose",
+    "category": "Pharmaceutical Excipients",
+    "description": "Lactose excipient for pharmaceutical applications; compendial grade, particle size and documentation are confirmed per specification.",
+    "detailPath": "products/pharmaceutical-grade-lactose.html"
+  },
+  {
+    "name": "Povidone K30",
+    "slug": "povidone-k30",
+    "category": "Pharmaceutical Excipients",
+    "description": "Polyvinylpyrrolidone excipient for selected pharmaceutical formulation functions; grade and compendial documents are confirmed per enquiry.",
+    "detailPath": "products/povidone-k30.html"
+  },
+  {
+    "name": "Sodium Starch Glycolate",
+    "slug": "sodium-starch-glycolate",
+    "category": "Pharmaceutical Excipients",
+    "description": "Modified starch disintegrant excipient for pharmaceutical formulations requiring rapid tablet breakup.",
+    "detailPath": "products/sodium-starch-glycolate.html"
+  },
+  {
+    "name": "Pea Protein",
+    "category": "Plant Proteins",
+    "description": "Plant-based protein ingredient for vegetarian and vegan product development.",
+    "slug": "pea-protein"
+  },
+  {
+    "name": "Rice Protein Concentrate",
+    "slug": "rice-protein-concentrate",
+    "category": "Plant Proteins",
+    "description": "Rice-derived protein ingredient for plant-based and protein-fortification formulations; protein content and solubility are confirmed by grade.",
+    "detailPath": "products/rice-protein-concentrate.html"
+  },
+  {
+    "name": "Soy Protein Isolate",
+    "category": "Plant Proteins",
+    "description": "Concentrated plant protein ingredient for protein enrichment and functional food formulations.",
+    "slug": "soy-protein-isolate"
+  },
+  {
+    "name": "Epoxy Resins",
+    "category": "Polymers, Resins & Plastics",
+    "description": "Thermosetting resin systems sourced to application, viscosity and curing requirements.",
+    "slug": "epoxy-resins"
+  },
+  {
+    "name": "Organic Peroxides",
+    "slug": "organic-peroxides",
+    "category": "Polymers, Resins & Plastics",
+    "description": "Initiator and crosslinking chemical family for selected polymerisation and polymer-processing applications; handling and transport controls apply.",
+    "detailPath": "products/organic-peroxides.html"
+  },
+  {
+    "name": "Plasticisers",
+    "category": "Polymers, Resins & Plastics",
+    "description": "Additives used to modify flexibility and processing behaviour of compatible polymer systems.",
+    "slug": "plasticisers"
+  },
+  {
+    "name": "Polyethylene Wax",
+    "slug": "polyethylene-wax",
+    "category": "Polymers, Resins & Plastics",
+    "description": "Polyethylene wax additive for selected plastics, masterbatch, coating and processing applications.",
+    "detailPath": "products/polyethylene-wax.html"
+  },
+  {
+    "name": "Polymer Processing Aids",
+    "category": "Polymers, Resins & Plastics",
+    "description": "Additives sourced to support polymer processing, surface quality and production consistency.",
+    "slug": "polymer-processing-aids"
+  },
+  {
+    "name": "Polyurethane Systems",
+    "category": "Polymers, Resins & Plastics",
+    "description": "Polyurethane raw materials and systems sourced for defined processing and performance needs.",
+    "slug": "polyurethane-systems"
+  },
+  {
+    "name": "PVC Processing Aid",
+    "slug": "pvc-processing-aid",
+    "category": "Polymers, Resins & Plastics",
+    "description": "Processing additive for PVC compounding and extrusion applications; compatibility and performance requirements are confirmed per formulation.",
+    "detailPath": "products/pvc-processing-aid.html"
+  },
+  {
+    "name": "PVC Stabilizers",
+    "category": "Polymers, Resins & Plastics",
+    "description": "Heat-stabilising additive systems sourced for PVC formulation and processing requirements.",
+    "slug": "pvc-stabilizers"
+  },
+  {
+    "name": "Silicone Emulsions",
+    "category": "Polymers, Resins & Plastics",
+    "description": "Silicone-based emulsion products sourced for surface, release and conditioning functions.",
+    "slug": "silicone-emulsions"
+  },
+  {
+    "name": "Silicone Oil",
+    "slug": "silicone-oil",
+    "category": "Polymers, Resins & Plastics",
+    "description": "Silicone fluid supplied in defined viscosity grades for industrial, polymer, release and formulation applications.",
+    "detailPath": "products/silicone-oil.html"
+  },
+  {
+    "name": "Amino Acids",
+    "category": "Premixes & Nutraceutical Ingredients",
+    "description": "Amino acid ingredients sourced to defined specification and intended application.",
+    "slug": "amino-acids"
+  },
+  {
+    "name": "BCAA Blend",
+    "slug": "bcaa-blend",
+    "category": "Premixes & Nutraceutical Ingredients",
+    "description": "Blend of branched-chain amino acids for sports nutrition and protein formulation enquiries.",
+    "detailPath": "products/bcaa-blend.html"
+  },
+  {
+    "name": "Botanical Extracts",
+    "category": "Premixes & Nutraceutical Ingredients",
+    "description": "Plant-derived extracts sourced against botanical identity, active marker and quality requirements.",
+    "slug": "botanical-extracts"
+  },
+  {
+    "name": "Coenzyme Q10",
+    "category": "Premixes & Nutraceutical Ingredients",
+    "description": "Nutraceutical ingredient for suitable supplement and functional nutrition formulations.",
+    "slug": "coenzyme-q10"
+  },
+  {
+    "name": "Collagen Peptides",
+    "category": "Premixes & Nutraceutical Ingredients",
+    "description": "Hydrolysed collagen ingredient for protein and beauty-from-within product concepts.",
+    "slug": "collagen-peptides"
+  },
+  {
+    "name": "Custom Vitamin & Mineral Premix",
+    "category": "Premixes & Nutraceutical Ingredients",
+    "description": "Customer-specific vitamin and mineral premix sourcing and development coordination based on formulation brief.",
+    "slug": "custom-vitamin-and-mineral-premix"
+  },
+  {
+    "name": "Electrolyte Premix",
+    "slug": "electrolyte-premix",
+    "category": "Premixes & Nutraceutical Ingredients",
+    "description": "Customised blend of selected electrolyte salts for beverage, nutrition and hydration formulations.",
+    "detailPath": "products/electrolyte-premix.html"
+  },
+  {
+    "name": "Fructooligosaccharides (FOS)",
+    "slug": "fructooligosaccharides-fos",
+    "category": "Premixes & Nutraceutical Ingredients",
+    "description": "Prebiotic carbohydrate ingredient for selected nutrition, dairy and functional food formulations.",
+    "detailPath": "products/fructooligosaccharides-fos.html"
+  },
+  {
+    "name": "Inulin",
+    "slug": "inulin",
+    "category": "Premixes & Nutraceutical Ingredients",
+    "description": "Soluble prebiotic dietary fibre used for fibre enrichment, bulking and texture modification in food and nutrition products.",
+    "detailPath": "products/inulin.html"
+  },
+  {
+    "name": "L-Carnitine",
+    "slug": "l-carnitine",
+    "category": "Premixes & Nutraceutical Ingredients",
+    "description": "Nutritional ingredient supplied to a defined assay and form for suitable supplement and nutrition applications.",
+    "detailPath": "products/l-carnitine.html"
+  },
+  {
+    "name": "Probiotic Premix",
+    "slug": "probiotic-premix",
+    "category": "Premixes & Nutraceutical Ingredients",
+    "description": "Blend of selected probiotic cultures for nutrition and functional food formulations; strains, counts and stability specifications are defined per brief.",
+    "detailPath": "products/probiotic-premix.html"
+  },
+  {
+    "name": "Taurine",
+    "slug": "taurine",
+    "category": "Premixes & Nutraceutical Ingredients",
+    "description": "Amino sulfonic acid ingredient for selected nutrition, beverage and supplement formulations, subject to intended-use compliance.",
+    "detailPath": "products/taurine.html"
+  },
+  {
+    "name": "Anhydrous Milk Fat (AMF)",
+    "slug": "anhydrous-milk-fat-amf",
+    "category": "Proteins & Dairy Ingredients",
+    "description": "Concentrated milk fat ingredient for dairy, confectionery and bakery formulations; final grade and fat profile are confirmed per requirement.",
+    "detailPath": "products/anhydrous-milk-fat-amf.html"
+  },
+  {
+    "name": "Buttermilk Powder",
+    "slug": "buttermilk-powder",
+    "category": "Proteins & Dairy Ingredients",
+    "description": "Dried buttermilk ingredient used to contribute dairy solids, flavour and functionality in bakery and food formulations.",
+    "detailPath": "products/buttermilk-powder.html"
+  },
+  {
+    "name": "Casein",
+    "slug": "casein",
+    "category": "Proteins & Dairy Ingredients",
+    "description": "Milk protein ingredient supplied in suitable acid or rennet casein grades for food and industrial formulation enquiries.",
+    "detailPath": "products/casein.html"
+  },
+  {
+    "name": "Lactose",
+    "category": "Proteins & Dairy Ingredients",
+    "description": "Milk-derived carbohydrate supplied for food, nutrition and suitable industrial applications.",
+    "slug": "lactose"
+  },
+  {
+    "name": "Milk Permeate Powder",
+    "slug": "milk-permeate-powder",
+    "category": "Proteins & Dairy Ingredients",
+    "description": "Milk-derived permeate powder for dairy, bakery and food applications requiring milk solids and lactose.",
+    "detailPath": "products/milk-permeate-powder.html"
+  },
+  {
+    "name": "Milk Protein Concentrate (MPC)",
+    "category": "Proteins & Dairy Ingredients",
+    "description": "Milk-derived protein ingredient with casein and whey protein fractions.",
+    "slug": "milk-protein-concentrate-mpc"
+  },
+  {
+    "name": "Milk Protein Isolate (MPI)",
+    "category": "Proteins & Dairy Ingredients",
+    "description": "Concentrated milk protein ingredient for specialised dairy and nutrition formulations.",
+    "slug": "milk-protein-isolate-mpi"
+  },
+  {
+    "name": "Skimmed Milk Powder",
+    "category": "Proteins & Dairy Ingredients",
+    "description": "Dairy powder used to contribute milk solids, protein and dairy functionality.",
+    "slug": "skimmed-milk-powder"
+  },
+  {
+    "name": "Sodium Caseinate",
+    "category": "Proteins & Dairy Ingredients",
+    "description": "Milk-protein ingredient valued for emulsification, water binding and protein enrichment.",
+    "slug": "sodium-caseinate"
+  },
+  {
+    "name": "Whey Permeate Powder",
+    "slug": "whey-permeate-powder",
+    "category": "Proteins & Dairy Ingredients",
+    "description": "Whey-derived permeate powder supplied for food, beverage and feed applications subject to grade and specification.",
+    "detailPath": "products/whey-permeate-powder.html"
+  },
+  {
+    "name": "Whey Protein Concentrate (WPC)",
+    "category": "Proteins & Dairy Ingredients",
+    "description": "Whey-derived protein ingredient supplied in different protein concentrations for food and nutrition applications.",
+    "slug": "whey-protein-concentrate-wpc"
+  },
+  {
+    "name": "Whey Protein Isolate (WPI)",
+    "category": "Proteins & Dairy Ingredients",
+    "description": "High-protein whey ingredient for formulations requiring elevated protein content and controlled composition.",
+    "slug": "whey-protein-isolate-wpi"
+  },
+  {
+    "name": "Whole Milk Powder",
+    "category": "Proteins & Dairy Ingredients",
+    "description": "Full-fat dairy powder for food and beverage formulations.",
+    "slug": "whole-milk-powder"
+  },
+  {
+    "name": "6PPD Rubber Antioxidant",
+    "slug": "6ppd-rubber-antioxidant",
+    "category": "Rubber & Elastomer Chemicals",
+    "description": "Rubber antioxidant and antiozonant for selected elastomer formulations; regulatory and environmental suitability should be assessed.",
+    "detailPath": "products/6ppd-rubber-antioxidant.html"
+  },
+  {
+    "name": "CBS Rubber Accelerator",
+    "slug": "cbs-rubber-accelerator",
+    "category": "Rubber & Elastomer Chemicals",
+    "description": "Delayed-action sulfenamide accelerator for rubber compounding applications.",
+    "detailPath": "products/cbs-rubber-accelerator.html"
+  },
+  {
+    "name": "MBTS Rubber Accelerator",
+    "slug": "mbts-rubber-accelerator",
+    "category": "Rubber & Elastomer Chemicals",
+    "description": "Thiazole-based rubber accelerator for suitable vulcanisation systems; grade and cure profile are confirmed per formulation.",
+    "detailPath": "products/mbts-rubber-accelerator.html"
+  },
+  {
+    "name": "Rubber Accelerators",
+    "category": "Rubber & Elastomer Chemicals",
+    "description": "Vulcanisation accelerators sourced to rubber compound and processing specifications.",
+    "slug": "rubber-accelerators"
+  },
+  {
+    "name": "Rubber Antioxidants",
+    "category": "Rubber & Elastomer Chemicals",
+    "description": "Protective additives sourced to help manage oxidative ageing in rubber compounds.",
+    "slug": "rubber-antioxidants"
+  },
+  {
+    "name": "TMQ Rubber Antioxidant",
+    "slug": "tmq-rubber-antioxidant",
+    "category": "Rubber & Elastomer Chemicals",
+    "description": "Polymerised quinoline antioxidant for selected rubber and elastomer compounds.",
+    "detailPath": "products/tmq-rubber-antioxidant.html"
+  },
+  {
+    "name": "TMTD Rubber Accelerator",
+    "slug": "tmtd-rubber-accelerator",
+    "category": "Rubber & Elastomer Chemicals",
+    "description": "Thiuram accelerator for selected rubber vulcanisation systems; usage is determined by compound design and applicable safety requirements.",
+    "detailPath": "products/tmtd-rubber-accelerator.html"
+  },
+  {
+    "name": "Zinc Oxide (Rubber Grade)",
+    "slug": "zinc-oxide-rubber-grade",
+    "category": "Rubber & Elastomer Chemicals",
+    "description": "Zinc oxide grade used as an activator in suitable rubber compounding and vulcanisation formulations.",
+    "detailPath": "products/zinc-oxide-rubber-grade.html"
+  },
+  {
+    "name": "Coconut Fatty Acid",
+    "slug": "coconut-fatty-acid",
+    "category": "Soap & Oleochemicals",
+    "description": "Coconut-derived fatty acid blend for soap, surfactant and oleochemical manufacturing applications.",
+    "detailPath": "products/coconut-fatty-acid.html"
+  },
+  {
+    "name": "Fatty Alcohols",
+    "slug": "fatty-alcohols",
+    "category": "Soap & Oleochemicals",
+    "description": "Fatty alcohol raw materials for surfactants, emulsifiers, personal-care and industrial formulation applications.",
+    "detailPath": "products/fatty-alcohols.html"
+  },
+  {
+    "name": "Methyl Ester Sulphonate (MES)",
+    "slug": "methyl-ester-sulphonate-mes",
+    "category": "Soap & Oleochemicals",
+    "description": "Anionic surfactant derived from fatty acid methyl esters for suitable detergent and cleaning formulations.",
+    "detailPath": "products/methyl-ester-sulphonate-mes.html"
+  },
+  {
+    "name": "Palm Fatty Acid Distillate (PFAD)",
+    "slug": "palm-fatty-acid-distillate-pfad",
+    "category": "Soap & Oleochemicals",
+    "description": "Palm-oil refining by-product used as a feedstock in selected oleochemical, soap and industrial applications.",
+    "detailPath": "products/palm-fatty-acid-distillate-pfad.html"
+  },
+  {
+    "name": "Soap Noodles",
+    "slug": "soap-noodles",
+    "category": "Soap & Oleochemicals",
+    "description": "Saponified fatty-acid base material for toilet and laundry soap manufacturing; total fatty matter and formulation characteristics are confirmed per grade.",
+    "detailPath": "products/soap-noodles.html"
+  },
+  {
+    "name": "Stearic Acid",
+    "slug": "stearic-acid",
+    "category": "Soap & Oleochemicals",
+    "description": "Fatty acid raw material for soaps, rubber, candles, plastics and other oleochemical formulations; grade and origin are confirmed per enquiry.",
+    "detailPath": "products/stearic-acid.html"
+  },
+  {
+    "name": "Maltodextrin",
+    "category": "Starches & Fibres",
+    "description": "Starch-derived carbohydrate used as a carrier, bulking agent and texture modifier.",
+    "slug": "maltodextrin"
+  },
+  {
+    "name": "Modified Starch",
+    "category": "Starches & Fibres",
+    "description": "Functionally modified starches designed for viscosity, texture and process stability.",
+    "slug": "modified-starch"
+  },
+  {
+    "name": "Native Tapioca Starch",
+    "category": "Starches & Fibres",
+    "description": "Cassava-derived starch for thickening and texture development.",
+    "slug": "native-tapioca-starch"
+  },
+  {
+    "name": "Pea Starch",
+    "slug": "pea-starch",
+    "category": "Starches & Fibres",
+    "description": "Pulse-derived starch ingredient for texture, viscosity and formulation requirements in food applications.",
+    "detailPath": "products/pea-starch.html"
+  },
+  {
+    "name": "Potato Starch",
+    "slug": "potato-starch",
+    "category": "Starches & Fibres",
+    "description": "Potato-derived starch for thickening, binding and texture control in food and industrial applications.",
+    "detailPath": "products/potato-starch.html"
+  },
+  {
+    "name": "Dextrose Monohydrate",
+    "category": "Sweeteners & Carbohydrates",
+    "description": "Glucose-based carbohydrate supplied for food and nutrition formulations.",
+    "slug": "dextrose-monohydrate"
+  },
+  {
+    "name": "Erythritol",
+    "category": "Sweeteners & Carbohydrates",
+    "description": "Polyol sweetener used in reduced-sugar and sugar-free formulations.",
+    "slug": "erythritol"
+  },
+  {
+    "name": "Glucose Syrup",
+    "category": "Sweeteners & Carbohydrates",
+    "description": "Starch-derived syrup used for sweetness, solids and texture control.",
+    "slug": "glucose-syrup"
+  },
+  {
+    "name": "Sorbitol",
+    "category": "Sweeteners & Carbohydrates",
+    "description": "Polyol used as a humectant, sweetener and formulation aid in suitable applications.",
+    "slug": "sorbitol"
+  },
+  {
+    "name": "Stevia Extract",
+    "category": "Sweeteners & Carbohydrates",
+    "description": "Plant-derived high-intensity sweetener ingredient for sugar-reduction projects.",
+    "slug": "stevia-extract"
+  },
+  {
+    "name": "Dye Fixing Agent",
+    "slug": "dye-fixing-agent",
+    "category": "Textile & Leather Chemicals",
+    "description": "Fixing agent for improving wet fastness in suitable textile dyeing processes.",
+    "detailPath": "products/dye-fixing-agent.html"
+  },
+  {
+    "name": "Leather Fatliquors",
+    "category": "Textile & Leather Chemicals",
+    "description": "Leather-processing auxiliaries sourced for lubrication and softness requirements.",
+    "slug": "leather-fatliquors"
+  },
+  {
+    "name": "Textile Levelling Agent",
+    "slug": "textile-levelling-agent",
+    "category": "Textile & Leather Chemicals",
+    "description": "Dye-bath additive used to support even dye distribution in selected textile processing applications.",
+    "detailPath": "products/textile-levelling-agent.html"
+  },
+  {
+    "name": "Textile Softeners",
+    "category": "Textile & Leather Chemicals",
+    "description": "Finishing agents sourced for hand feel, softness and fabric performance requirements.",
+    "slug": "textile-softeners"
+  },
+  {
+    "name": "Textile Wetting Agents",
+    "category": "Textile & Leather Chemicals",
+    "description": "Auxiliary chemicals sourced to support wetting and process control in textile operations.",
+    "slug": "textile-wetting-agents"
+  },
+  {
+    "name": "Ferrous Sulphate",
+    "category": "Vitamins & Minerals",
+    "description": "Iron mineral source for suitable food, feed and industrial formulations by grade.",
+    "slug": "ferrous-sulphate"
+  },
+  {
+    "name": "Magnesium Citrate",
+    "category": "Vitamins & Minerals",
+    "slug": "magnesium-citrate",
+    "description": "Magnesium salt for suitable food-fortification, premix and supplement formulations; salt form, hydration state and elemental magnesium assay are specification-critical.",
+    "applications": [
+      "Vitamin and mineral premixes",
+      "Food fortification and functional nutrition formulations",
+      "Powdered supplement and selected instant beverage concepts"
+    ],
+    "specifications": [
+      "Chemical form (including trimagnesium dicitrate or other citrate form)",
+      "Hydration state and elemental magnesium content",
+      "Solubility, particle size and sensory characteristics",
+      "Food or nutraceutical grade, contaminant limits and applicable FSSAI permissions"
+    ],
+    "newAddition": true
+  },
+  {
+    "name": "Magnesium Sulphate",
+    "category": "Vitamins & Minerals",
+    "description": "Magnesium salt sourced to specification for agricultural, feed, food or industrial use.",
+    "slug": "magnesium-sulphate"
+  },
+  {
+    "name": "Vitamin A Palmitate",
+    "category": "Vitamins & Minerals",
+    "description": "Vitamin A source available in suitable powder or oil forms for fortification and premix use.",
+    "slug": "vitamin-a-palmitate"
+  },
+  {
+    "name": "Vitamin C (Ascorbic Acid)",
+    "category": "Vitamins & Minerals",
+    "description": "Vitamin ingredient supplied in suitable grades for food, nutrition and other approved applications.",
+    "slug": "vitamin-c-ascorbic-acid"
+  },
+  {
+    "name": "Vitamin D3",
+    "category": "Vitamins & Minerals",
+    "description": "Vitamin D3 ingredient for fortification and nutrition formulations in appropriate grades.",
+    "slug": "vitamin-d3"
+  },
+  {
+    "name": "Vitamin E",
+    "category": "Vitamins & Minerals",
+    "description": "Vitamin E ingredient supplied in suitable forms for nutrition and fortification applications.",
+    "slug": "vitamin-e"
+  },
+  {
+    "name": "Zinc Sulphate",
+    "category": "Vitamins & Minerals",
+    "description": "Zinc mineral source for suitable fortification and industrial applications by grade.",
+    "slug": "zinc-sulphate"
+  },
+  {
+    "name": "Activated Carbon",
+    "category": "Water & Wastewater Treatment",
+    "description": "Adsorbent material sourced in suitable form and specification for purification duties.",
+    "slug": "activated-carbon"
+  },
+  {
+    "name": "Aluminium Sulphate (Alum)",
+    "slug": "aluminium-sulphate-alum",
+    "category": "Water & Wastewater Treatment",
+    "description": "Inorganic coagulant used in water clarification and wastewater treatment applications.",
+    "detailPath": "products/aluminium-sulphate-alum.html"
+  },
+  {
+    "name": "Antiscalants",
+    "category": "Water & Wastewater Treatment",
+    "description": "Treatment chemicals selected to help manage scale formation in membrane and process systems.",
+    "slug": "antiscalants"
+  },
+  {
+    "name": "Bacterial Nutrient Blend for Effluent",
+    "slug": "bacterial-nutrient-blend-effluent",
+    "category": "Water & Wastewater Treatment",
+    "description": "Nutrient blend for supporting biological wastewater treatment processes, selected according to influent and process conditions.",
+    "detailPath": "products/bacterial-nutrient-blend-effluent.html"
+  },
+  {
+    "name": "Biocides for Water Treatment",
+    "category": "Water & Wastewater Treatment",
+    "description": "Water-treatment biocide options sourced according to system compatibility and regulatory requirements.",
+    "slug": "biocides-for-water-treatment"
+  },
+  {
+    "name": "Ferric Chloride",
+    "slug": "ferric-chloride",
+    "category": "Water & Wastewater Treatment",
+    "description": "Inorganic coagulant for industrial and municipal water or wastewater treatment; concentration and application suitability are confirmed per brief.",
+    "detailPath": "products/ferric-chloride.html"
+  },
+  {
+    "name": "Ion Exchange Resins",
+    "category": "Water & Wastewater Treatment",
+    "description": "Functional polymer resins for water purification and separation applications.",
+    "slug": "ion-exchange-resins"
+  },
+  {
+    "name": "PAC (Polyaluminium Chloride)",
+    "category": "Water & Wastewater Treatment",
+    "description": "Coagulant used in water and wastewater clarification processes.",
+    "slug": "pac-polyaluminium-chloride"
+  },
+  {
+    "name": "Polyacrylamide (PAM)",
+    "category": "Water & Wastewater Treatment",
+    "description": "Polymer flocculant sourced in appropriate ionic form and molecular-weight range.",
+    "slug": "polyacrylamide-pam"
+  },
+  {
+    "name": "Polyamine Coagulant",
+    "slug": "polyamine-coagulant",
+    "category": "Water & Wastewater Treatment",
+    "description": "Organic coagulant for suspended-solids removal and clarification in suitable water and effluent systems.",
+    "detailPath": "products/polyamine-coagulant.html"
+  },
+  {
+    "name": "PolyDADMAC",
+    "slug": "polydadmac",
+    "category": "Water & Wastewater Treatment",
+    "description": "Cationic polymer coagulant for clarification, solids separation and selected process-water applications.",
+    "detailPath": "products/polydadmac.html"
+  },
+  {
+    "name": "RO Membrane Cleaning Chemicals",
+    "category": "Water & Wastewater Treatment",
+    "slug": "ro-membrane-cleaning-chemicals",
+    "description": "Acidic, alkaline and specialty cleaning formulations selected for reverse-osmosis membrane fouling type and membrane-material compatibility.",
+    "applications": [
+      "Reverse-osmosis and nanofiltration membrane maintenance",
+      "Removal programmes for compatible inorganic scale, organics and colloidal deposits",
+      "Industrial and commercial water-treatment plant cleaning programmes"
+    ],
+    "specifications": [
+      "Membrane polymer and OEM compatibility",
+      "Foulant type identified from water analysis and plant history",
+      "Cleaner pH, temperature and contact-time limits from the supplier",
+      "Current TDS, SDS, instructions and rinse/neutralisation requirements"
+    ],
+    "newAddition": true
+  },
+  {
+    "name": "Sodium Aluminate",
+    "slug": "sodium-aluminate",
+    "category": "Water & Wastewater Treatment",
+    "description": "Alkaline aluminium salt used in selected water treatment and industrial process applications.",
+    "detailPath": "products/sodium-aluminate.html"
+  },
+  {
+    "name": "Sodium Hypochlorite",
+    "category": "Water & Wastewater Treatment",
+    "description": "Oxidising and disinfecting chemical supplied in suitable concentration and packaging.",
+    "slug": "sodium-hypochlorite"
+  },
+  {
+    "name": "Wastewater Defoamer",
+    "slug": "wastewater-defoamer",
+    "category": "Water & Wastewater Treatment",
+    "description": "Foam-control formulation for selected effluent and wastewater operations; compatibility and dosage are confirmed by application.",
+    "detailPath": "products/wastewater-defoamer.html"
+  },
+  {
+    "name": "Water Filtration Media",
+    "category": "Water & Wastewater Treatment",
+    "slug": "water-filtration-media",
+    "description": "Graded media such as quartz silica sand, filter gravel, anthracite and manganese dioxide for multi-media filtration and selected treatment systems.",
+    "applications": [
+      "Pressure and gravity sand filters",
+      "Multi-media filtration and industrial pre-treatment",
+      "Selected iron and manganese removal systems using suitable media"
+    ],
+    "specifications": [
+      "Media type, effective size and uniformity coefficient",
+      "Silica or active manganese dioxide content, as applicable",
+      "Hardness, specific gravity, bulk density and durability",
+      "Layer design, media depth and system operating conditions"
+    ],
+    "newAddition": true
   }
 ]

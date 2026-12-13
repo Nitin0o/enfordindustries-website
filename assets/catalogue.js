@@ -45,7 +45,7 @@ function filtered(){
  const term=q.value.trim().toLocaleLowerCase();
  const cat=category.value;
  const rule=verticalRules[vertical.value]||null;
- let rows=allProducts.filter(p=>(!cat||p.category===cat)&&(!rule||rule.test(p.category))&&(!term||(p.name+' '+p.category+' '+p.description).toLocaleLowerCase().includes(term)));
+ let rows=allProducts.filter(p=>(!cat||p.category===cat)&&(!rule||rule.test(p.category))&&(!term||(p.name+' '+p.category+' '+p.description+' '+(p.applications||[]).join(' ')+' '+(p.specifications||[]).join(' ')).toLocaleLowerCase().includes(term)));
  if(sort.value==='name')rows.sort((a,b)=>a.name.localeCompare(b.name));
  else if(sort.value==='category')rows.sort((a,b)=>a.category.localeCompare(b.category)||a.name.localeCompare(b.name));
  else if(term)rows.sort((a,b)=>a.name.toLowerCase().indexOf(term)-b.name.toLowerCase().indexOf(term));
@@ -59,7 +59,7 @@ function card(p){
   '<a class="catalogue-product-image" href="'+detailUrl+'" aria-label="View '+esc(p.name)+' details">'+
    '<img src="'+esc(im.src)+'" data-fallback="'+esc(fallback)+'" alt="'+esc(im.alt||p.name)+'" loading="lazy" decoding="async">'+
   '</a><div class="catalogue-product-body">'+
-   '<div class="catalogue-product-category">'+esc(p.category)+'</div>'+
+   '<div class="catalogue-product-category">'+esc(p.category)+(p.newAddition?' <span class="catalogue-new-tag">New</span>':'')+'</div>'+
    '<h3><a href="'+detailUrl+'">'+esc(p.name)+'</a></h3>'+
    '<p>'+esc(p.description)+'</p>'+
    
