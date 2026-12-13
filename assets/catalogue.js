@@ -13,19 +13,16 @@ let visibleCount=PAGE_SIZE;
 let imageMap={};
 let productImageMap={};
 const imageFor=p=>productImageMap[p.slug]||imageMap[p.category]||{src:"assets/product-images/vitamins-minerals.svg",alt:p.name+" ingredient visual"};
-const verticalRules={
- food:/proteins|plant proteins|hydrocolloids|starches|sweeteners|food acids|emulsifiers|bakery|oils|colours|flavours|fruit pulp|fruit powders|fruit concentrates|cafe & beverage/i,
- nutrition:/vitamins|premixes|proteins|plant proteins|nutraceutical/i,
- industrial:/industrial chemicals|home care|textile|paper|oilfield|lubricants|mining/i,
- water:/water & wastewater/i,
- materials:/polymers|paints|construction|adhesives|minerals|rubber/i,
- metal:/metal treatment|aluminium|foundry|metalworking/i,
- pharma:/pharmaceutical excipients/i,
- agriculture:/agricultural & fertilizer inputs/i,
- animal:/animal nutrition/i,
- glass:/glass & ceramics/i,
- oleo:/soap & oleochemicals/i,
- custom:/customized solutions/i
+const legacyGroups={
+ food:"food-functional",foodfunctional:"food-functional",
+ branded:"branded-blends",blended:"branded-blends",
+ nutrition:"nutraceutical-pharmaceutical",pharma:"nutraceutical-pharmaceutical",
+ industrial:"specialty-industrial",materials:"specialty-industrial",metal:"specialty-industrial",
+ polymer:"specialty-industrial",construction:"specialty-industrial",glass:"specialty-industrial",
+ agriculture:"specialty-industrial",oleo:"specialty-industrial",
+ water:"water-wastewater",
+ homecare:"housekeeping-cleaning",cleaning:"housekeeping-cleaning",
+ custom:"branded-blends",animal:"branded-blends"
 };
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const enquiryUrl=p=>'https://wa.me/917585870505?text='+encodeURIComponent('Hello ENFORD Team, I would like to enquire about '+p.name+'.');
@@ -34,18 +31,18 @@ if(params.get('q'))q.value=params.get('q');
 const initialCategory=params.get('category')||'';
 const initialGroup=params.get('group')||'';
 const groupAliases={polymer:'materials',homecare:'industrial',construction:'materials'};
-const resolvedGroup=groupAliases[initialGroup]||initialGroup;
-if(resolvedGroup&&verticalRules[resolvedGroup])vertical.value=resolvedGroup;
+const resolvedGroup=legacyGroups[initialGroup.toLowerCase()]||initialGroup;
+if(resolvedGroup)vertical.value=resolvedGroup;
 function populateFilters(){
- [...new Set(allProducts.map(p=>p.category))].sort((a,b)=>a.localeCompare(b)).forEach(name=>{
+ category.innerHTML='<option value="">All categories</option>';
+ [...new Set(allProducts.filter(p=>!vertical.value||p.businessAreaSlug===vertical.value).map(p=>p.category))].sort((a,b)=>a.localeCompare(b)).forEach(name=>{
   const option=document.createElement('option');option.value=name;option.textContent=name;category.append(option);
  });
 }
 function filtered(){
  const term=q.value.trim().toLocaleLowerCase();
  const cat=category.value;
- const rule=verticalRules[vertical.value]||null;
- let rows=allProducts.filter(p=>(!cat||p.category===cat)&&(!rule||rule.test(p.category))&&(!term||(p.name+' '+p.category+' '+p.description+' '+(p.applications||[]).join(' ')+' '+(p.specifications||[]).join(' ')).toLocaleLowerCase().includes(term)));
+ let rows=allProducts.filter(p=>(!cat||p.category===cat)&&(!vertical.value||p.businessAreaSlug===vertical.value)&&(!term||(p.name+' '+p.category+' '+p.businessArea+' '+p.description+' '+(p.applications||[]).join(' ')+' '+(p.specifications||[]).join(' ')).toLocaleLowerCase().includes(term)));
  if(sort.value==='name')rows.sort((a,b)=>a.name.localeCompare(b.name));
  else if(sort.value==='category')rows.sort((a,b)=>a.category.localeCompare(b.category)||a.name.localeCompare(b.name));
  else if(term)rows.sort((a,b)=>a.name.toLowerCase().indexOf(term)-b.name.toLowerCase().indexOf(term));
@@ -59,7 +56,8 @@ function card(p){
   '<a class="catalogue-product-image" href="'+detailUrl+'" aria-label="View '+esc(p.name)+' details">'+
    '<img src="'+esc(im.src)+'" data-fallback="'+esc(fallback)+'" alt="'+esc(im.alt||p.name)+'" loading="lazy" decoding="async">'+
   '</a><div class="catalogue-product-body">'+
-   '<div class="catalogue-product-category">'+esc(p.category)+(p.newAddition?' <span class="catalogue-new-tag">New</span>':'')+'</div>'+
+   '<div class="catalogue-product-area">'+esc(p.businessArea||'ENFORD product portfolio')+'</div>'+
+  '<div class="catalogue-product-category">'+esc(p.category)+(p.newAddition?' <span class="catalogue-new-tag">New</span>':'')+'</div>'+
    '<h3><a href="'+detailUrl+'">'+esc(p.name)+'</a></h3>'+
    '<p>'+esc(p.description)+'</p>'+
    
@@ -74,7 +72,8 @@ function render(){
  more.hidden=shown.length>=rows.length;
  more.textContent='Show more products ('+(rows.length-shown.length)+' remaining)';
 }
-[q,category,vertical,sort].forEach(el=>el.addEventListener(el===q?'input':'change',()=>{visibleCount=PAGE_SIZE;render()}));
+[q,category,sort].forEach(el=>el.addEventListener(el===q?'input':'change',()=>{visibleCount=PAGE_SIZE;render()}));
+vertical.addEventListener('change',()=>{visibleCount=PAGE_SIZE;populateFilters();render()});
 more.addEventListener('click',()=>{visibleCount+=PAGE_SIZE;render()});
 out.addEventListener('error',event=>{
  const img=event.target;

@@ -1836,3 +1836,5 @@ header.nav>.brandlock .logo,
 .privacy-inline-notice a:focus-visible{outline:2px solid #637b93;outline-offset:3px}
 
 .catalogue-new-tag{display:inline-block;margin-left:6px;padding:2px 5px;border-radius:20px;background:#edf2f8;color:#234b70;font-size:8px;font-weight:800;letter-spacing:.06em;vertical-align:middle}
+
+.catalogue-taxonomy-note{max-width:900px;margin:22px 0 0;padding:13px 16px;border-left:3px solid var(--gold);background:#f7f9fc;color:#55647a;font-size:12px;line-height:1.65}.catalogue-taxonomy-note a{color:var(--navy);font-weight:700;text-decoration:underline;text-underline-offset:3px}.catalogue-product-area{font-size:9px;font-weight:800;letter-spacing:.065em;text-transform:uppercase;color:#183f70;line-height:1.4;margin-bottom:5px}.catalogue-product-category{font-size:9px;font-weight:700;letter-spacing:.035em;text-transform:none;color:#a06a11;line-height:1.4}
