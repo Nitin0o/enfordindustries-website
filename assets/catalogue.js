@@ -10,9 +10,6 @@ if(!q||!category||!vertical||!sort||!out||!meta)return;
 const PAGE_SIZE=18;
 let allProducts=[];
 let visibleCount=PAGE_SIZE;
-let imageMap={};
-let productImageMap={};
-const imageFor=p=>productImageMap[p.slug]||imageMap[p.category]||{src:"assets/product-images/vitamins-minerals.svg",alt:p.name+" ingredient visual"};
 const legacyGroups={
  food:"food-functional",foodfunctional:"food-functional",
  branded:"branded-blends",blended:"branded-blends",
@@ -49,18 +46,13 @@ function filtered(){
  return rows;
 }
 function card(p){
- const im=imageFor(p);
- const fallback=(imageMap[p.category]||{}).src||'assets/product-images/vitamins-minerals.svg';
  const detailUrl=p.detailPath||( 'products/'+encodeURIComponent(p.slug)+'.html');
  return '<article class="catalogue-product-card reveal in-view">'+
-  '<a class="catalogue-product-image" href="'+detailUrl+'" aria-label="View '+esc(p.name)+' details">'+
-   '<img src="'+esc(im.src)+'" data-fallback="'+esc(fallback)+'" alt="'+esc(im.alt||p.name)+'" loading="lazy" decoding="async">'+
-  '</a><div class="catalogue-product-body">'+
+  '<div class="catalogue-product-body">'+
    '<div class="catalogue-product-area">'+esc(p.businessArea||'ENFORD product portfolio')+'</div>'+
-  '<div class="catalogue-product-category">'+esc(p.category)+(p.newAddition?' <span class="catalogue-new-tag">New</span>':'')+'</div>'+
+   '<div class="catalogue-product-category">'+esc(p.category)+(p.newAddition?' <span class="catalogue-new-tag">New</span>':'')+'</div>'+
    '<h3><a href="'+detailUrl+'">'+esc(p.name)+'</a></h3>'+
    '<p>'+esc(p.description)+'</p>'+
-   
    '<div class="catalogue-product-actions"><a class="catalogue-details-link" href="'+detailUrl+'">Product details <span aria-hidden="true">→</span></a><a class="catalogue-enquire-link" href="'+enquiryUrl(p)+'" target="_blank" rel="noopener">Enquire <span aria-hidden="true">↗</span></a></div>'+
   '</div></article>';
 }
@@ -75,19 +67,11 @@ function render(){
 [q,category,sort].forEach(el=>el.addEventListener(el===q?'input':'change',()=>{visibleCount=PAGE_SIZE;render()}));
 vertical.addEventListener('change',()=>{visibleCount=PAGE_SIZE;populateFilters();render()});
 more.addEventListener('click',()=>{visibleCount+=PAGE_SIZE;render()});
-out.addEventListener('error',event=>{
- const img=event.target;
- if(!img||img.tagName!=='IMG'||img.dataset.fallbackApplied)return;
- img.dataset.fallbackApplied='1';
- const fallback=img.dataset.fallback;
- if(fallback&&img.getAttribute('src')!==fallback)img.src=fallback;
- else img.closest('.catalogue-product-image')?.classList.add('image-unavailable');
-},true);
-Promise.all([fetch('products.json'),fetch('product-images.json?v=20261216-product-visuals-1', {cache:'no-store'})]).then(async ([productsResponse,imagesResponse])=>{
- if(!productsResponse.ok||!imagesResponse.ok)throw Error('Catalogue data unavailable');
- const [data,images]=await Promise.all([productsResponse.json(),imagesResponse.json()]);
- if(!Array.isArray(data)||!images||!images.products)throw Error('Invalid catalogue data');
- allProducts=data;productImageMap=images.products;imageMap=images.categories||{};populateFilters();if(initialCategory)category.value=initialCategory;render();
+fetch('products.json?v=20261216-text-only', {cache:'no-store'}).then(async response=>{
+ if(!response.ok)throw Error('Catalogue data unavailable');
+ const data=await response.json();
+ if(!Array.isArray(data))throw Error('Invalid catalogue data');
+ allProducts=data;populateFilters();if(initialCategory)category.value=initialCategory;render();
 }).catch(()=>{
  meta.textContent='The product catalogue could not be loaded. Please contact ENFORD for assistance.';
  out.innerHTML='<div class="catalogue-empty"><strong>Catalogue temporarily unavailable.</strong><p>Please contact ENFORD for assistance.</p></div>';

@@ -1838,3 +1838,11 @@ header.nav>.brandlock .logo,
 .catalogue-new-tag{display:inline-block;margin-left:6px;padding:2px 5px;border-radius:20px;background:#edf2f8;color:#234b70;font-size:8px;font-weight:800;letter-spacing:.06em;vertical-align:middle}
 
 .catalogue-taxonomy-note{max-width:900px;margin:22px 0 0;padding:13px 16px;border-left:3px solid var(--gold);background:#f7f9fc;color:#55647a;font-size:12px;line-height:1.65}.catalogue-taxonomy-note a{color:var(--navy);font-weight:700;text-decoration:underline;text-underline-offset:3px}.catalogue-product-area{font-size:9px;font-weight:800;letter-spacing:.065em;text-transform:uppercase;color:#183f70;line-height:1.4;margin-bottom:5px}.catalogue-product-category{font-size:9px;font-weight:700;letter-spacing:.035em;text-transform:none;color:#a06a11;line-height:1.4}
+
+/* Product catalogue: text-first cards; product photography deliberately removed. */
+.catalogue-product-card{display:flex!important;flex-direction:column!important;min-height:220px!important;grid-template-columns:none!important;background:#fff!important}
+.catalogue-product-image{display:none!important}
+.catalogue-product-body{display:flex!important;flex:1!important;flex-direction:column!important;padding:20px!important;min-width:0}
+.catalogue-product-body h3{margin:8px 0 9px!important}
+.catalogue-product-body>p{font-size:12px!important;line-height:1.65!important;margin-bottom:16px!important}
+@media(max-width:680px){.catalogue-product-card{display:flex!important;min-height:0!important;grid-template-columns:none!important}.catalogue-product-body{padding:18px!important}}
