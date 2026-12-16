@@ -1,5 +1,6 @@
 (function(){
 const canvas=document.getElementById('molecularHero');if(!canvas)return;
+if(window.matchMedia('(max-width: 760px)').matches)return;
 const ctx=canvas.getContext('2d',{alpha:true});if(!ctx)return;
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const points=[],count=34;

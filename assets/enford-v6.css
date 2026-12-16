@@ -1846,3 +1846,103 @@ header.nav>.brandlock .logo,
 .catalogue-product-body h3{margin:8px 0 9px!important}
 .catalogue-product-body>p{font-size:12px!important;line-height:1.65!important;margin-bottom:16px!important}
 @media(max-width:680px){.catalogue-product-card{display:flex!important;min-height:0!important;grid-template-columns:none!important}.catalogue-product-body{padding:18px!important}}
+
+
+/* ENFORD mobile homepage hero: remove visual interference and improve first-screen flow. */
+@media (max-width: 600px) {
+  .home-hero {
+    min-height: 0 !important;
+    height: auto !important;
+    background: #061426 !important;
+  }
+  .home-hero:before {
+    background-image: none !important;
+    opacity: 0 !important;
+    animation: none !important;
+  }
+  .home-hero:after {
+    background: linear-gradient(155deg, #07182b 0%, #061426 62%, #0a2035 100%) !important;
+  }
+  .home-hero .molecular-canvas,
+  .home-hero .molecular-vignette,
+  .home-hero .molecule-caption,
+  .home-hero .hero-bottom-line {
+    display: none !important;
+  }
+  .home-hero .wrap {
+    width: calc(100% - 40px) !important;
+    padding: 54px 0 132px !important;
+  }
+  .home-hero-layout {
+    display: block !important;
+    width: 100% !important;
+  }
+  .home-hero .hero-copy {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  .home-hero .hero-copy > .eyebrow {
+    font-size: 9px !important;
+    line-height: 1.5 !important;
+    letter-spacing: .15em !important;
+    margin-bottom: 17px !important;
+  }
+  .home-hero h1 {
+    max-width: 100% !important;
+    font-size: clamp(42px, 11.2vw, 49px) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -.055em !important;
+    margin: 0 0 20px !important;
+    text-wrap: balance;
+  }
+  .home-hero .lead {
+    max-width: 100% !important;
+    font-size: 16px !important;
+    line-height: 1.58 !important;
+    margin: 0 0 14px !important;
+  }
+  .home-hero .hero-support {
+    max-width: 100% !important;
+    font-size: 13px !important;
+    line-height: 1.65 !important;
+    margin: 0 !important;
+  }
+  .home-hero .hero-copy .actions {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 11px !important;
+    margin-top: 25px !important;
+  }
+  .home-hero .hero-copy .actions .btn {
+    width: 100% !important;
+    min-height: 54px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 14px 18px !important;
+    border-radius: 9px !important;
+    font-size: 14px !important;
+    line-height: 1.3 !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+  .home-hero .hero-note {
+    align-items: flex-start !important;
+    max-width: 100% !important;
+    margin-top: 22px !important;
+    font-size: 11px !important;
+    line-height: 1.55 !important;
+  }
+  .whatsapp-float {
+    width: 52px !important;
+    height: 52px !important;
+    right: 16px !important;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
+    z-index: 1000 !important;
+  }
+}
+@media (max-width: 380px) {
+  .home-hero .wrap { width: calc(100% - 36px) !important; }
+  .home-hero h1 { font-size: 41px !important; }
+  .home-hero .lead { font-size: 15px !important; }
+}
