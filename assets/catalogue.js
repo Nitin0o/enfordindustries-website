@@ -83,7 +83,7 @@ out.addEventListener('error',event=>{
  if(fallback&&img.getAttribute('src')!==fallback)img.src=fallback;
  else img.closest('.catalogue-product-image')?.classList.add('image-unavailable');
 },true);
-Promise.all([fetch('products.json'),fetch('product-images.json')]).then(async ([productsResponse,imagesResponse])=>{
+Promise.all([fetch('products.json'),fetch('product-images.json?v=20261216-product-visuals-1', {cache:'no-store'})]).then(async ([productsResponse,imagesResponse])=>{
  if(!productsResponse.ok||!imagesResponse.ok)throw Error('Catalogue data unavailable');
  const [data,images]=await Promise.all([productsResponse.json(),imagesResponse.json()]);
  if(!Array.isArray(data)||!images||!images.products)throw Error('Invalid catalogue data');
