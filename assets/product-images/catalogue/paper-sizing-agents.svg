@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+<title>Paper Sizing Agents — illustrative product visual</title><desc>Illustrative ENFORD catalogue visual for Paper Sizing Agents, in the Paper, Pulp &amp; Process Chemicals range. This is not a photograph of current inventory or packaging.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E9E4D9"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".88"/><stop offset=".5" stop-color="#DCE8EC" stop-opacity=".45"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".8"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#4F8190" stop-opacity=".25"/><stop offset="1" stop-color="#4F8190" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="720" height="480" rx="26" fill="#F3F6F8"/>
+<circle cx="553" cy="142" r="175" fill="url(#glow)"/><circle cx="150" cy="368" r="95" fill="#E9E4D9" opacity=".28"/>
+<path d="M0 382 Q180 355 360 382 T720 375 L720 480 L0 480Z" fill="#E8EDF0"/>
+<path d="M40 75 H680" stroke="#DCE3E8" stroke-width="2"/>
+<text x="44" y="48" font-family="Arial,sans-serif" font-size="14" fill="#173A5E" letter-spacing="3" font-weight="700">ENFORD / PRODUCT VISUAL</text>
+<text x="676" y="48" font-family="Arial,sans-serif" font-size="11" fill="#6B7A89" letter-spacing="1.4" text-anchor="end">PAPER, PULP &amp;AMP; PROCESS CH…</text>
+<ellipse cx="365" cy="390" rx="220" ry="25" fill="#31465A" opacity=".12" filter="url(#shadow)"/>
+<rect x="175" y="150" width="275" height="210" rx="12" fill="#fff" stroke="#D8DDE2" stroke-width="4" transform="rotate(-8 300 250)"/>
+   <rect x="210" y="130" width="275" height="210" rx="12" fill="#FAFAF6" stroke="#D8DDE2" stroke-width="4" transform="rotate(6 340 235)"/>
+   <path d="M250 190 L440 190 M245 215 L435 215 M242 240 L424 240 M238 265 L418 265" stroke="#4F8190" stroke-width="7" opacity=".55" stroke-linecap="round"/>
+   <circle cx="510" cy="292" r="66" fill="#E9E4D9" stroke="#9B8D6C" stroke-width="10"/><circle cx="510" cy="292" r="25" fill="#F6F7F7" stroke="#9B8D6C" stroke-width="8"/>
+   <circle cx="171" cy="389" r="6" fill="#4F8190" opacity="0.79"/><circle cx="152" cy="260" r="4" fill="#4F8190" opacity="0.78"/><circle cx="133" cy="301" r="11" fill="#4F8190" opacity="0.78"/><circle cx="114" cy="342" r="9" fill="#4F8190" opacity="0.77"/><circle cx="247" cy="224" r="5" fill="#4F8190" opacity="0.81"/><circle cx="228" cy="265" r="3" fill="#4F8190" opacity="0.80"/><circle cx="209" cy="306" r="10" fill="#4F8190" opacity="0.80"/><circle cx="190" cy="347" r="8" fill="#4F8190" opacity="0.79"/><circle cx="509" cy="378" r="8" fill="#4F8190" opacity="0.75"/><circle cx="490" cy="249" r="6" fill="#4F8190" opacity="0.74"/><circle cx="388" cy="263" r="4" fill="#4F8190" opacity="0.81"/><circle cx="407" cy="222" r="6" fill="#4F8190" opacity="0.82"/><circle cx="350" cy="345" r="9" fill="#4F8190" opacity="0.80"/><circle cx="369" cy="304" r="11" fill="#4F8190" opacity="0.81"/><circle cx="312" cy="258" r="5" fill="#4F8190" opacity="0.79"/><circle cx="331" cy="387" r="7" fill="#4F8190" opacity="0.80"/><circle cx="274" cy="340" r="10" fill="#4F8190" opacity="0.78"/><circle cx="293" cy="299" r="3" fill="#4F8190" opacity="0.79"/><circle cx="236" cy="253" r="6" fill="#4F8190" opacity="0.77"/>
+<rect x="42" y="409" width="636" height="42" rx="12" fill="#FFFFFF" opacity=".95"/>
+<text x="62" y="435" font-family="Arial,sans-serif" font-size="17" fill="#12365D" font-weight="700">Paper Sizing Agents</text>
+<text x="660" y="435" font-family="Arial,sans-serif" font-size="10" fill="#8C98A3" text-anchor="end" letter-spacing="1">ILLUSTRATIVE</text>
+</svg>

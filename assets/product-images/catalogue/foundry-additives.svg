@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+<title>Foundry Additives — illustrative product visual</title><desc>Illustrative ENFORD catalogue visual for Foundry Additives, in the Aluminium, Foundry &amp; Casting range. This is not a photograph of current inventory or packaging.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D4D9DD"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".88"/><stop offset=".5" stop-color="#DCE8EC" stop-opacity=".45"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".8"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#B67C40" stop-opacity=".25"/><stop offset="1" stop-color="#B67C40" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="720" height="480" rx="26" fill="#F3F6F8"/>
+<circle cx="553" cy="142" r="175" fill="url(#glow)"/><circle cx="150" cy="368" r="95" fill="#D4D9DD" opacity=".28"/>
+<path d="M0 382 Q180 355 360 382 T720 375 L720 480 L0 480Z" fill="#E8EDF0"/>
+<path d="M40 75 H680" stroke="#DCE3E8" stroke-width="2"/>
+<text x="44" y="48" font-family="Arial,sans-serif" font-size="14" fill="#173A5E" letter-spacing="3" font-weight="700">ENFORD / PRODUCT VISUAL</text>
+<text x="676" y="48" font-family="Arial,sans-serif" font-size="11" fill="#6B7A89" letter-spacing="1.4" text-anchor="end">ALUMINIUM, FOUNDRY &amp;AMP; CAS…</text>
+<ellipse cx="365" cy="390" rx="220" ry="25" fill="#31465A" opacity=".12" filter="url(#shadow)"/>
+<path d="M170 317 L210 235 L264 252 L292 315Z" fill="#D4D9DD" stroke="#667783" stroke-width="5"/><path d="M210 235 L240 178 L288 225 L264 252Z" fill="#B67C40" stroke="#667783" stroke-width="4"/><path d="M292 315 L332 224 L390 248 L420 318Z" fill="#D9DDE0" stroke="#667783" stroke-width="5"/><path d="M332 224 L360 170 L405 210 L390 248Z" fill="#D4D9DD" stroke="#667783" stroke-width="4"/>
+   <rect x="445" y="248" width="115" height="72" rx="10" fill="#fff" stroke="#B67C40" stroke-width="4"/><circle cx="328" cy="244" r="7" fill="#B67C40" opacity="0.57"/><circle cx="347" cy="373" r="9" fill="#B67C40" opacity="0.58"/><circle cx="366" cy="332" r="11" fill="#B67C40" opacity="0.58"/><circle cx="385" cy="291" r="4" fill="#B67C40" opacity="0.59"/><circle cx="404" cy="249" r="6" fill="#B67C40" opacity="0.59"/><circle cx="423" cy="378" r="8" fill="#B67C40" opacity="0.60"/><circle cx="442" cy="337" r="10" fill="#B67C40" opacity="0.60"/><circle cx="461" cy="296" r="3" fill="#B67C40" opacity="0.61"/><circle cx="176" cy="234" r="9" fill="#B67C40" opacity="0.53"/><circle cx="195" cy="363" r="11" fill="#B67C40" opacity="0.54"/><circle cx="391" cy="220" r="5" fill="#B67C40" opacity="0.71"/><circle cx="372" cy="261" r="3" fill="#B67C40" opacity="0.70"/><circle cx="353" cy="303" r="10" fill="#B67C40" opacity="0.70"/><circle cx="334" cy="344" r="8" fill="#B67C40" opacity="0.69"/><circle cx="467" cy="225" r="4" fill="#B67C40" opacity="0.73"/><circle cx="448" cy="267" r="11" fill="#B67C40" opacity="0.72"/><circle cx="429" cy="308" r="9" fill="#B67C40" opacity="0.72"/><circle cx="410" cy="349" r="7" fill="#B67C40" opacity="0.71"/><circle cx="239" cy="380" r="7" fill="#B67C40" opacity="0.67"/><circle cx="220" cy="251" r="5" fill="#B67C40" opacity="0.66"/>
+<rect x="42" y="409" width="636" height="42" rx="12" fill="#FFFFFF" opacity=".95"/>
+<text x="62" y="435" font-family="Arial,sans-serif" font-size="17" fill="#12365D" font-weight="700">Foundry Additives</text>
+<text x="660" y="435" font-family="Arial,sans-serif" font-size="10" fill="#8C98A3" text-anchor="end" letter-spacing="1">ILLUSTRATIVE</text>
+</svg>

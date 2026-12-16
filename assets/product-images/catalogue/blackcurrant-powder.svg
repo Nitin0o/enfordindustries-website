@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+<title>Blackcurrant Powder — illustrative product visual</title><desc>Illustrative ENFORD catalogue visual for Blackcurrant Powder, in the Fruit Powders range. This is not a photograph of current inventory or packaging.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F5A33B"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".88"/><stop offset=".5" stop-color="#DCE8EC" stop-opacity=".45"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".8"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#6F9D53" stop-opacity=".25"/><stop offset="1" stop-color="#6F9D53" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="720" height="480" rx="26" fill="#F3F6F8"/>
+<circle cx="553" cy="142" r="175" fill="url(#glow)"/><circle cx="150" cy="368" r="95" fill="#F5A33B" opacity=".28"/>
+<path d="M0 382 Q180 355 360 382 T720 375 L720 480 L0 480Z" fill="#E8EDF0"/>
+<path d="M40 75 H680" stroke="#DCE3E8" stroke-width="2"/>
+<text x="44" y="48" font-family="Arial,sans-serif" font-size="14" fill="#173A5E" letter-spacing="3" font-weight="700">ENFORD / PRODUCT VISUAL</text>
+<text x="676" y="48" font-family="Arial,sans-serif" font-size="11" fill="#6B7A89" letter-spacing="1.4" text-anchor="end">FRUIT POWDERS</text>
+<ellipse cx="365" cy="390" rx="220" ry="25" fill="#31465A" opacity=".12" filter="url(#shadow)"/>
+<ellipse cx="355" cy="340" rx="175" ry="42" fill="#233B4B" opacity=".08"/>
+   <path d="M232 270 Q282 185 366 245 Q424 284 462 332 L250 332Z" fill="#F5A33B" stroke="#6F9D53" stroke-width="5"/>
+   <path d="M252 286 Q340 248 445 294 L430 330 L260 330Z" fill="#C85B36" opacity=".82"/>
+   <ellipse cx="338" cy="326" rx="126" ry="22" fill="#6F9D53" opacity=".27"/>
+   <circle cx="188" cy="230" r="54" fill="#6F9D53" opacity=".95"/><circle cx="177" cy="218" r="42" fill="#F5A33B"/><path d="M182 176 Q204 143 230 155 Q215 184 190 188Z" fill="#648B5C"/>
+   <circle cx="520" cy="250" r="34" fill="#D18E4B" opacity=".95"/><path d="M512 220 Q537 199 553 216 Q535 238 516 237Z" fill="#6E9A62"/>
+   <g fill="#fff" opacity=".35"><circle cx="150" cy="185" r="4"/><circle cx="533" cy="176" r="5"/><circle cx="465" cy="215" r="3"/></g>
+   <path d="M265 305 Q350 282 435 310" stroke="#fff" stroke-width="6" opacity=".35" fill="none" stroke-linecap="round"/>
+<rect x="42" y="409" width="636" height="42" rx="12" fill="#FFFFFF" opacity=".95"/>
+<text x="62" y="435" font-family="Arial,sans-serif" font-size="17" fill="#12365D" font-weight="700">Blackcurrant Powder</text>
+<text x="660" y="435" font-family="Arial,sans-serif" font-size="10" fill="#8C98A3" text-anchor="end" letter-spacing="1">ILLUSTRATIVE</text>
+</svg>

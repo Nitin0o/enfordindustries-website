@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+<title>Industrial Degreasers — illustrative product visual</title><desc>Illustrative ENFORD catalogue visual for Industrial Degreasers, in the Metal Treatment &amp; Surface Finishing range. This is not a photograph of current inventory or packaging.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#BEC9D1"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".88"/><stop offset=".5" stop-color="#DCE8EC" stop-opacity=".45"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".8"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#D2A04F" stop-opacity=".25"/><stop offset="1" stop-color="#D2A04F" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="720" height="480" rx="26" fill="#F3F6F8"/>
+<circle cx="553" cy="142" r="175" fill="url(#glow)"/><circle cx="150" cy="368" r="95" fill="#BEC9D1" opacity=".28"/>
+<path d="M0 382 Q180 355 360 382 T720 375 L720 480 L0 480Z" fill="#E8EDF0"/>
+<path d="M40 75 H680" stroke="#DCE3E8" stroke-width="2"/>
+<text x="44" y="48" font-family="Arial,sans-serif" font-size="14" fill="#173A5E" letter-spacing="3" font-weight="700">ENFORD / PRODUCT VISUAL</text>
+<text x="676" y="48" font-family="Arial,sans-serif" font-size="11" fill="#6B7A89" letter-spacing="1.4" text-anchor="end">METAL TREATMENT &amp;AMP; SURFAC…</text>
+<ellipse cx="365" cy="390" rx="220" ry="25" fill="#31465A" opacity=".12" filter="url(#shadow)"/>
+<path d="M290 135 L390 135 L390 166 L374 183 L374 322 Q374 348 347 348 L281 348 Q254 348 254 322 L254 183 L238 166 L238 135Z" fill="#fff" stroke="#465E72" stroke-width="6"/>
+   <path d="M262 250 Q310 236 366 250 L366 320 Q366 338 346 338 L282 338 Q262 338 262 320Z" fill="#BEC9D1" opacity=".86"/>
+   <path d="M265 263 Q312 250 363 263" fill="none" stroke="#fff" stroke-width="5" opacity=".7"/>
+   <rect x="268" y="100" width="92" height="40" rx="8" fill="#465E72"/><rect x="270" y="207" width="88" height="57" rx="6" fill="#fff" stroke="#D5DEE4" stroke-width="2"/>
+   <text x="314" y="230" font-size="10" fill="#465E72" text-anchor="middle" font-weight="700">ENFORD</text><text x="314" y="246" font-size="9" fill="#3D4F60" text-anchor="middle">Industrial Degreasers</text>
+   <circle cx="450" cy="255" r="40" fill="#BEC9D1" opacity=".75"/><circle cx="450" cy="255" r="26" fill="#fff" opacity=".4"/><circle cx="502" cy="200" r="13" fill="#D2A04F" opacity=".7"/>
+<rect x="42" y="409" width="636" height="42" rx="12" fill="#FFFFFF" opacity=".95"/>
+<text x="62" y="435" font-family="Arial,sans-serif" font-size="17" fill="#12365D" font-weight="700">Industrial Degreasers</text>
+<text x="660" y="435" font-family="Arial,sans-serif" font-size="10" fill="#8C98A3" text-anchor="end" letter-spacing="1">ILLUSTRATIVE</text>
+</svg>

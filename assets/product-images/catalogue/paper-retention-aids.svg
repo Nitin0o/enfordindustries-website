@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+<title>Paper Retention Aids — illustrative product visual</title><desc>Illustrative ENFORD catalogue visual for Paper Retention Aids, in the Paper, Pulp &amp; Process Chemicals range. This is not a photograph of current inventory or packaging.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDE6D7"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".88"/><stop offset=".5" stop-color="#DCE8EC" stop-opacity=".45"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".8"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#62809A" stop-opacity=".25"/><stop offset="1" stop-color="#62809A" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="720" height="480" rx="26" fill="#F3F6F8"/>
+<circle cx="553" cy="142" r="175" fill="url(#glow)"/><circle cx="150" cy="368" r="95" fill="#EDE6D7" opacity=".28"/>
+<path d="M0 382 Q180 355 360 382 T720 375 L720 480 L0 480Z" fill="#E8EDF0"/>
+<path d="M40 75 H680" stroke="#DCE3E8" stroke-width="2"/>
+<text x="44" y="48" font-family="Arial,sans-serif" font-size="14" fill="#173A5E" letter-spacing="3" font-weight="700">ENFORD / PRODUCT VISUAL</text>
+<text x="676" y="48" font-family="Arial,sans-serif" font-size="11" fill="#6B7A89" letter-spacing="1.4" text-anchor="end">PAPER, PULP &amp;AMP; PROCESS CH…</text>
+<ellipse cx="365" cy="390" rx="220" ry="25" fill="#31465A" opacity=".12" filter="url(#shadow)"/>
+<rect x="175" y="150" width="275" height="210" rx="12" fill="#fff" stroke="#D8DDE2" stroke-width="4" transform="rotate(-8 300 250)"/>
+   <rect x="210" y="130" width="275" height="210" rx="12" fill="#FAFAF6" stroke="#D8DDE2" stroke-width="4" transform="rotate(6 340 235)"/>
+   <path d="M250 190 L440 190 M245 215 L435 215 M242 240 L424 240 M238 265 L418 265" stroke="#62809A" stroke-width="7" opacity=".55" stroke-linecap="round"/>
+   <circle cx="510" cy="292" r="66" fill="#EDE6D7" stroke="#9B8663" stroke-width="10"/><circle cx="510" cy="292" r="25" fill="#F6F7F7" stroke="#9B8663" stroke-width="8"/>
+   <circle cx="540" cy="261" r="6" fill="#62809A" opacity="0.60"/><circle cx="559" cy="220" r="8" fill="#62809A" opacity="0.61"/><circle cx="578" cy="349" r="10" fill="#62809A" opacity="0.61"/><circle cx="597" cy="308" r="3" fill="#62809A" opacity="0.62"/><circle cx="126" cy="266" r="5" fill="#62809A" opacity="0.62"/><circle cx="145" cy="225" r="7" fill="#62809A" opacity="0.63"/><circle cx="164" cy="354" r="9" fill="#62809A" opacity="0.63"/><circle cx="183" cy="313" r="11" fill="#62809A" opacity="0.64"/><circle cx="388" cy="251" r="8" fill="#62809A" opacity="0.56"/><circle cx="407" cy="380" r="10" fill="#62809A" opacity="0.57"/><circle cx="201" cy="298" r="4" fill="#62809A" opacity="0.49"/><circle cx="182" cy="339" r="11" fill="#62809A" opacity="0.49"/><circle cx="163" cy="381" r="9" fill="#62809A" opacity="0.48"/><circle cx="144" cy="252" r="7" fill="#62809A" opacity="0.48"/><circle cx="277" cy="303" r="3" fill="#62809A" opacity="0.51"/><circle cx="258" cy="345" r="10" fill="#62809A" opacity="0.51"/><circle cx="239" cy="386" r="8" fill="#62809A" opacity="0.50"/><circle cx="220" cy="257" r="6" fill="#62809A" opacity="0.50"/><circle cx="539" cy="288" r="6" fill="#62809A" opacity="0.45"/><circle cx="520" cy="329" r="4" fill="#62809A" opacity="0.45"/><circle cx="410" cy="338" r="8" fill="#62809A" opacity="0.52"/><circle cx="429" cy="297" r="10" fill="#62809A" opacity="0.53"/><circle cx="372" cy="251" r="4" fill="#62809A" opacity="0.51"/><circle cx="391" cy="379" r="6" fill="#62809A" opacity="0.52"/><circle cx="334" cy="333" r="9" fill="#62809A" opacity="0.50"/><circle cx="353" cy="292" r="11" fill="#62809A" opacity="0.51"/>
+<rect x="42" y="409" width="636" height="42" rx="12" fill="#FFFFFF" opacity=".95"/>
+<text x="62" y="435" font-family="Arial,sans-serif" font-size="17" fill="#12365D" font-weight="700">Paper Retention Aids</text>
+<text x="660" y="435" font-family="Arial,sans-serif" font-size="10" fill="#8C98A3" text-anchor="end" letter-spacing="1">ILLUSTRATIVE</text>
+</svg>
